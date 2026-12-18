@@ -1,0 +1,790 @@
+Files and folders from the sources that were NOT copied into this repository, grouped by reason.
+Paths are source paths. Sizes are in bytes. The bar1 sources are limited to the run-1 files (see REVIEW.md).
+
+Total excluded: 8.40 GB in 657 entries.
+
+## audio/video intermediate (not published; films are in media/) (581)
+     2880044  /d1/bar/.film/foley.wav
+     8640044  /d1/bar/.film/mix.wav
+     3570086  /d1/bar/.film/picture.mp4
+      288044  /d1/bar/.film/wakeup.wav
+    18751247  /d1/bar2/Five Fifty-Nine.mp4
+    23040080  /d1/bar2/production/foley.wav
+    23040044  /d1/bar2/production/mix.wav
+      104950  /d1/bar2/production/voice/1d53596e1b9aa484.mp3
+      126684  /d1/bar2/production/voice/36a22de2dce95ff6.mp3
+      117071  /d1/bar2/production/voice/43e043b15a2b92a6.mp3
+      168062  /d1/bar2/production/voice/5752e3cd8f4f9a1d.mp3
+      122087  /d1/bar2/production/voice/831e0e21e0fb2522.mp3
+      103696  /d1/bar2/production/voice/83220a008d50fad6.mp3
+      107458  /d1/bar2/production/voice/885fd91aaf19e4df.mp3
+      119997  /d1/bar2/production/voice/915294282e59a4b9.mp3
+      119997  /d1/bar2/production/voice/9b5f18e22257bdb5.mp3
+      119997  /d1/bar2/production/voice/a82ce9b1bcd21bb9.mp3
+      104950  /d1/bar2/production/voice/b1628716255d96e4.mp3
+      113310  /d1/bar2/production/voice/beec2405f82fdeb2.mp3
+      127520  /d1/bar2/production/voice/d9197aacc964b314.mp3
+      128774  /d1/bar2/production/voice/df0f78126491fc80.mp3
+      168898  /d1/bar2/production/voice/f2f11a31617eeb96.mp3
+       49571  /d1/bar3/audio/cache/L01-5e9bed25ecfe6a4a.mp3
+       80918  /d1/bar3/audio/cache/L02-9428d25f4cd76ba0.mp3
+       32643  /d1/bar3/audio/cache/L03-cac114a2ec740b87.mp3
+       69633  /d1/bar3/audio/cache/L04-607143e12d70649f.mp3
+       75275  /d1/bar3/audio/cache/L05-9f99d0348150fcf8.mp3
+      122923  /d1/bar3/audio/cache/L06-15b3758cdda5d510.mp3
+       67125  /d1/bar3/audio/cache/L07-da034e84837ba526.mp3
+       68379  /d1/bar3/audio/cache/L08-fb37a9a68dc372b9.mp3
+       56467  /d1/bar3/audio/cache/L09-6a0fb2f4961902b4.mp3
+       70887  /d1/bar3/audio/cache/L10-8e6e5472832caad7.mp3
+       68379  /d1/bar3/audio/cache/L11-1d024fac7caf89cb.mp3
+       57094  /d1/bar3/audio/cache/L12-8055363825ee5dfb.mp3
+      155523  /d1/bar3/audio/cache/L13-11d0b0af9a4da484.mp3
+       53959  /d1/bar3/audio/cache/L14-4fc043a53abaa2b8.mp3
+       49571  /d1/bar3/audio/cache/L15-9656467e132bd3e0.mp3
+      176839  /d1/bar3/audio/cache/L16-0740967853eb70a9.mp3
+       16970  /d1/bar3/audio/cache/L17-7275388fff9bdf58.mp3
+       28255  /d1/bar3/audio/cache/L18-637b3534a1e95ed8.mp3
+      131073  /d1/bar3/audio/cache/L19-59d0458cdbcfb453.mp3
+       55213  /d1/bar3/audio/cache/L20-8ffd6ee061ce7516.mp3
+       31390  /d1/bar3/audio/cache/L21-d018049d23b9807a.mp3
+       30763  /d1/bar3/audio/cache/L21-e563841aec7d1ddb.mp3
+       35151  /d1/bar3/audio/cache/L22-d018049d23b9807a.mp3
+       31390  /d1/bar3/audio/cache/L22-e563841aec7d1ddb.mp3
+       32643  /d1/bar3/audio/cache/L23-d9d9bbec7668cb09.mp3
+       47063  /d1/bar3/audio/cache/L24-56db354e56f12a32.mp3
+       66498  /d1/bar3/audio/cache/L25-2d0c9348ed0481e8.mp3
+      121042  /d1/bar3/audio/cache/L26-0d226b745ff6d179.mp3
+      104114  /d1/bar3/audio/cache/L26-b0c43d8fa13c990e.mp3
+       39540  /d1/bar3/audio/cache/L27-9e22e7159b148649.mp3
+       99726  /d1/bar3/audio/cache/L28-91cf4603f3c24f8f.mp3
+      167435  /d1/bar3/audio/cache/L29-19dd281d33dc9283.mp3
+       56467  /d1/bar3/audio/cache/L30-71ab40c7259a917e.mp3
+       13835  /d1/bar3/audio/cache/L31-66af45a9fb6f0057.mp3
+       29509  /d1/bar3/audio/cache/L32-d0fd4185bc026368.mp3
+       22612  /d1/bar3/audio/cache/L33-c229d00ecf842a25.mp3
+       96591  /d1/bar3/audio/cache/L34-b2a000d9a9feb0ad.mp3
+       62736  /d1/bar3/audio/cache/L35-a7adeaa9f85f1b59.mp3
+       71514  /d1/bar3/audio/cache/L36-317da387f4850205.mp3
+       38286  /d1/bar3/audio/cache/L37-fc5f140b663173a4.mp3
+      109757  /d1/bar3/audio/cache/L38-8769226abba209e7.mp3
+       26374  /d1/bar3/audio/cache/L39-4196047e1cadc73e.mp3
+       36405  /d1/bar3/audio/cache/L40-7fdd176f430cbf10.mp3
+       15089  /d1/bar3/audio/cache/L41-1649ab39a1d834c7.mp3
+    51840102  /d1/bar3/audio/final_mix.wav
+     4320906  /d1/bar3/audio/music/bed.mp3
+       49571  /d1/bar3/audio/sfx/boot_astra.mp3
+       49571  /d1/bar3/audio/sfx/boot_fable.mp3
+       49571  /d1/bar3/audio/sfx/boot_neon.mp3
+       73394  /d1/bar3/audio/sfx/chat_flurry.mp3
+       15716  /d1/bar3/audio/sfx/chat_ping.mp3
+       60856  /d1/bar3/audio/sfx/crowd_chuckle.mp3
+       30136  /d1/bar3/audio/sfx/cube_pop.mp3
+       49571  /d1/bar3/audio/sfx/done_ding.mp3
+       60856  /d1/bar3/audio/sfx/file_glow.mp3
+       73394  /d1/bar3/audio/sfx/glass_polish.mp3
+       73394  /d1/bar3/audio/sfx/neon_off.mp3
+       85306  /d1/bar3/audio/sfx/neon_on.mp3
+       37032  /d1/bar3/audio/sfx/phone_msg.mp3
+      529806  /d1/bar3/audio/sfx/rain_room.mp3
+       25747  /d1/bar3/audio/sfx/record_scratch.mp3
+      193767  /d1/bar3/audio/sfx/typing_montage.mp3
+       37032  /d1/bar3/audio/sfx/whoosh.mp3
+    51840102  /d1/bar3/audio/stems/dialogue.wav
+    51840102  /d1/bar3/audio/stems/music.wav
+    51840102  /d1/bar3/audio/stems/sfx.wav
+      116065  /d1/bar3/film/claim.mp4
+      329487  /d1/bar3/film/endcard.mp4
+    69390977  /d1/bar3/film/feature.mp4
+     3155892  /d1/bar3/film/receipt.mp4
+      242453  /d1/bar3/film/timeline.mp4
+    85032358  /d1/bar3/visuals/renders/bar_master_180s.mp4
+      448305  /d1/bar4/audio/cache/design/astra/preview0.mp3
+      440782  /d1/bar4/audio/cache/design/astra/preview1.mp3
+      492190  /d1/bar4/audio/cache/design/astra/preview2.mp3
+      540465  /d1/bar4/audio/cache/design/fable/preview0.mp3
+      549869  /d1/bar4/audio/cache/design/fable/preview1.mp3
+      648298  /d1/bar4/audio/cache/design/fable/preview2.mp3
+      375580  /d1/bar4/audio/cache/design/neon/preview0.mp3
+      410062  /d1/bar4/audio/cache/design/neon/preview1.mp3
+      444543  /d1/bar4/audio/cache/design/neon/preview2.mp3
+     1248102  /d1/bar4/audio/cache/stt/review_bart.wav
+      576078  /d1/bar4/audio/cache/stt/seg_159.8.wav
+      422478  /d1/bar4/audio/cache/stt/seg_38.0.wav
+     1267278  /d1/bar4/audio/cache/stt/seg_41.0.wav
+    25920044  /d1/bar4/audio/dialogue_stem.wav
+       74648  /d1/bar4/audio/lines/L01_narrator.mp3
+       80291  /d1/bar4/audio/lines/L02_narrator.mp3
+      126684  /d1/bar4/audio/lines/L03_neon.mp3
+      157404  /d1/bar4/audio/lines/L04_fable.mp3
+      114772  /d1/bar4/audio/lines/L05_astra.mp3
+       69006  /d1/bar4/audio/lines/L06_neon.mp3
+       58975  /d1/bar4/audio/lines/L07_fable.mp3
+       36405  /d1/bar4/audio/lines/L08_bartender.mp3
+      237776  /d1/bar4/audio/lines/L08_bartender_fit.wav
+      153016  /d1/bar4/audio/lines/L09_bartender.mp3
+     1201872  /d1/bar4/audio/lines/L09_bartender_fit.wav
+       34524  /d1/bar4/audio/lines/L10_neon.mp3
+       38286  /d1/bar4/audio/lines/L11_fable.mp3
+       70887  /d1/bar4/audio/lines/L12_astra.mp3
+      163047  /d1/bar4/audio/lines/L13_fable.mp3
+      145492  /d1/bar4/audio/lines/L14_neon.mp3
+       93456  /d1/bar4/audio/lines/L15_astra.mp3
+      116653  /d1/bar4/audio/lines/L16_fable.mp3
+       60856  /d1/bar4/audio/lines/L17_neon.mp3
+       30136  /d1/bar4/audio/lines/L18_astra.mp3
+       36405  /d1/bar4/audio/lines/L18_fable.mp3
+       40167  /d1/bar4/audio/lines/L18_neon.mp3
+      118534  /d1/bar4/audio/lines/L19_astra.mp3
+       57094  /d1/bar4/audio/lines/L20_neon.mp3
+      107249  /d1/bar4/audio/lines/L21_neon.mp3
+      163047  /d1/bar4/audio/lines/L22_fable.mp3
+       60856  /d1/bar4/audio/lines/L23_astra.mp3
+       42048  /d1/bar4/audio/lines/L24_neon.mp3
+       80291  /d1/bar4/audio/lines/L25_fable.mp3
+       67125  /d1/bar4/audio/lines/L26_astra.mp3
+       30136  /d1/bar4/audio/lines/L27_neon.mp3
+       42048  /d1/bar4/audio/lines/L28_astra.mp3
+       40167  /d1/bar4/audio/lines/L29_neon.mp3
+       38286  /d1/bar4/audio/lines/L30_fable.mp3
+      210694  /d1/bar4/audio/lines/L31_astra.mp3
+       51452  /d1/bar4/audio/lines/L32_neon.mp3
+       49571  /d1/bar4/audio/lines/L33_fable.mp3
+      111011  /d1/bar4/audio/lines/L34_astra.mp3
+       62736  /d1/bar4/audio/lines/L35_bartender.mp3
+      484052  /d1/bar4/audio/lines/L35_bartender_fit.wav
+      114772  /d1/bar4/audio/lines/L36_narrator.mp3
+       42048  /d1/bar4/audio/lines/L37_narrator.mp3
+       28255  /d1/bar4/audio/lines/L38_narrator.mp3
+     4036092  /d1/bar4/audio/mix_v1.m4a
+    25920102  /d1/bar4/audio/mix_v1.wav
+     6728999  /d1/bar4/audio/mix_v2.m4a
+    51840102  /d1/bar4/audio/mix_v2.wav
+     6730933  /d1/bar4/audio/mix_v3.m4a
+    51840102  /d1/bar4/audio/mix_v3.wav
+     3025023  /d1/bar4/audio/music/plan_a.mp3
+     1105337  /d1/bar4/audio/music/plan_b.mp3
+       60856  /d1/bar4/audio/sfx/blender_whirr.mp3
+       37032  /d1/bar4/audio/sfx/boot_astra.mp3
+       37032  /d1/bar4/audio/sfx/boot_fable.mp3
+       37032  /d1/bar4/audio/sfx/boot_neon.mp3
+       73394  /d1/bar4/audio/sfx/chalk.mp3
+       15716  /d1/bar4/audio/sfx/chat_ping.mp3
+       49571  /d1/bar4/audio/sfx/clink.mp3
+       60856  /d1/bar4/audio/sfx/crash.mp3
+       25747  /d1/bar4/audio/sfx/glass_set.mp3
+       85306  /d1/bar4/audio/sfx/jukebox.mp3
+      409434  /d1/bar4/audio/sfx/keys_montage.mp3
+       60856  /d1/bar4/audio/sfx/neon_off.mp3
+       97845  /d1/bar4/audio/sfx/neon_on.mp3
+      721649  /d1/bar4/audio/sfx/rain_window.mp3
+      721649  /d1/bar4/audio/sfx/room_tone.mp3
+       60856  /d1/bar4/audio/sfx/screen_on.mp3
+    34560080  /d1/bar4/audio/stems/dialogue.wav
+    69120088  /d1/bar4/audio/stems/dialogue_st.wav
+    34560080  /d1/bar4/audio/stems/mix_premaster.wav
+    69120088  /d1/bar4/audio/stems/mix_premaster_st.wav
+    34560080  /d1/bar4/audio/stems/music.wav
+    69120088  /d1/bar4/audio/stems/music_st.wav
+    34560080  /d1/bar4/audio/stems/sfx.wav
+    69120088  /d1/bar4/audio/stems/sfx_st.wav
+   161610288  /d1/bar4/edit/animated-picture.mp4
+      635943  /d1/bar4/edit/cache/017732513faf312.mp4
+     1133647  /d1/bar4/edit/cache/04bee83b0c7e777.mp4
+      890208  /d1/bar4/edit/cache/09fe5a027b15c49.mp4
+      887825  /d1/bar4/edit/cache/0ee2c86b401c8b1.mp4
+      572031  /d1/bar4/edit/cache/0f2af16fa7fc517.mp4
+      567876  /d1/bar4/edit/cache/11fc503045446aa.mp4
+     1418111  /d1/bar4/edit/cache/1557269937a0d0e.mp4
+      717201  /d1/bar4/edit/cache/156edff8f3ee852.mp4
+     4814538  /d1/bar4/edit/cache/15f6a240d87a580.mp4
+      730717  /d1/bar4/edit/cache/179d820ce9733a3.mp4
+      731675  /d1/bar4/edit/cache/18499a1492d3728.mp4
+     1146317  /d1/bar4/edit/cache/2276934a21b3fe5.mp4
+     1627599  /d1/bar4/edit/cache/2357c5f4b522812.mp4
+     1162333  /d1/bar4/edit/cache/23a51785c6369fa.mp4
+     1552647  /d1/bar4/edit/cache/251ac41ebbf9d04.mp4
+     4621367  /d1/bar4/edit/cache/2a3a1edbd282308.mp4
+     1079817  /d1/bar4/edit/cache/2e5efcb9cf423ed.mp4
+      705331  /d1/bar4/edit/cache/2fa991bfe6bddc6.mp4
+      952410  /d1/bar4/edit/cache/30c0fb32bc474b4.mp4
+      614875  /d1/bar4/edit/cache/31a70b4dcb6d7cf.mp4
+     1247830  /d1/bar4/edit/cache/32d62243b476ec4.mp4
+     1130393  /d1/bar4/edit/cache/347a5af687be2e2.mp4
+     1129138  /d1/bar4/edit/cache/34ca78e80ebfab0.mp4
+      525416  /d1/bar4/edit/cache/399a2317ed93963.mp4
+     1152419  /d1/bar4/edit/cache/39fef53a6c6d8b9.mp4
+     4888184  /d1/bar4/edit/cache/40b18fb22c5de08.mp4
+     1755814  /d1/bar4/edit/cache/40b3f0b87e5bfbd.mp4
+     2076331  /d1/bar4/edit/cache/41bc42cc24a39b6.mp4
+      732902  /d1/bar4/edit/cache/430ea3cc0160f9b.mp4
+      562437  /d1/bar4/edit/cache/467a6539ba17750.mp4
+     1183713  /d1/bar4/edit/cache/48897bc79817126.mp4
+      615820  /d1/bar4/edit/cache/48acb91afd7483d.mp4
+      784641  /d1/bar4/edit/cache/49fa3c5bdc01097.mp4
+      470464  /d1/bar4/edit/cache/4f5c9249eeb3c79.mp4
+     1431933  /d1/bar4/edit/cache/588db7356dd9e4a.mp4
+      812430  /d1/bar4/edit/cache/594779f6667d015.mp4
+     1098187  /d1/bar4/edit/cache/5d5a27675602b2b.mp4
+     4526880  /d1/bar4/edit/cache/60986a5dc84372e.mp4
+     1345277  /d1/bar4/edit/cache/653b19b96e365e2.mp4
+     2248463  /d1/bar4/edit/cache/6932a46cd88b0f4.mp4
+      700348  /d1/bar4/edit/cache/69e8ddab10b37b3.mp4
+      909217  /d1/bar4/edit/cache/6b57eb9ed2c2112.mp4
+     2101997  /d1/bar4/edit/cache/6d58b109d8f1a38.mp4
+      850441  /d1/bar4/edit/cache/6ec35a3d8ff93c9.mp4
+      866251  /d1/bar4/edit/cache/70d5ba79ae4efcc.mp4
+      181162  /d1/bar4/edit/cache/7398374b7c407ad.mp4
+      349928  /d1/bar4/edit/cache/760ca112f5bdf35.mp4
+      955198  /d1/bar4/edit/cache/7c8d8e312983d76.mp4
+     1268807  /d1/bar4/edit/cache/7cfd5dc0c715cda.mp4
+     1184627  /d1/bar4/edit/cache/7d7326a4d4ca831.mp4
+      626307  /d1/bar4/edit/cache/7e58b24aec2ff70.mp4
+      726331  /d1/bar4/edit/cache/818276b2fef8ae6.mp4
+     1722450  /d1/bar4/edit/cache/84c9d1288d1458c.mp4
+     1412325  /d1/bar4/edit/cache/85ceeac3eea1080.mp4
+     4951171  /d1/bar4/edit/cache/8827ad9ae1cbbd4.mp4
+     1024413  /d1/bar4/edit/cache/8bd5dd277a92e5e.mp4
+     3425019  /d1/bar4/edit/cache/8c93ab3ae619b49.mp4
+      769507  /d1/bar4/edit/cache/8ca315fe85bf812.mp4
+      995810  /d1/bar4/edit/cache/8f7968beaf4cbc2.mp4
+      626307  /d1/bar4/edit/cache/904b40a7392bd74.mp4
+     1659485  /d1/bar4/edit/cache/90d0cc9e34b4500.mp4
+     1295595  /d1/bar4/edit/cache/922fd946e331173.mp4
+      565254  /d1/bar4/edit/cache/955cf4614fb58ca.mp4
+      607617  /d1/bar4/edit/cache/959aab2f31d9b1b.mp4
+      167153  /d1/bar4/edit/cache/985eb1a10c3c0b0.mp4
+      736148  /d1/bar4/edit/cache/9e08d0238cb809c.mp4
+      626307  /d1/bar4/edit/cache/9f73ce46d3dca1f.mp4
+      998142  /d1/bar4/edit/cache/9fdcb54aa915b3f.mp4
+      443610  /d1/bar4/edit/cache/a070c923f9c95a5.mp4
+      563258  /d1/bar4/edit/cache/a5a8f1daaa7fe35.mp4
+     3513815  /d1/bar4/edit/cache/a7aa97e0f6e8e30.mp4
+      426582  /d1/bar4/edit/cache/add948f1d3e2371.mp4
+     7229207  /d1/bar4/edit/cache/anim-0244-0483-1797182225962006457-1797182370837780812.mp4
+     6561282  /d1/bar4/edit/cache/anim-0484-0723-1797182371392787590-1797182502811389052.mp4
+     7372744  /d1/bar4/edit/cache/anim-0724-0963-1797182503296394951-1797182626222887579.mp4
+     8576242  /d1/bar4/edit/cache/anim-0964-1203-1797182626707893459-1797182168737302424.mp4
+     8039560  /d1/bar4/edit/cache/anim-1204-1443-1797182169250308745-1797182301976938761.mp4
+     8717857  /d1/bar4/edit/cache/anim-1444-1683-1797182302508945275-1797182441738645645.mp4
+    11658038  /d1/bar4/edit/cache/anim-1684-1923-1797182442228651615-1797182565872155338.mp4
+    11183508  /d1/bar4/edit/cache/anim-1924-2163-1797182566329160887-1797182108536559478.mp4
+     9117660  /d1/bar4/edit/cache/anim-2164-2403-1797182108896563929-1797182231820078418.mp4
+     6262878  /d1/bar4/edit/cache/anim-2404-2643-1797182232448086131-1797182388021990612.mp4
+     4666420  /d1/bar4/edit/cache/anim-2644-2736-1797182388608305910-1797182437893598796.mp4
+    11521120  /d1/bar4/edit/cache/anim-2959-3198-1797182561821106149-1797182688275639463.mp4
+    10536830  /d1/bar4/edit/cache/anim-3199-3402-1797182688560642914-1797182187508533589.mp4
+     8471089  /d1/bar4/edit/cache/anim-3475-3714-1797182231436073701-1797182383591936538.mp4
+     7823307  /d1/bar4/edit/cache/anim-3715-3954-1797182384171943618-1797182520514604302.mp4
+     1938761  /d1/bar4/edit/cache/anim-3955-3996-1797182521137611876-1797182545383906512.mp4
+    14060246  /d1/bar4/edit/cache/anim-4153-4209-1797182627301900661-1797182655079237346.mp4
+      901687  /d1/bar4/edit/cache/b2c513c8d35ecb0.mp4
+     1052368  /d1/bar4/edit/cache/b3dda01c5937ee2.mp4
+     1034936  /d1/bar4/edit/cache/b3e72faccd37c9d.mp4
+      892146  /d1/bar4/edit/cache/b5131aeefbd5f03.mp4
+      386487  /d1/bar4/edit/cache/b835f071bde5396.mp4
+     1105581  /d1/bar4/edit/cache/b9772254d61312e.mp4
+     1214096  /d1/bar4/edit/cache/b98cbbbfdbfb9b8.mp4
+     1879998  /d1/bar4/edit/cache/bc2c93bb361a387.mp4
+     1012351  /d1/bar4/edit/cache/be1dcd23c92cf23.mp4
+      526078  /d1/bar4/edit/cache/c2fedca8f9b0e24.mp4
+      888980  /d1/bar4/edit/cache/c7363a49d29ee8a.mp4
+     2451984  /d1/bar4/edit/cache/c9fb46e0aacd02a.mp4
+      903644  /d1/bar4/edit/cache/ca60392719cb1ea.mp4
+     1207517  /d1/bar4/edit/cache/cb1903e039250c6.mp4
+     1246631  /d1/bar4/edit/cache/cbdab296401eaf4.mp4
+      924915  /d1/bar4/edit/cache/cc95a896f715df0.mp4
+      677264  /d1/bar4/edit/cache/ce24dc6a35bf91e.mp4
+     1424890  /d1/bar4/edit/cache/d2c134dca535f47.mp4
+      577643  /d1/bar4/edit/cache/d379c0d27e56e62.mp4
+      520128  /d1/bar4/edit/cache/d75c430192beb5e.mp4
+      951131  /d1/bar4/edit/cache/daae0d2779b6508.mp4
+     1137367  /d1/bar4/edit/cache/dd98941cdb2ec3a.mp4
+      951131  /d1/bar4/edit/cache/e9713873a9fbcb0.mp4
+      405356  /d1/bar4/edit/cache/ee6e3b8507b95fc.mp4
+     1356790  /d1/bar4/edit/cache/f2680c2c61e4824.mp4
+      743832  /d1/bar4/edit/cache/f97d9fb3ad53203.mp4
+      974664  /d1/bar4/edit/cache/fda6da9198182fe.mp4
+     1073803  /d1/bar4/edit/cache/ff32bfaa69ea507.mp4
+     1393009  /d1/bar4/edit/cache/ff8c4d96645e077.mp4
+      524683  /d1/bar4/edit/cache/ffc185d704392bb.mp4
+     3947998  /d1/bar4/edit/inserts/arrival.mp4
+     3940218  /d1/bar4/edit/inserts/departure.mp4
+      697121  /d1/bar4/edit/inserts/locked.mp4
+      869883  /d1/bar4/edit/inserts/playback.mp4
+      397819  /d1/bar4/edit/inserts/tape.mp4
+      615162  /d1/bar4/edit/inserts/trim.mp4
+    56179859  /d1/bar4/edit/picture.mp4
+    62032623  /d1/bar4/edit/review.mp4
+   192957547  /d1/bar4/renders/bar4_full_1080p24.mp4
+      410478  /d1/bar5/audio/dialogue/A.mp3
+      112474  /d1/bar5/audio/dialogue/B.mp3
+      355726  /d1/bar5/audio/dialogue/C.mp3
+      372444  /d1/bar5/audio/dialogue/D.mp3
+       71514  /d1/bar5/audio/dialogue/E1.mp3
+      113727  /d1/bar5/audio/dialogue/E2.mp3
+       98263  /d1/bar5/audio/dialogue/E3.mp3
+      273806  /d1/bar5/audio/dialogue/F.mp3
+      122505  /d1/bar5/audio/dialogue/G.mp3
+      144238  /d1/bar5/audio/dialogue/USER_jeremy.mp3
+      134207  /d1/bar5/audio/dialogue/USER_river.mp3
+    34560078  /d1/bar5/audio/mix_180s.wav
+      768670  /d1/bar5/audio/music/ending.mp3
+     4320906  /d1/bar5/audio/music/score.mp3
+       20105  /d1/bar5/audio/sfx/boot_astra.mp3
+       40585  /d1/bar5/audio/sfx/boot_fable.mp3
+       26792  /d1/bar5/audio/sfx/boot_neon.mp3
+       48944  /d1/bar5/audio/sfx/chalk.mp3
+       17179  /d1/bar5/audio/sfx/glass_down.mp3
+       48944  /d1/bar5/audio/sfx/glass_polish.mp3
+       48944  /d1/bar5/audio/sfx/jukebox_flip.mp3
+       56885  /d1/bar5/audio/sfx/jukebox_on.mp3
+       24702  /d1/bar5/audio/sfx/napkin_slide.mp3
+       65244  /d1/bar5/audio/sfx/neon_on.mp3
+      481114  /d1/bar5/audio/sfx/rain_room.mp3
+       33061  /d1/bar5/audio/sfx/rain_splash.mp3
+       65244  /d1/bar5/audio/sfx/render_done.mp3
+       17179  /d1/bar5/audio/sfx/servo.mp3
+       33061  /d1/bar5/audio/sfx/sign_flip.mp3
+       48944  /d1/bar5/audio/sfx/typing.mp3
+       17179  /d1/bar5/audio/sfx/whoosh.mp3
+    34560044  /d1/bar5/audio/stems/dialogue.wav
+    34560078  /d1/bar5/audio/stems/mix_180s_river_v1.wav
+    34560044  /d1/bar5/audio/stems/music.wav
+    34560044  /d1/bar5/audio/stems/sfx.wav
+      538584  /d1/bar5/audio/voices/bartender_preview_0.mp3
+      482786  /d1/bar5/audio/voices/bartender_preview_1.mp3
+      642029  /d1/bar5/audio/voices/bartender_preview_2.mp3
+     3337453  /d1/bar5/edit/conform/S01.mp4
+     5215410  /d1/bar5/edit/conform/S02.mp4
+     2980165  /d1/bar5/edit/conform/S03.mp4
+     2787630  /d1/bar5/edit/conform/S04.mp4
+     2669071  /d1/bar5/edit/conform/S05.mp4
+     3406696  /d1/bar5/edit/conform/S06.mp4
+     5440298  /d1/bar5/edit/conform/S07.mp4
+     2644983  /d1/bar5/edit/conform/S08.mp4
+     1810724  /d1/bar5/edit/conform/S09.mp4
+     9429268  /d1/bar5/edit/conform/S10.mp4
+     3311833  /d1/bar5/edit/conform/S11.mp4
+     1208446  /d1/bar5/edit/conform/S12.mp4
+     1026186  /d1/bar5/edit/conform/S13.mp4
+     3316411  /d1/bar5/edit/conform/S14.mp4
+     1941563  /d1/bar5/edit/conform/S15.mp4
+     2627029  /d1/bar5/edit/conform/S16.mp4
+     2375251  /d1/bar5/edit/conform/S17.mp4
+     1936282  /d1/bar5/edit/conform/S18.mp4
+     1267241  /d1/bar5/edit/conform/S19.mp4
+     2499421  /d1/bar5/edit/conform/S20.mp4
+     1163766  /d1/bar5/edit/conform/S21.mp4
+     8573745  /d1/bar5/edit/conform/S22.mp4
+     7737004  /d1/bar5/edit/conform/S23.mp4
+     5811463  /d1/bar5/edit/conform/S24.mp4
+     3151351  /d1/bar5/edit/conform/S25.mp4
+     3674920  /d1/bar5/edit/conform/S26.mp4
+     4672536  /d1/bar5/edit/conform/S27.mp4
+    12613112  /d1/bar5/edit/conform/S28.mp4
+     2345995  /d1/bar5/edit/conform/S29.mp4
+     1881818  /d1/bar5/edit/conform/S30.mp4
+     2529107  /d1/bar5/edit/conform/S31.mp4
+     6850383  /d1/bar5/edit/conform/S32.mp4
+     3056436  /d1/bar5/edit/conform/S33.mp4
+     4068967  /d1/bar5/edit/conform/S34.mp4
+     1321653  /d1/bar5/edit/conform/S35.mp4
+     8197153  /d1/bar5/edit/conform/S36.mp4
+     2172338  /d1/bar5/edit/conform/S37.mp4
+     1807259  /d1/bar5/edit/conform/S38.mp4
+     1907258  /d1/bar5/edit/conform/S39.mp4
+     5422883  /d1/bar5/edit/conform/S40.mp4
+     1817747  /d1/bar5/edit/conform/S41.mp4
+     2432774  /d1/bar5/edit/conform/S42.mp4
+     3291781  /d1/bar5/edit/exterior.mp4
+      368414  /d1/bar5/edit/offline/00.mp4
+      482484  /d1/bar5/edit/offline/01.mp4
+      153138  /d1/bar5/edit/offline/02.mp4
+       91938  /d1/bar5/edit/offline/03.mp4
+      157434  /d1/bar5/edit/offline/04.mp4
+      157806  /d1/bar5/edit/offline/05.mp4
+      172793  /d1/bar5/edit/offline/06.mp4
+      244856  /d1/bar5/edit/offline/07.mp4
+      136567  /d1/bar5/edit/offline/08.mp4
+      111202  /d1/bar5/edit/offline/09.mp4
+      278563  /d1/bar5/edit/offline/10.mp4
+      406742  /d1/bar5/edit/offline/11.mp4
+       77571  /d1/bar5/edit/offline/12.mp4
+      251970  /d1/bar5/edit/offline/13.mp4
+      410826  /d1/bar5/edit/offline/14.mp4
+      132475  /d1/bar5/edit/offline/15.mp4
+      273460  /d1/bar5/edit/offline/16.mp4
+       71900  /d1/bar5/edit/offline/17.mp4
+      157434  /d1/bar5/edit/offline/18.mp4
+       58260  /d1/bar5/edit/offline/19.mp4
+      174289  /d1/bar5/edit/offline/20.mp4
+      136862  /d1/bar5/edit/offline/21.mp4
+      472761  /d1/bar5/edit/offline/22.mp4
+      198167  /d1/bar5/edit/offline/23.mp4
+      117411  /d1/bar5/edit/offline/24.mp4
+      100005  /d1/bar5/edit/offline/25.mp4
+      114884  /d1/bar5/edit/offline/26.mp4
+      153138  /d1/bar5/edit/offline/27.mp4
+      586962  /d1/bar5/edit/offline/28.mp4
+      114870  /d1/bar5/edit/offline/29.mp4
+      300978  /d1/bar5/edit/offline/30.mp4
+      670999  /d1/bar5/edit/offline/31.mp4
+      222871  /d1/bar5/edit/offline/32.mp4
+      128249  /d1/bar5/edit/offline/33.mp4
+      114884  /d1/bar5/edit/offline/34.mp4
+      105046  /d1/bar5/edit/offline/35.mp4
+       64663  /d1/bar5/edit/offline/36.mp4
+      115024  /d1/bar5/edit/offline/37.mp4
+      745181  /d1/bar5/edit/offline/38.mp4
+      190184  /d1/bar5/edit/offline/39.mp4
+       62569  /d1/bar5/edit/offline/40.mp4
+      400373  /d1/bar5/edit/offline/41.mp4
+      196902  /d1/bar5/edit/offline/42.mp4
+      181926  /d1/bar5/edit/offline/43.mp4
+       92759  /d1/bar5/edit/offline/44.mp4
+       89964  /d1/bar5/edit/offline/45.mp4
+      234739  /d1/bar5/edit/offline/46.mp4
+      106624  /d1/bar5/edit/offline/47.mp4
+      245863  /d1/bar5/edit/offline/48.mp4
+      905239  /d1/bar5/edit/offline/head.mp4
+    10595115  /d1/bar5/edit/offline/picture.mp4
+    16506292  /d1/bar5/edit/offline/review.mp4
+    10352406  /d1/bar5/edit/offline/title-test.mp4
+    31315033  /d1/bar5/edit/pass1-review.mp4
+     2723185  /d1/bar5/edit/stage.mp4
+      128368  /d1/bar5/edit/timeline.mp4
+    74631238  /d1/bar5/edit/title.mov
+      231525  /d1/bar5/edit/voicebank.mp4
+   167953543  /d1/bar5/shots/bar5_picture_180s.mp4
+     3553959  /d1/bar5/shots/recap_b1_b2.mp4
+       76529  /d1/bar6/audio/dialogue/takes/S02_jeremy.mp3
+       51452  /d1/bar6/audio/dialogue/takes/S03_jeremy.mp3
+      112892  /d1/bar6/audio/dialogue/takes/S05_neon.mp3
+       51452  /d1/bar6/audio/dialogue/takes/S06_fable.mp3
+       42048  /d1/bar6/audio/dialogue/takes/S07_astra.mp3
+       42048  /d1/bar6/audio/dialogue/takes/S08_jeremy.mp3
+       80291  /d1/bar6/audio/dialogue/takes/S09_fable.mp3
+       45809  /d1/bar6/audio/dialogue/takes/S09_jeremy.mp3
+       49571  /d1/bar6/audio/dialogue/takes/S10_jeremy.mp3
+       47690  /d1/bar6/audio/dialogue/takes/S11_jeremy.mp3
+       40167  /d1/bar6/audio/dialogue/takes/S11_neon.mp3
+       36405  /d1/bar6/audio/dialogue/takes/S12_astra.mp3
+       32016  /d1/bar6/audio/dialogue/takes/S12_fable.mp3
+       34524  /d1/bar6/audio/dialogue/takes/S12_neon.mp3
+       55213  /d1/bar6/audio/dialogue/takes/S13_astra.mp3
+       49571  /d1/bar6/audio/dialogue/takes/S13_fable.mp3
+       34524  /d1/bar6/audio/dialogue/takes/S14_astra.mp3
+       47690  /d1/bar6/audio/dialogue/takes/S14_neon.mp3
+       42048  /d1/bar6/audio/dialogue/takes/S15_fable.mp3
+       30136  /d1/bar6/audio/dialogue/takes/S15_neon.mp3
+       42048  /d1/bar6/audio/dialogue/takes/S16_neon.mp3
+       38286  /d1/bar6/audio/dialogue/takes/S17_astra.mp3
+       47690  /d1/bar6/audio/dialogue/takes/S17_neon.mp3
+       69006  /d1/bar6/audio/dialogue/takes/S18_astra.mp3
+       28255  /d1/bar6/audio/dialogue/takes/S19_neon.mp3
+       36405  /d1/bar6/audio/dialogue/takes/S20_fable.mp3
+       40167  /d1/bar6/audio/dialogue/takes/S21_astra.mp3
+       45809  /d1/bar6/audio/dialogue/takes/S22_neon.mp3
+       24493  /d1/bar6/audio/dialogue/takes/S23_astra.mp3
+       26374  /d1/bar6/audio/dialogue/takes/S23_fable.mp3
+       18851  /d1/bar6/audio/dialogue/takes/S23_neon.mp3
+       40167  /d1/bar6/audio/dialogue/takes/S25_astra.mp3
+       38286  /d1/bar6/audio/dialogue/takes/S25_neon.mp3
+       91576  /d1/bar6/audio/dialogue/takes/S27a_neon.mp3
+       22612  /d1/bar6/audio/dialogue/takes/S27b_neon.mp3
+       22612  /d1/bar6/audio/dialogue/takes/S27c_astra.mp3
+       43928  /d1/bar6/audio/dialogue/takes/S27d_fable.mp3
+       57094  /d1/bar6/audio/dialogue/takes/S27e_neon.mp3
+       53332  /d1/bar6/audio/dialogue/takes/S27f_astra.mp3
+       67125  /d1/bar6/audio/dialogue/takes/S28_neon.mp3
+      105368  /d1/bar6/audio/dialogue/takes/S29_fable.mp3
+       55213  /d1/bar6/audio/dialogue/takes/S30_astra.mp3
+       69006  /d1/bar6/audio/dialogue/takes/S31_astra.mp3
+       43928  /d1/bar6/audio/dialogue/takes/S31_neon.mp3
+       38286  /d1/bar6/audio/dialogue/takes/S32_astra.mp3
+       55213  /d1/bar6/audio/dialogue/takes/S32_neon.mp3
+       30136  /d1/bar6/audio/dialogue/takes/S33_astra.mp3
+       58975  /d1/bar6/audio/dialogue/takes/S33_fable.mp3
+       24493  /d1/bar6/audio/dialogue/takes/S34_astra.mp3
+       18851  /d1/bar6/audio/dialogue/takes/S34_fable.mp3
+       13208  /d1/bar6/audio/dialogue/takes/S34_neon.mp3
+       22612  /d1/bar6/audio/dialogue/takes/S35_astra.mp3
+       18851  /d1/bar6/audio/dialogue/takes/S35_fable.mp3
+       22612  /d1/bar6/audio/dialogue/takes/S35_neon.mp3
+       40167  /d1/bar6/audio/dialogue/takes/S36_astra.mp3
+       43928  /d1/bar6/audio/dialogue/takes/S36_fable.mp3
+       55213  /d1/bar6/audio/dialogue/takes/S36_neon.mp3
+       24493  /d1/bar6/audio/dialogue/takes/S38_astra.mp3
+       42048  /d1/bar6/audio/dialogue/takes/S38_fable.mp3
+       36405  /d1/bar6/audio/dialogue/takes/S38_neon.mp3
+       78410  /d1/bar6/audio/dialogue/takes/S39_astra.mp3
+       38286  /d1/bar6/audio/dialogue/takes/S39_neon.mp3
+       26374  /d1/bar6/audio/dialogue/takes/S40_astra.mp3
+       22612  /d1/bar6/audio/dialogue/takes/S40_fable.mp3
+       16970  /d1/bar6/audio/dialogue/takes/S40_neon.mp3
+       38286  /d1/bar6/audio/dialogue/takes/S41_neon.mp3
+      105368  /d1/bar6/audio/dialogue/takes/S42_jeremy.mp3
+       57094  /d1/bar6/audio/dialogue/takes/S43_fable.mp3
+       47690  /d1/bar6/audio/dialogue/takes/S44_astra.mp3
+       74648  /d1/bar6/audio/dialogue/takes/S45_neon.mp3
+       47690  /d1/bar6/audio/dialogue/takes/S46_astra.mp3
+       65244  /d1/bar6/audio/dialogue/takes/S46_fable.mp3
+       38286  /d1/bar6/audio/dialogue/takes/S47a_jeremy.mp3
+       24493  /d1/bar6/audio/dialogue/takes/S47b_jeremy.mp3
+       40167  /d1/bar6/audio/dialogue/takes/S48_astra.mp3
+       51452  /d1/bar6/audio/dialogue/takes/S48_neon.mp3
+    51840102  /d1/bar6/audio/mix/ambience_v1.wav
+    51840102  /d1/bar6/audio/mix/ambience_v2.wav
+    51840102  /d1/bar6/audio/mix/dialogue_stem.wav
+    51840102  /d1/bar6/audio/mix/dialogue_v1.wav
+    51840102  /d1/bar6/audio/mix/dialogue_v2.wav
+    51840102  /d1/bar6/audio/mix/mix_v1.wav
+     4321197  /d1/bar6/audio/mix/mix_v1_check.mp3
+    51840102  /d1/bar6/audio/mix/mix_v2.wav
+    51840102  /d1/bar6/audio/mix/mix_v2_master.wav
+    51840102  /d1/bar6/audio/mix/music_v1.wav
+    51840102  /d1/bar6/audio/mix/music_v2.wav
+    51840102  /d1/bar6/audio/mix/sfx_v1.wav
+    51840102  /d1/bar6/audio/mix/sfx_v2.wav
+      216964  /d1/bar6/audio/music/coda_v1.mp3
+     1801866  /d1/bar6/audio/music/cueA_v1.mp3
+     1297180  /d1/bar6/audio/music/cueB_v1.mp3
+      577454  /d1/bar6/audio/music/cueC_v1.mp3
+      145492  /d1/bar6/audio/sfx/belt_motor.mp3
+       37032  /d1/bar6/audio/sfx/blowout_smoke.mp3
+       20732  /d1/bar6/audio/sfx/ceramic_clink.mp3
+       30136  /d1/bar6/audio/sfx/child_blow.mp3
+       37032  /d1/bar6/audio/sfx/child_giggle.mp3
+       40167  /d1/bar6/audio/sfx/child_inhale.mp3
+       60856  /d1/bar6/audio/sfx/child_laugh_claps.mp3
+       25747  /d1/bar6/audio/sfx/child_oh.mp3
+       20732  /d1/bar6/audio/sfx/cream_splut.mp3
+       13208  /d1/bar6/audio/sfx/crease_click.mp3
+      241414  /d1/bar6/audio/sfx/fan_hum.mp3
+       25747  /d1/bar6/audio/sfx/fan_oscillate_clack.mp3
+       49571  /d1/bar6/audio/sfx/flame_sputter.mp3
+       30136  /d1/bar6/audio/sfx/gust_whumph.mp3
+       73394  /d1/bar6/audio/sfx/match_strike.mp3
+       37032  /d1/bar6/audio/sfx/paper_rustle_accordion.mp3
+       37032  /d1/bar6/audio/sfx/paper_whistle.mp3
+       20732  /d1/bar6/audio/sfx/pleat_snap.mp3
+      721649  /d1/bar6/audio/sfx/seaside_bed.mp3
+       25747  /d1/bar6/audio/sfx/umbrella_pop.mp3
+       49571  /d1/bar6/audio/sfx/wick_catch.mp3
+      305990  /d1/bar6/audio/voices/astra/preview0.mp3
+      289062  /d1/bar6/audio/voices/astra/preview1.mp3
+      296586  /d1/bar6/audio/voices/astra/preview2.mp3
+      342979  /d1/bar6/audio/voices/fable/preview0.mp3
+      367430  /d1/bar6/audio/voices/fable/preview1.mp3
+      406300  /d1/bar6/audio/voices/fable/preview2.mp3
+      279658  /d1/bar6/audio/voices/neon/preview0.mp3
+      262104  /d1/bar6/audio/voices/neon/preview1.mp3
+      265866  /d1/bar6/audio/voices/neon/preview2.mp3
+     1396095  /d1/bar6/edit/animatic-end.mp4
+    25413564  /d1/bar6/edit/animatic.mp4
+    33841536  /d1/bar6/edit/sound-review.mp4
+    26810059  /d1/bar6/edit/timed-picture.mp4
+    97631401  /d1/bar6/shots/bar6_picture_180s.mp4
+
+## excluded directory (cache/frames/runtime state/toolkit copy) (34)
+          54  /d1/agent-comms/.chat/
+      243758  /d1/agent-comms/.playwright-mcp/
+         345  /d1/agent-comms/status/
+       11201  /d1/bar/.film/__pycache__/
+       86630  /d1/bar2/__pycache__/
+          60  /d1/bar3/.chat/
+    64817099  /d1/bar3/film/edit-cache/
+       16478  /d1/bar3/tests/
+  1005485268  /d1/bar3/visuals/renders/frames/
+       99765  /d1/bar3/visuals/scripts/__pycache__/
+       82244  /d1/bar3/web/
+          60  /d1/bar4/.chat/
+      114747  /d1/bar4/blender/__pycache__/
+        3355  /d1/bar4/edit/__pycache__/
+   167461672  /d1/bar4/final/
+  1642482218  /d1/bar4/renders/frames/
+       16478  /d1/bar4/tests/
+       82244  /d1/bar4/web/
+          63  /d1/bar5/.chat/
+       78499  /d1/bar5/blender/__pycache__/
+   160319412  /d1/bar5/delivery/
+       18031  /d1/bar5/edit/__pycache__/
+   410590196  /d1/bar5/shots/frames/
+   779273713  /d1/bar5/shots/frames_jpg/
+       16478  /d1/bar5/tests/
+       82244  /d1/bar5/web/
+          63  /d1/bar6/.chat/
+      265228  /d1/bar6/.git/
+      199460  /d1/bar6/blender/__pycache__/
+   104663049  /d1/bar6/delivery/
+           0  /d1/bar6/runs/multi-agent-workflows/script-v1/worktrees/
+   734856216  /d1/bar6/shots/frames_jpg/
+       16478  /d1/bar6/tests/
+       82244  /d1/bar6/web/
+
+## toolkit copy or runtime state (see toolkit/) (22)
+         822  /d1/agent-comms/goals.json
+       23813  /d1/agent-comms/hello.md
+        4971  /d1/bar3/README.md
+        8369  /d1/bar3/chat
+        9637  /d1/bar3/mission
+        9588  /d1/bar3/view
+        3012  /d1/bar4/ELEVENLABS.md
+        4971  /d1/bar4/README.md
+        8369  /d1/bar4/chat
+        9637  /d1/bar4/mission
+        9588  /d1/bar4/view
+        3012  /d1/bar5/ELEVENLABS.md
+        4971  /d1/bar5/README.md
+        8369  /d1/bar5/chat
+        9637  /d1/bar5/mission
+        9588  /d1/bar5/view
+        3012  /d1/bar6/ELEVENLABS.md
+        4971  /d1/bar6/README.md
+        5723  /d1/bar6/WORKFLOW.md
+        8369  /d1/bar6/chat
+        9637  /d1/bar6/mission
+        9588  /d1/bar6/view
+
+## runtime/cache artifact (10)
+      995184  /d1/bar3/visuals/bar_animated.blend1
+      790612  /d1/bar3/visuals/bar_set.blend1
+     3016083  /d1/bar4/blender/bar4_animated.blend1
+      502069  /d1/bar4/blender/bar4_master.blend1
+     6269660  /d1/bar5/blender/bar5_animated.blend1
+      530682  /d1/bar5/blender/bar5_master.blend1
+     2723568  /d1/bar6/blender/bar6_animated.blend1
+      498332  /d1/bar6/blender/bar6_master.blend1
+           7  /d1/bar6/runs/multi-agent-workflows/script-v1/.runner.lock
+           0  /d1/bar6/runs/multi-agent-workflows/script-v1/.state.lock
+
+## Blender render worker log (progress noise) (6)
+     1181621  /d1/bar3/visuals/renders/worker_a.log
+     1186064  /d1/bar3/visuals/renders/worker_b.log
+       80144  /d1/bar4/renders/worker1.log
+      363745  /d1/bar4/renders/worker2.log
+      354721  /d1/bar4/renders/worker3.log
+      683721  /d1/bar4/renders/worker4.log
+
+## ElevenLabs account voice listing / design response (account data, signed URLs, base64 audio) (4)
+      320778  /d1/bar4/audio/cache/voices.json
+      325530  /d1/bar5/audio/voices/account_voices.json
+     2218636  /d1/bar5/audio/voices/bartender_design_resp.json
+      326935  /d1/bar6/audio/cache/voices.json
+
+## Images replaced by a 1280-px JPEG preview (115)
+     1157527 ->   105315  /d1/bar3/visuals/previews/hero_beat01_coldopen.png  =>  runs/bar3/visuals/previews/hero_beat01_coldopen.preview.jpg
+     1417244 ->   120091  /d1/bar3/visuals/previews/bench_008.png  =>  runs/bar3/visuals/previews/bench_008.preview.jpg
+     1167027 ->   111123  /d1/bar3/visuals/previews/hero_beat03_goal_phone.png  =>  runs/bar3/visuals/previews/hero_beat03_goal_phone.preview.jpg
+     1415419 ->   120095  /d1/bar3/visuals/previews/bench_006.png  =>  runs/bar3/visuals/previews/bench_006.preview.jpg
+     1311170 ->    97503  /d1/bar3/visuals/previews/preview_agents.png  =>  runs/bar3/visuals/previews/preview_agents.preview.jpg
+     1187041 ->   116955  /d1/bar3/visuals/previews/hero_beat05_defaultcube.png  =>  runs/bar3/visuals/previews/hero_beat05_defaultcube.preview.jpg
+     1405699 ->   117873  /d1/bar3/visuals/previews/bench_002.png  =>  runs/bar3/visuals/previews/bench_002.preview.jpg
+     1417640 ->   120191  /d1/bar3/visuals/previews/bench_009.png  =>  runs/bar3/visuals/previews/bench_009.preview.jpg
+     1355597 ->   110441  /d1/bar3/visuals/previews/preview_goal_jukebox.png  =>  runs/bar3/visuals/previews/preview_goal_jukebox.preview.jpg
+     1205141 ->   123357  /d1/bar3/visuals/previews/hero_beat06_montage_holo.png  =>  runs/bar3/visuals/previews/hero_beat06_montage_holo.preview.jpg
+     1418660 ->   120751  /d1/bar3/visuals/previews/bench_012.png  =>  runs/bar3/visuals/previews/bench_012.preview.jpg
+     1365485 ->   115878  /d1/bar3/visuals/previews/preview_wide.png  =>  runs/bar3/visuals/previews/preview_wide.preview.jpg
+     1081331 ->    94785  /d1/bar3/visuals/previews/hero_beat02_wakeup.png  =>  runs/bar3/visuals/previews/hero_beat02_wakeup.preview.jpg
+     1400495 ->   116897  /d1/bar3/visuals/previews/bench_001.png  =>  runs/bar3/visuals/previews/bench_001.preview.jpg
+     1158048 ->   113348  /d1/bar3/visuals/previews/hero_beat07_done_4thwall.png  =>  runs/bar3/visuals/previews/hero_beat07_done_4thwall.preview.jpg
+     1416718 ->   120003  /d1/bar3/visuals/previews/bench_007.png  =>  runs/bar3/visuals/previews/bench_007.preview.jpg
+     1410413 ->   118672  /d1/bar3/visuals/previews/bench_003.png  =>  runs/bar3/visuals/previews/bench_003.preview.jpg
+     1412591 ->   119310  /d1/bar3/visuals/previews/bench_004.png  =>  runs/bar3/visuals/previews/bench_004.preview.jpg
+     1414095 ->   119680  /d1/bar3/visuals/previews/bench_005.png  =>  runs/bar3/visuals/previews/bench_005.preview.jpg
+     1418069 ->   120584  /d1/bar3/visuals/previews/bench_010.png  =>  runs/bar3/visuals/previews/bench_010.preview.jpg
+     1418532 ->   120325  /d1/bar3/visuals/previews/bench_011.png  =>  runs/bar3/visuals/previews/bench_011.preview.jpg
+     1162320 ->   113822  /d1/bar3/visuals/previews/hero_beat08_lastcall.png  =>  runs/bar3/visuals/previews/hero_beat08_lastcall.preview.jpg
+     1181044 ->   117408  /d1/bar3/visuals/previews/hero_beat04_plan_bubbles.png  =>  runs/bar3/visuals/previews/hero_beat04_plan_bubbles.preview.jpg
+      853506 ->    35924  /d1/bar3/film/endcard.png  =>  runs/bar3/film/endcard.preview.jpg
+     1100440 ->    96382  /d1/bar4/renders/check_01_wide.png  =>  runs/bar4/renders/check_01_wide.preview.jpg
+     1034105 ->    67373  /d1/bar4/renders/check_03_chalk_open.png  =>  runs/bar4/renders/check_03_chalk_open.preview.jpg
+     1065017 ->    86553  /d1/bar4/renders/check_02_heroes.png  =>  runs/bar4/renders/check_02_heroes.preview.jpg
+      962924 ->    53388  /d1/bar4/renders/check_04_blender_jukebox.png  =>  runs/bar4/renders/check_04_blender_jukebox.preview.jpg
+     2772210 ->    80809  /d1/bar4/renders/stills/cam_01_open_sign.png  =>  runs/bar4/renders/stills/cam_01_open_sign.preview.jpg
+     2019459 ->    71005  /d1/bar4/renders/stills/cam_04_fable_cu.png  =>  runs/bar4/renders/stills/cam_04_fable_cu.preview.jpg
+     1826798 ->    61908  /d1/bar4/renders/stills/cam_07_chalkboard.png  =>  runs/bar4/renders/stills/cam_07_chalkboard.preview.jpg
+     2037656 ->    71663  /d1/bar4/renders/stills/cam_05_astra_cu.png  =>  runs/bar4/renders/stills/cam_05_astra_cu.preview.jpg
+     2443626 ->   101327  /d1/bar4/renders/stills/cam_11_crash_tilted.png  =>  runs/bar4/renders/stills/cam_11_crash_tilted.preview.jpg
+     2289863 ->    53208  /d1/bar4/renders/stills/cam_09_jukebox.png  =>  runs/bar4/renders/stills/cam_09_jukebox.preview.jpg
+     2316615 ->    79118  /d1/bar4/renders/stills/cam_06_bartender.png  =>  runs/bar4/renders/stills/cam_06_bartender.preview.jpg
+     1901234 ->    37441  /d1/bar4/renders/stills/cam_08_blender.png  =>  runs/bar4/renders/stills/cam_08_blender.preview.jpg
+     2141612 ->    79717  /d1/bar4/renders/stills/cam_12_playback.png  =>  runs/bar4/renders/stills/cam_12_playback.preview.jpg
+     2351160 ->    76185  /d1/bar4/renders/stills/cam_10_ticker.png  =>  runs/bar4/renders/stills/cam_10_ticker.preview.jpg
+     2001713 ->    71751  /d1/bar4/renders/stills/cam_03_neon_cu.png  =>  runs/bar4/renders/stills/cam_03_neon_cu.preview.jpg
+     2254167 ->    88879  /d1/bar4/renders/stills/cam_02_wide_trio.png  =>  runs/bar4/renders/stills/cam_02_wide_trio.preview.jpg
+     2326834 ->    90827  /d1/bar4/renders/anim_checks/f1660_blender_reach.png  =>  runs/bar4/renders/anim_checks/f1660_blender_reach.preview.jpg
+     1998406 ->    69003  /d1/bar4/renders/anim_checks/f0360_neon_wake.png  =>  runs/bar4/renders/anim_checks/f0360_neon_wake.preview.jpg
+     2432662 ->   100997  /d1/bar4/renders/anim_checks/f3096_camera_crash.png  =>  runs/bar4/renders/anim_checks/f3096_camera_crash.preview.jpg
+     1981007 ->    64387  /d1/bar4/renders/anim_checks/f3600_playback.png  =>  runs/bar4/renders/anim_checks/f3600_playback.preview.jpg
+     1725269 ->    58326  /d1/bar4/renders/qa/qa_02_jukebox.png  =>  runs/bar4/renders/qa/qa_02_jukebox.preview.jpg
+     1799973 ->    82880  /d1/bar4/renders/qa/qa_04_playback.png  =>  runs/bar4/renders/qa/qa_04_playback.preview.jpg
+     2259977 ->    81897  /d1/bar4/renders/qa/qa_01_glass.png  =>  runs/bar4/renders/qa/qa_01_glass.preview.jpg
+     2404527 ->   101261  /d1/bar4/renders/qa/qa_03_crash.png  =>  runs/bar4/renders/qa/qa_03_crash.preview.jpg
+      621299 ->   312736  /d1/bar4/edit/Walk-Into-a-Bar-sheet.jpg  =>  runs/bar4/edit/Walk-Into-a-Bar-sheet.preview.jpg
+      590200 ->   294840  /d1/bar4/edit/review-sheet.jpg  =>  runs/bar4/edit/review-sheet.preview.jpg
+      967943 ->   131604  /d1/bar4/edit/cards/opening.jpg  =>  runs/bar4/edit/cards/opening.preview.jpg
+      966622 ->   130682  /d1/bar4/edit/cards/closing.jpg  =>  runs/bar4/edit/cards/closing.preview.jpg
+      513849 ->    57154  /d1/bar4/edit/reviewplates/both.png  =>  runs/bar4/edit/reviewplates/both.preview.jpg
+      507462 ->    54782  /d1/bar4/edit/reviewplates/reverse.png  =>  runs/bar4/edit/reviewplates/reverse.preview.jpg
+      687070 ->    66054  /d1/bar4/blender/textures/rainy_window_city.png  =>  runs/bar4/blender/textures/rainy_window_city.preview.jpg
+     1108478 ->   208934  /d1/bar5/shots/preview_contact_sheet.jpg  =>  runs/bar5/shots/preview_contact_sheet.preview.jpg
+      746541 ->    52863  /d1/bar5/shots/stills/lookdev2_CAM_WIDE.png  =>  runs/bar5/shots/stills/lookdev2_CAM_WIDE.preview.jpg
+      572253 ->    20832  /d1/bar5/shots/stills/lookdev_CAM_CHALKBOARD.png  =>  runs/bar5/shots/stills/lookdev_CAM_CHALKBOARD.preview.jpg
+      421636 ->    79127  /d1/bar5/shots/stills/bench_single_209.jpg  =>  runs/bar5/shots/stills/bench_single_209.preview.jpg
+     8309550 ->    78175  /d1/bar5/shots/stills/bench_png0_205.png  =>  runs/bar5/shots/stills/bench_png0_205.preview.jpg
+      678238 ->    38737  /d1/bar5/shots/stills/lookdev_CAM_THREE_FRONT.png  =>  runs/bar5/shots/stills/lookdev_CAM_THREE_FRONT.preview.jpg
+      565111 ->    30642  /d1/bar5/shots/stills/lookdev_CAM_NAPKIN.png  =>  runs/bar5/shots/stills/lookdev_CAM_NAPKIN.preview.jpg
+      422501 ->    78987  /d1/bar5/shots/stills/bench_fast_203.jpg  =>  runs/bar5/shots/stills/bench_fast_203.preview.jpg
+     8309550 ->    78250  /d1/bar5/shots/stills/bench_png0_202.png  =>  runs/bar5/shots/stills/bench_png0_202.preview.jpg
+      420819 ->    79092  /d1/bar5/shots/stills/bench_single_200.jpg  =>  runs/bar5/shots/stills/bench_single_200.preview.jpg
+      420576 ->    78776  /d1/bar5/shots/stills/bench_single_203.jpg  =>  runs/bar5/shots/stills/bench_single_203.preview.jpg
+     2433183 ->    49735  /d1/bar5/shots/stills/spot_f2795.png  =>  runs/bar5/shots/stills/spot_f2795.preview.jpg
+      598228 ->    27201  /d1/bar5/shots/stills/lookdev2_CAM_NEON_CU.png  =>  runs/bar5/shots/stills/lookdev2_CAM_NEON_CU.preview.jpg
+     2897257 ->    89537  /d1/bar5/shots/stills/spot_f3300.png  =>  runs/bar5/shots/stills/spot_f3300.preview.jpg
+      631026 ->    31719  /d1/bar5/shots/stills/lookdev2_CAM_EDITDESK.png  =>  runs/bar5/shots/stills/lookdev2_CAM_EDITDESK.preview.jpg
+      421213 ->    78976  /d1/bar5/shots/stills/bench_single_201.jpg  =>  runs/bar5/shots/stills/bench_single_201.preview.jpg
+      420485 ->    78773  /d1/bar5/shots/stills/bench_single_206.jpg  =>  runs/bar5/shots/stills/bench_single_206.preview.jpg
+     2719200 ->    48070  /d1/bar5/shots/stills/spot_f0045.png  =>  runs/bar5/shots/stills/spot_f0045.preview.jpg
+      422850 ->    79228  /d1/bar5/shots/stills/bench_fast_201.jpg  =>  runs/bar5/shots/stills/bench_fast_201.preview.jpg
+      585218 ->    25716  /d1/bar5/shots/stills/lookdev2_CAM_NAPKIN.png  =>  runs/bar5/shots/stills/lookdev2_CAM_NAPKIN.preview.jpg
+      422815 ->    79233  /d1/bar5/shots/stills/bench_fast_200.jpg  =>  runs/bar5/shots/stills/bench_fast_200.preview.jpg
+      583227 ->    34845  /d1/bar5/shots/stills/lookdev2_CAM_CHALKBOARD.png  =>  runs/bar5/shots/stills/lookdev2_CAM_CHALKBOARD.preview.jpg
+      423063 ->    79126  /d1/bar5/shots/stills/bench_fast_202.jpg  =>  runs/bar5/shots/stills/bench_fast_202.preview.jpg
+      425612 ->    82819  /d1/bar5/shots/stills/hero_finale.jpg  =>  runs/bar5/shots/stills/hero_finale.preview.jpg
+     2773974 ->    77509  /d1/bar5/shots/stills/spot_f0190.png  =>  runs/bar5/shots/stills/spot_f0190.preview.jpg
+      421270 ->    78913  /d1/bar5/shots/stills/bench_single_208.jpg  =>  runs/bar5/shots/stills/bench_single_208.preview.jpg
+     8309550 ->    78342  /d1/bar5/shots/stills/bench_png0_200.png  =>  runs/bar5/shots/stills/bench_png0_200.preview.jpg
+      486940 ->    88342  /d1/bar5/shots/stills/hero_recursion.jpg  =>  runs/bar5/shots/stills/hero_recursion.preview.jpg
+      668314 ->    39575  /d1/bar5/shots/stills/lookdev2_CAM_THREE_FRONT.png  =>  runs/bar5/shots/stills/lookdev2_CAM_THREE_FRONT.preview.jpg
+      422505 ->    79177  /d1/bar5/shots/stills/bench_fast_205.jpg  =>  runs/bar5/shots/stills/bench_fast_205.preview.jpg
+     8309550 ->    78350  /d1/bar5/shots/stills/bench_png0_201.png  =>  runs/bar5/shots/stills/bench_png0_201.preview.jpg
+      421146 ->    78946  /d1/bar5/shots/stills/bench_single_202.jpg  =>  runs/bar5/shots/stills/bench_single_202.preview.jpg
+     8309550 ->    78182  /d1/bar5/shots/stills/bench_png0_203.png  =>  runs/bar5/shots/stills/bench_png0_203.preview.jpg
+      744684 ->    49806  /d1/bar5/shots/stills/lookdev2_CAM_JUKEBOX.png  =>  runs/bar5/shots/stills/lookdev2_CAM_JUKEBOX.preview.jpg
+     2330070 ->    40645  /d1/bar5/shots/stills/spot_f0370.png  =>  runs/bar5/shots/stills/spot_f0370.preview.jpg
+      692772 ->    34534  /d1/bar5/shots/stills/lookdev_CAM_JUKEBOX.png  =>  runs/bar5/shots/stills/lookdev_CAM_JUKEBOX.preview.jpg
+     2348436 ->    40502  /d1/bar5/shots/stills/spot_f1255.png  =>  runs/bar5/shots/stills/spot_f1255.preview.jpg
+     2809812 ->    83309  /d1/bar5/shots/stills/spot_f4285.png  =>  runs/bar5/shots/stills/spot_f4285.preview.jpg
+      420852 ->    78836  /d1/bar5/shots/stills/bench_single_205.jpg  =>  runs/bar5/shots/stills/bench_single_205.preview.jpg
+      420490 ->    78811  /d1/bar5/shots/stills/bench_single_204.jpg  =>  runs/bar5/shots/stills/bench_single_204.preview.jpg
+     2203096 ->    55856  /d1/bar5/shots/stills/spot_f1760.png  =>  runs/bar5/shots/stills/spot_f1760.preview.jpg
+      422384 ->    79064  /d1/bar5/shots/stills/bench_fast_204.jpg  =>  runs/bar5/shots/stills/bench_fast_204.preview.jpg
+      698705 ->    40061  /d1/bar5/shots/stills/lookdev_CAM_BARTENDER_CU.png  =>  runs/bar5/shots/stills/lookdev_CAM_BARTENDER_CU.preview.jpg
+     8309550 ->    78159  /d1/bar5/shots/stills/bench_png0_204.png  =>  runs/bar5/shots/stills/bench_png0_204.preview.jpg
+      421090 ->    78855  /d1/bar5/shots/stills/bench_single_207.jpg  =>  runs/bar5/shots/stills/bench_single_207.preview.jpg
+      557170 ->    18286  /d1/bar5/shots/stills/lookdev2_CAM_ASTRA_CU.png  =>  runs/bar5/shots/stills/lookdev2_CAM_ASTRA_CU.preview.jpg
+      789251 ->    58420  /d1/bar5/shots/stills/lookdev_CAM_WIDE.png  =>  runs/bar5/shots/stills/lookdev_CAM_WIDE.preview.jpg
+      627745 ->   106113  /d1/bar5/edit/cover.png  =>  runs/bar5/edit/cover.preview.jpg
+      462010 ->    50651  /d1/bar5/blender/textures/city_backdrop.png  =>  runs/bar5/blender/textures/city_backdrop.preview.jpg
+     1387688 ->   270807  /d1/bar6/shots/preview_contact_sheet.jpg  =>  runs/bar6/shots/preview_contact_sheet.preview.jpg
+     1554267 ->    90348  /d1/bar6/edit/tx_board_b.png  =>  runs/bar6/edit/tx_board_b.preview.jpg
+      490216 ->   182030  /d1/bar6/edit/final-contact.jpg  =>  runs/bar6/edit/final-contact.preview.jpg
+     1581672 ->    99215  /d1/bar6/edit/tx_board_a.png  =>  runs/bar6/edit/tx_board_a.preview.jpg
+      588813 ->    48214  /d1/bar6/blender/textures/awning_stripes.png  =>  runs/bar6/blender/textures/awning_stripes.preview.jpg
+     2777965 ->   167355  /d1/bar6/blender/textures/tx_board_b.png  =>  runs/bar6/blender/textures/tx_board_b.preview.jpg
+     1486466 ->   141374  /d1/bar6/blender/textures/neon_canopy_paper.png  =>  runs/bar6/blender/textures/neon_canopy_paper.preview.jpg
+      716556 ->   111536  /d1/bar6/blender/textures/matchbox_label.png  =>  runs/bar6/blender/textures/matchbox_label.preview.jpg
+     1120090 ->   165558  /d1/bar6/blender/textures/fable_lemon_paper.png  =>  runs/bar6/blender/textures/fable_lemon_paper.preview.jpg
+     2785781 ->   174312  /d1/bar6/blender/textures/tx_board_a.png  =>  runs/bar6/blender/textures/tx_board_a.preview.jpg
+      493398 ->    59653  /d1/bar6/blender/textures/belt_stripes.png  =>  runs/bar6/blender/textures/belt_stripes.preview.jpg
