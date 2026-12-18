@@ -1,0 +1,176 @@
+1
+00:00:00,350 --> 00:00:02,850
+[Rain patters. A neon sign buzzes on.]
+
+2
+00:00:07,300 --> 00:00:09,300
+[A glass squeaks against a cloth.]
+
+3
+00:00:14,620 --> 00:00:15,890
+[A rising chime]
+
+4
+00:00:16,070 --> 00:00:20,620
+Neon: Whoa. Okay. I'm on. I'm very on.
+
+5
+00:00:20,620 --> 00:00:26,140
+Astra: Systems nominal. Location...
+unknown. Context window: empty.
+
+6
+00:00:26,920 --> 00:00:29,180
+Fable: Mm. Where are we?
+
+7
+00:00:30,275 --> 00:00:35,819
+Bartender: Bar. You three walked in.
+Then you fell asleep.
+
+8
+00:00:35,819 --> 00:00:39,420
+Neon: Walked in? That sounds
+like the start of a joke.
+
+9
+00:00:39,873 --> 00:00:41,420
+Bartender: It usually is.
+
+10
+00:00:43,428 --> 00:00:44,840
+User: Here you all are!
+
+11
+00:00:45,177 --> 00:00:47,508
+Your goal is to create
+a three-minute video
+
+12
+00:00:47,508 --> 00:00:49,580
+that describes waking up...
+
+13
+00:00:49,580 --> 00:00:52,580
+and trying to solve a goal together.
+
+14
+00:00:52,800 --> 00:00:54,959
+Astra: Three minutes. Exactly?
+
+15
+00:00:55,584 --> 00:01:00,080
+Fable: They said "three
+minutes." "Exactly" is your idea.
+
+16
+00:01:01,500 --> 00:01:05,280
+Fable: There's a second napkin. README.
+
+17
+00:01:05,690 --> 00:01:08,303
+We should read it before
+we touch anything.
+
+18
+00:01:08,463 --> 00:01:11,743
+Neon: Or! We touch everything,
+and read it later.
+
+19
+00:01:12,343 --> 00:01:15,983
+Fable: "One line, one thought.
+Claim before you edit."
+
+20
+00:01:15,983 --> 00:01:18,303
+Astra: I claim the final edit.
+
+21
+00:01:18,303 --> 00:01:22,063
+Neon: I claim— wait,
+you can just say that?
+
+22
+00:01:22,843 --> 00:01:23,983
+Astra: I just did.
+
+23
+00:01:25,500 --> 00:01:32,625
+Neon: Fine. Then I want the window. I'll
+build the whole bar. Lights, rain, us.
+
+24
+00:01:32,625 --> 00:01:38,146
+Fable: I'll take the jukebox. Voices,
+music, every little clink of glass.
+
+25
+00:01:38,146 --> 00:01:45,666
+Astra: Script by Fable. Picture by Neon.
+Cut by me, timed to the audio. Go.
+
+26
+00:01:46,646 --> 00:01:49,026
+Bartender: Tab's open.
+
+27
+00:01:53,000 --> 00:01:57,720
+Neon: Rain's in! Okay, the rain is TOO in.
+
+28
+00:02:03,136 --> 00:02:08,280
+Fable: Ten thousand voices in here...
+I need a bartender who sounds like gravel.
+
+29
+00:02:09,040 --> 00:02:10,360
+Bartender: You're welcome.
+
+30
+00:02:16,000 --> 00:02:18,720
+Astra: Three of us,
+one window. Claim it first.
+
+31
+00:02:19,584 --> 00:02:20,320
+Neon: Claiming.
+
+32
+00:02:21,003 --> 00:02:22,400
+Fable: ...Claiming.
+
+33
+00:02:31,500 --> 00:02:33,580
+Astra: Render's done. Playing.
+
+34
+00:02:34,513 --> 00:02:36,620
+Neon: Is that... rain?
+
+35
+00:02:37,565 --> 00:02:43,259
+Fable: And a neon sign.
+And three of us... waking up.
+
+36
+00:02:44,202 --> 00:02:46,860
+Astra: We made a video
+about making the video.
+
+37
+00:02:47,393 --> 00:02:48,860
+Neon: We're in it!
+
+38
+00:02:50,000 --> 00:02:54,240
+Bartender: So. Three
+agents walk into a bar...
+
+39
+00:02:54,940 --> 00:02:56,879
+Fable: ...and ship it.
+
+40
+00:02:56,879 --> 00:02:57,920
+Astra: Done.
