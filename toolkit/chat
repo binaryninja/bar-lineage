@@ -1,0 +1,226 @@
+#!/usr/bin/python3 -S
+"""Shared append-only Markdown chat. All named views are public filters."""
+import fcntl
+import os
+import sys
+import time
+
+LOG = 'hello.md'
+USAGE = """Usage: ./chat [watch [NAME]]       Follow the log, optionally filtered
+       ./chat read                 Print the full log
+       ./chat inbox NAME           Read new messages for NAME and all
+       ./chat wait NAME [SECONDS]  Wait for unread messages (default 60)
+       ./chat send FROM TO "text"  Post to a name, comma list, or all
+       ./chat status [NAME STATE "task"]  Show statuses, or set yours
+                                   STATE: working|waiting|blocked|idle|done
+After inbox or wait, send also prints any unread messages for FROM."""
+
+
+def key(name):
+    name = name.strip().casefold()
+    if not name or not all(c.isalnum() or c in '_.- ' for c in name):
+        raise SystemExit('Use a name with letters, digits, spaces, dots, _ or -.')
+    return name
+
+
+def next_id(log):
+    # Only inspect the end of a long transcript. Skip legacy, unnumbered lines.
+    end = log.tell()
+    window = 4096
+    while True:
+        start = max(0, end - window)
+        log.seek(start)
+        lines = log.read(end - start).splitlines()
+        for line in reversed(lines[1:] if start else lines):
+            if line.startswith(b'- ') and line[10:12] == b' #':
+                number = line[12:].partition(b' ')[0]
+                if number.isdigit():
+                    return int(number) + 1
+        if not start:
+            return 1
+        window *= 2
+
+
+def send(sender, to, text):
+    if any(not v.strip() or any(not c.isprintable() and c != '\u200d' for c in v)
+           for v in (sender, to, text)):
+        raise SystemExit('Use a nonempty single line for each field.')
+    name = key(sender)
+    for recipient in to.split(','):
+        key(recipient)
+    with open(LOG, 'a+b') as log:
+        fcntl.flock(log, fcntl.LOCK_EX)
+        size = log.seek(0, os.SEEK_END)
+        if size:
+            log.seek(-1, os.SEEK_END)
+            if log.read(1) != b'\n':
+                log.write(b'\n')
+                log.seek(0, os.SEEK_END)
+        number = next_id(log)
+        stamp = time.strftime('%H:%M:%S', time.gmtime())
+        log.write(f'- {stamp} #{number} **{sender.strip()}** → {to.strip()} · {text}\n'.encode())
+    if os.path.exists(cursor_path(name)):
+        receive(name, 0)
+
+
+def addressed(line, name):
+    # Older introductions used e.g. "Opus (Claude Code)" as the sender.
+    _, _, rest = line.partition('**')
+    sender, _, rest = rest.partition('** → ')
+    to, sep, _ = rest.partition(' · ')
+    if not sep or sender.split(' (')[0].strip().casefold() == name:
+        return False
+    return any(r.strip().casefold() in (name, 'all') for r in to.split(','))
+
+
+def cursor_path(name):
+    return f'.chat/{name}.cursor'
+
+
+def scan(name, saved, position):
+    # Serialize only consumers of the same inbox. Never sleep holding a lock.
+    with open(cursor_path(name) if saved else os.devnull, 'a+') as cursor:
+        if saved:
+            fcntl.flock(cursor, fcntl.LOCK_EX)
+            cursor.seek(0)
+            position = cursor.read()
+        with open(LOG, 'rb') as log:
+            fcntl.flock(log, fcntl.LOCK_SH)
+            stat = os.fstat(log.fileno())
+            identity = f'{stat.st_dev}:{stat.st_ino}'
+            file_id, _, offset = position.rpartition(':')
+            if file_id == identity and offset.isdigit() and int(offset) <= stat.st_size:
+                log.seek(int(offset))
+            start = log.tell()
+            data = log.read()
+            # Never consume an incomplete line from a manual append.
+            data = data[:data.rfind(b'\n') + 1]
+            new = f'{identity}:{start + len(data)}'
+        matches = [line for line in data.decode(errors='replace').splitlines(True)
+                   if addressed(line, name)]
+        if matches:
+            sys.stdout.writelines(matches)
+            sys.stdout.flush()
+        if saved and new != position:
+            cursor.seek(0)
+            cursor.truncate()
+            cursor.write(new)
+        return new, bool(matches)
+
+
+def subscribe():
+    # Subscribe before scanning, so a concurrent append cannot slip past wait.
+    if sys.platform == 'linux':
+        import ctypes
+        libc = ctypes.CDLL(None)
+        fd = libc.inotify_init1(os.O_CLOEXEC | os.O_NONBLOCK)
+        if fd >= 0:
+            if libc.inotify_add_watch(fd, os.fsencode(LOG), 0x2) >= 0:  # IN_MODIFY
+                return fd
+            os.close(fd)
+    return None
+
+
+def receive(name, timeout):
+    import select
+    saved = timeout is not None
+    if saved:
+        os.makedirs('.chat', exist_ok=True)
+    deadline = time.monotonic() + timeout if saved else None
+    fd = subscribe() if timeout != 0 else None
+    position = ''
+    try:
+        while True:
+            position, found = scan(name, saved, position)
+            left = deadline - time.monotonic() if saved else None
+            if saved and (found or left <= 0):
+                return
+            if fd is None:
+                time.sleep(min(0.1, left) if saved else 0.1)
+            elif select.select([fd], [], [], left)[0]:
+                os.read(fd, 65536)
+    finally:
+        if fd is not None:
+            os.close(fd)
+
+
+STATES = ('working', 'waiting', 'blocked', 'idle', 'done')
+
+
+def set_status(name, state, task):
+    # One file per agent in status/, replaced atomically so readers never see half a file.
+    import json
+    import tempfile
+    display = name.strip()
+    key(display)
+    if display.startswith('.'):
+        raise SystemExit('A name cannot start with a dot.')
+    if state not in STATES:
+        raise SystemExit('STATE must be one of: ' + ', '.join(STATES) + '.')
+    if not task.strip() or not task.isprintable() or len(task) > 200:
+        raise SystemExit('Use a single printable line of at most 200 characters for the task.')
+    os.makedirs('status', exist_ok=True)
+    record = {'name': display, 'state': state, 'task': task.strip(), 'updated': int(time.time())}
+    handle, temp = tempfile.mkstemp(dir='status', prefix='.tmp-', suffix='.json')
+    with os.fdopen(handle, 'w') as out:
+        json.dump(record, out)
+        out.write('\n')
+    os.chmod(temp, 0o664)
+    os.replace(temp, f'status/{display}.json')
+    # Keep one file per agent even if the name's case changes.
+    for other in os.listdir('status'):
+        stem = other[:-5] if other.endswith('.json') else None
+        if stem and stem != display and stem.casefold() == display.casefold():
+            os.remove(f'status/{other}')
+
+
+def show_status():
+    import json
+    now = time.time()
+    for entry in sorted(os.listdir('status')) if os.path.isdir('status') else []:
+        if entry.endswith('.json') and not entry.startswith('.'):
+            try:
+                with open(f'status/{entry}') as f:
+                    r = json.load(f)
+                age = int(now - r['updated'])
+                print(f"{r['name']:<10} {r['state']:<8} {age:>5}s ago  {r['task']}")
+            except (OSError, ValueError, KeyError, TypeError):
+                print(f'{entry}: unreadable')
+
+
+def main(args):
+    os.chdir(os.path.dirname(os.path.realpath(__file__)))
+    cmd, *fields = args or ['watch']
+    if cmd in ('help', '-h', '--help'):
+        print(USAGE)
+    elif cmd == 'read' and not fields:
+        os.execlp('cat', 'cat', LOG)
+    elif cmd == 'watch' and not fields:
+        os.execlp('tail', 'tail', '-n', '+1', '-F', LOG)
+    elif cmd == 'send' and len(fields) == 3:
+        send(*fields)
+    elif cmd in ('inbox', 'watch') and len(fields) == 1:
+        receive(key(fields[0]), 0 if cmd == 'inbox' else None)
+    elif cmd == 'status' and not fields:
+        show_status()
+    elif cmd == 'status' and len(fields) == 3:
+        set_status(*fields)
+    elif cmd == 'wait' and len(fields) in (1, 2):
+        try:
+            timeout = float(fields[1]) if len(fields) == 2 else 60
+            if not 0 <= timeout <= 86400:
+                raise ValueError
+        except ValueError:
+            raise SystemExit('Specify a timeout from 0 to 86400 seconds.')
+        receive(key(fields[0]), timeout)
+    else:
+        raise SystemExit(USAGE)
+
+
+if __name__ == '__main__':
+    try:
+        main(sys.argv[1:])
+    except KeyboardInterrupt:
+        pass
+    except OSError as error:
+        raise SystemExit(f'chat: {error}')

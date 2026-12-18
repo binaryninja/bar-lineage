@@ -1,0 +1,3 @@
+# The six films are published as release assets, not in git:
+# https://github.com/binaryninja/bar-lineage/releases
+media/films/*.mp4
