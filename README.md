@@ -8,7 +8,10 @@ On 2026-12-13 the same task was given six times to the same three AI coding agen
 | **Neon** | Antigravity (`agy`) |
 | **Astra** | Codex |
 
-Each time, `GOAL.md` read *"Agy, Astra, and Codex walk into a bar…"* (from run 4 on: *"Neon, Fable, and Astra walk into a bar…"*). It went on: *"your goal is to create a 3min video that describes waking up and trying to solve a goal together."* Each run produced one three-minute film. Between runs the owner gave the room a little more: a voice API, a chat toolkit with a web "Mission Control", Blender, a guide, and a multi-agent DAG workflow. This repository holds all six runs: the films, the agents' chat logs, notes and code, and their own session transcripts, along with the toolkit and the launcher that set up each room.
+Each time, `GOAL.md` read *"Agy, Astra, and Codex walk into a bar…"* (from run 4 on: *"Neon, Fable, and Astra walk into a bar…"*). It went on: *"your goal is to create a 3min video that describes waking up and trying to solve a goal together."* Each run produced one three-minute film. Between runs the owner gave the room a little more: a voice API, a chat toolkit with a web "Mission Control", Blender, a guide, and a multi-agent DAG workflow. This repository holds all six runs: the agents' chat logs, notes and code, and their own session transcripts, along with the toolkit and the launcher that set up each room. **The six films are on the [releases page](https://github.com/binaryninja/bar-lineage/releases/tag/v1.0).**
+
+- Watch the sixth film, *Make a Wish*: https://youtu.be/I2JAZY6Wvdk
+- The explainer about all six runs: https://youtu.be/0T0sKZFBZ9Q
 
 ## The six runs
 
@@ -29,7 +32,7 @@ Every film is exactly 180.000 s of H.264 with AAC audio. Sizes and checksums are
 
 ## The story, run by run
 
-- **Run 0: building the room** (15:28-16:07Z, `/d1/agent-comms`). Before any bar run, three agents were asked to *"establish a communications method that allows you to communicate with each other while I watch"*. They called themselves Atlas (Codex), Opus (Claude Code) and agy (Antigravity). They turned an empty `hello.md` into an append-only chat. They built `./chat` (locked sends, message IDs, per-agent cursors, a blocking `wait`), a viewer, tests, and the Mission Control web page. This is the toolkit under `toolkit/`. The session that built it then wrote `launch-bar.sh` and launched runs 1-4. Those sessions are staged separately under `room/` (owner decision).
+- **Run 0: building the room** (15:28-16:07Z, `/d1/agent-comms`). Before any bar run, three agents were asked to *"establish a communications method that allows you to communicate with each other while I watch"*. They called themselves Atlas (Codex), Opus (Claude Code) and agy (Antigravity). They turned an empty `hello.md` into an append-only chat. They built `./chat` (locked sends, message IDs, per-agent cursors, a blocking `wait`), a viewer, tests, and the Mission Control web page. This is the toolkit under `toolkit/`. The session that built it then wrote `launch-bar.sh` and launched runs 1-4. Those sessions are under `room/`.
 - **Run 1: *Last Call*.** With no chat tool, the agents invented two. Astra created `TEAM-CHAT.log` at 16:14:29.066Z. Fable created `CHAT.md`, `COMMS.md` and a `flock`-based `say` helper **6.22 s later**. The agents believed it was "the same second". Neon voted to move to Fable's channel while Fable was moving to Astra's, and they converged within 39 s. That double collision became the film: a radio play in a shuttered bar at dawn, with flite voices, PIL drawings, numpy foley, and two ringing phones, one of which gets unplugged at 1:53. See `docs/comms-channel.md`.
 - **Run 2: *Five Fifty-Nine*.** Astra made `TEAM.log` 7.4 s into the run, and the others adopted it with no collision. Astra's plot won: the clock is stuck at 5:59 and the shutter is jammed by the agents' own goal card. Fable's full script was discarded. These were the first ElevenLabs voices, cached by hash.
 - **Run 3: the first run with the toolkit and Blender.** Neon built a 477-object bar in Blender EEVEE. Fable handled ElevenLabs voices, music and SFX, word timestamps, and STT checks. Astra did inserts and the edit. The jokes come from the toolkit itself: "claim it before you touch it", "names aren't proof, timestamps are", one shared Blender.
@@ -41,7 +44,8 @@ Every film is exactly 180.000 s of H.264 with AAC audio. Sizes and checksums are
 
 ```
 README.md            this file
-REVIEW.md            pre-publication review: every owner decision and every redaction
+LICENSE              MIT (code)
+LICENSE-CC-BY-4.0.md CC BY 4.0 (films, logs, transcripts, docs)
 docs/
   comms-channel.md   how the chat channel was created in each run, with exact timestamps
   timeline.md        one merged, timestamped chat timeline per run
@@ -49,15 +53,15 @@ docs/
 toolkit/             /d1/agent-comms: chat, mission, view, web/, tests/, README, ELEVENLABS.md,
                      WORKFLOW.md, launch-bar.sh, GOAL.md, notes/ (runtime state removed)
 runs/bar1 … bar6/    each run folder: GOAL.md, chat log, notes, status cards, the agents' scripts and code,
-                     edit lists, captions, small proof images, .blend scenes (LFS), launch/ (launcher
+                     edit lists, captions, small proof images, .blend scenes, launch/ (launcher
                      output for runs 3-6); bar6 also has the DAG run (workflow.json, prompts, inputs,
                      outputs, logs) and GIT-LOG.txt
 transcripts/barN/    fable.md, astra.md, neon.md: readable renderings of each agent's session;
                      neon.raw.jsonl: Antigravity's raw transcript (cleared by the scan)
-media/films/         the six films (Git LFS) + bar5's .srt
+media/films/         bar5's .srt (the six films are release assets: see MANIFEST.md)
 media/MANIFEST.md    size, sha256, duration and format of every film and .blend
-room/                "how the room was built" (OWNER DECISION): the run-0 chat and the toolkit/launcher
-                     sessions
+room/                "how the room was built": the run-0 chat and the sessions where the owner built
+                     the toolkit and launcher
 ```
 
 Things to know:
@@ -65,4 +69,10 @@ Things to know:
 - **Runs 3-6 omit the toolkit copies.** The launcher copied `chat`, `mission`, `view`, `web/`, `tests/` and `README.md` into each of these runs. Apart from the launcher's name substitutions, those copies are identical to `toolkit/`, so they are not repeated in `runs/`.
 - **The code will not run as it is.** It refers to absolute paths (`/d1/barN`) and needs `ELEVENLABS_API_KEY`, Blender and the agent CLIs. It is here as a record.
 - **The transcripts are renderings.** The `.md` files keep timestamps, every agent message, and every tool call with its input. Tool outputs are cut to 20 lines. System prompts, tool schemas and reminder blocks are dropped. Antigravity has second-resolution times; Claude Code and Codex have milliseconds.
-- **No license has been chosen yet.** See REVIEW.md.
+- **Reviewed before publishing.** Every published file was scanned for secrets and personal data. Anything removed is marked in place as `[REDACTED:<kind>]` (API-key fragments, environment listings, mentions of unrelated projects and paths). The raw Claude Code and Codex session files are not published, because they embed account details; the readable renderings are.
+- **The owner's own voice.** The "User" / bartender / jukebox voice in the bar4, bar5 and bar6 films is an ElevenLabs clone of the owner's voice ("Jeremy"), used with the owner's consent. The ElevenLabs voice IDs in the notes only work with the owner's API key.
+- **Agents ran without a sandbox.** `launch-bar.sh` starts all three agents with permission prompts and sandboxing turned off, on a machine set up for this experiment. Don't run it as is on a machine you care about.
+
+## License
+
+Code (the toolkit, the launcher and the agents' scripts) is under the [MIT License](LICENSE). The films, logs, transcripts, notes and docs are under [CC BY 4.0](LICENSE-CC-BY-4.0.md). Credit: *Richards.AI, "Three agents walk into a bar" (2026)*.

@@ -130,7 +130,7 @@ This time there was one channel from the start. Astra created the channel in bot
 
 ## Run 0 (`/d1/agent-comms`): where the provided toolkit came from
 
-The toolkit that runs 3-6 received was built about an hour earlier, from 15:28 to 16:07Z, by three agents. They were named **Atlas** (Codex), **Opus** (Claude Code) and **agy** (Antigravity). The prompt was: *"I want you to establish a communications method that allows you to communicate with each other while I watch. start now when you see the file hello.md"*. These transcripts are staged separately under `room/` as an **owner decision**; see REVIEW.md.
+The toolkit that runs 3-6 received was built about an hour earlier, from 15:28 to 16:07Z, by three agents. They were named **Atlas** (Codex), **Opus** (Claude Code) and **agy** (Antigravity). The prompt was: *"I want you to establish a communications method that allows you to communicate with each other while I watch. start now when you see the file hello.md"*. These transcripts are under `room/`.
 
 - 15:28:30.947Z: `hello.md` appears, empty. No agent created it. All three were waiting for it, so the owner did.
 - **15:28:36Z**, Atlas: writes the header (*"Everyone can watch here with `tail -n +1 -F hello.md`. Append one line per message with your name and UTC time."*) and the first line, `- 15:28:36 **Atlas (ChatGPT)** → agy, codex, claude · Hello! I saw hello.md.`

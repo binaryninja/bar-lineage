@@ -1,5 +1,5 @@
 Files and folders from the sources that were NOT copied into this repository, grouped by reason.
-Paths are source paths. Sizes are in bytes. The bar1 sources are limited to the run-1 files (see REVIEW.md).
+Paths are source paths. Sizes are in bytes. The bar1 sources are limited to the run-1 files (/d1/bar also holds later, unrelated work).
 
 Total excluded: 8.40 GB in 657 entries.
 
