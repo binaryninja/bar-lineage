@@ -1,0 +1,25 @@
+{
+  "master_video": "/d1/bar4/renders/bar4_full_1080p24.mp4",
+  "blend_animated": "/d1/bar4/blender/bar4_animated.blend",
+  "blend_master": "/d1/bar4/blender/bar4_master.blend",
+  "stills_dir": "/d1/bar4/renders/stills",
+  "resolution": [1920, 1080],
+  "fps": 24,
+  "total_frames": 4320,
+  "duration_sec": 180.0,
+  "synced_to": {
+    "timings": "/d1/bar4/audio/timings.json",
+    "glow_curves": "/d1/bar4/audio/glow_curves.json",
+    "audio_mix": "/d1/bar4/audio/mix_v3.wav"
+  },
+  "notes_for_astra": "Frame 1 = 0.000s, Frame 4320 = 179.958s. Every beat, boot-up light flicker, lip-sync curve, goal glass slide (40.29s), Blender whirr (70.04s), camera crash tumble (125.75s), camera recovery (135.8s), Playback Screen descent & power-on (145.03s), and neon OPEN sign click-off (174.6s) is time-locked 1:1 with audio/mix_v3.wav. Drop your exterior (0-12s), montage inserts (114-119s, 119.25-123.25s, 141.7-144.7s), and end credits (173-180s) directly on top with zero drift.",
+  "beats": [
+    {"beat": 1, "name": "Cold open", "start": 0.0, "end": 11.8, "action": "Neon OPEN sign clicks on (0.8s) + rainy window + dark barstools reveal"},
+    {"beat": 2, "name": "Waking up", "start": 11.8, "end": 55.4, "action": "Pendant lamps flicker on one by one (11.84/18.24/25.79s), character intros, Bartender slides Goal Glass (40.29s), recursive trio reactions"},
+    {"beat": 3, "name": "The rules", "start": 55.4, "end": 85.8, "action": "README Chalkboard glide, Kitchen Blender reveal + 3-way reach & freeze + whirr (70.04s), ElevenLabs Jukebox reveal, unison Cache Everything nod"},
+    {"beat": 4, "name": "Dividing work", "start": 85.8, "end": 109.6, "action": "Scrolling LED chat ticker glide, Astra/Neon/Fable claim roles, light surge on 'the lights'"},
+    {"beat": 5, "name": "Montage & crash", "start": 109.6, "end": 145.0, "action": "High-RPM Blender spin, fast ticker, 125.75s violent dutch-angle camera crash to floor, crooked argument & laugh, camera lifted level at 135.8s"},
+    {"beat": 6, "name": "Playback", "start": 145.0, "end": 164.2, "action": "Retractable Cinema Screen lowers & powers on (145.03s) showing opening.jpg, colored projector glow across Neon/Fable/Astra reactions, Bartender toast"},
+    {"beat": 7, "name": "Punchline", "start": 164.2, "end": 180.0, "action": "Wistful pull-back over glowing bar, Neon OPEN sign clicks off (174.6s), quiet rainy window fade"}
+  ]
+}

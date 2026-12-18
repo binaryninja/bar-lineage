@@ -1,0 +1,270 @@
+# git log of /d1/bar6/.git (the .git directory itself is not published)
+
+commit 63f20d5539e743974aba6127b5005804b8052f40
+Author: Fable <fable@bar6.local>
+Date:   2026-12-13T15:19:31-05:00
+
+    Audio mix v2 (stretched cues, loudnorm master)
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+
+ audio/mix/mix.py | 11 +++++++----
+ 1 file changed, 7 insertions(+), 4 deletions(-)
+commit a526c67ec0f9a860563d2e1b7d5b916ac2156c7b
+Author: Fable <fable@bar6.local>
+Date:   2026-12-13T14:24:02-05:00
+
+    Audio: cast voices, SFX palette, score plans, dialogue placement, mix v1; locked script
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+
+ audio/dialogue/lines_iter2.json           |  534 ++++++++
+ audio/dialogue/lines_lock.json            |  527 ++++++++
+ audio/dialogue/place.py                   |   66 +
+ audio/dialogue/qa.py                      |   29 +
+ audio/dialogue/takes/S02_jeremy.json      |    1 +
+ audio/dialogue/takes/S02_jeremy.stt.json  |    1 +
+ audio/dialogue/takes/S03_jeremy.json      |    1 +
+ audio/dialogue/takes/S03_jeremy.stt.json  |    1 +
+ audio/dialogue/takes/S05_neon.json        |    1 +
+ audio/dialogue/takes/S05_neon.stt.json    |    1 +
+ audio/dialogue/takes/S06_fable.json       |    1 +
+ audio/dialogue/takes/S06_fable.stt.json   |    1 +
+ audio/dialogue/takes/S07_astra.json       |    1 +
+ audio/dialogue/takes/S07_astra.stt.json   |    1 +
+ audio/dialogue/takes/S08_jeremy.json      |    1 +
+ audio/dialogue/takes/S08_jeremy.stt.json  |    1 +
+ audio/dialogue/takes/S09_fable.json       |    1 +
+ audio/dialogue/takes/S09_fable.stt.json   |    1 +
+ audio/dialogue/takes/S09_jeremy.json      |    1 +
+ audio/dialogue/takes/S09_jeremy.stt.json  |    1 +
+ audio/dialogue/takes/S10_jeremy.json      |    1 +
+ audio/dialogue/takes/S10_jeremy.stt.json  |    1 +
+ audio/dialogue/takes/S11_jeremy.json      |    1 +
+ audio/dialogue/takes/S11_jeremy.stt.json  |    1 +
+ audio/dialogue/takes/S11_neon.json        |    1 +
+ audio/dialogue/takes/S11_neon.stt.json    |    1 +
+ audio/dialogue/takes/S12_astra.json       |    1 +
+ audio/dialogue/takes/S12_astra.stt.json   |    1 +
+ audio/dialogue/takes/S12_fable.json       |    1 +
+ audio/dialogue/takes/S12_fable.stt.json   |    1 +
+ audio/dialogue/takes/S12_neon.json        |    1 +
+ audio/dialogue/takes/S12_neon.stt.json    |    1 +
+ audio/dialogue/takes/S13_astra.json       |    1 +
+ audio/dialogue/takes/S13_astra.stt.json   |    1 +
+ audio/dialogue/takes/S13_fable.json       |    1 +
+ audio/dialogue/takes/S13_fable.stt.json   |    1 +
+ audio/dialogue/takes/S14_astra.json       |    1 +
+ audio/dialogue/takes/S14_astra.stt.json   |    1 +
+ audio/dialogue/takes/S14_neon.json        |    1 +
+ audio/dialogue/takes/S14_neon.stt.json    |    1 +
+ audio/dialogue/takes/S15_fable.json       |    1 +
+ audio/dialogue/takes/S15_fable.stt.json   |    1 +
+ audio/dialogue/takes/S15_neon.json        |    1 +
+ audio/dialogue/takes/S15_neon.stt.json    |    1 +
+ audio/dialogue/takes/S16_neon.json        |    1 +
+ audio/dialogue/takes/S16_neon.stt.json    |    1 +
+ audio/dialogue/takes/S17_astra.json       |    1 +
+ audio/dialogue/takes/S17_astra.stt.json   |    1 +
+ audio/dialogue/takes/S17_neon.json        |    1 +
+ audio/dialogue/takes/S17_neon.stt.json    |    1 +
+ audio/dialogue/takes/S18_astra.json       |    1 +
+ audio/dialogue/takes/S18_astra.stt.json   |    1 +
+ audio/dialogue/takes/S19_neon.json        |    1 +
+ audio/dialogue/takes/S19_neon.stt.json    |    1 +
+ audio/dialogue/takes/S20_fable.json       |    1 +
+ audio/dialogue/takes/S20_fable.stt.json   |    1 +
+ audio/dialogue/takes/S21_astra.json       |    1 +
+ audio/dialogue/takes/S21_astra.stt.json   |    1 +
+ audio/dialogue/takes/S22_neon.json        |    1 +
+ audio/dialogue/takes/S22_neon.stt.json    |    1 +
+ audio/dialogue/takes/S23_astra.json       |    1 +
+ audio/dialogue/takes/S23_astra.stt.json   |    1 +
+ audio/dialogue/takes/S23_fable.json       |    1 +
+ audio/dialogue/takes/S23_fable.stt.json   |    1 +
+ audio/dialogue/takes/S23_neon.json        |    1 +
+ audio/dialogue/takes/S23_neon.stt.json    |    1 +
+ audio/dialogue/takes/S25_astra.json       |    1 +
+ audio/dialogue/takes/S25_astra.stt.json   |    1 +
+ audio/dialogue/takes/S25_neon.json        |    1 +
+ audio/dialogue/takes/S25_neon.stt.json    |    1 +
+ audio/dialogue/takes/S27a_neon.json       |    1 +
+ audio/dialogue/takes/S27a_neon.stt.json   |    1 +
+ audio/dialogue/takes/S27b_neon.json       |    1 +
+ audio/dialogue/takes/S27b_neon.stt.json   |    1 +
+ audio/dialogue/takes/S27c_astra.json      |    1 +
+ audio/dialogue/takes/S27c_astra.stt.json  |    1 +
+ audio/dialogue/takes/S27d_fable.json      |    1 +
+ audio/dialogue/takes/S27d_fable.stt.json  |    1 +
+ audio/dialogue/takes/S27e_neon.json       |    1 +
+ audio/dialogue/takes/S27e_neon.stt.json   |    1 +
+ audio/dialogue/takes/S27f_astra.json      |    1 +
+ audio/dialogue/takes/S27f_astra.stt.json  |    1 +
+ audio/dialogue/takes/S28_neon.json        |    1 +
+ audio/dialogue/takes/S28_neon.stt.json    |    1 +
+ audio/dialogue/takes/S29_fable.json       |    1 +
+ audio/dialogue/takes/S29_fable.stt.json   |    1 +
+ audio/dialogue/takes/S30_astra.json       |    1 +
+ audio/dialogue/takes/S30_astra.stt.json   |    1 +
+ audio/dialogue/takes/S31_astra.json       |    1 +
+ audio/dialogue/takes/S31_astra.stt.json   |    1 +
+ audio/dialogue/takes/S31_neon.json        |    1 +
+ audio/dialogue/takes/S31_neon.stt.json    |    1 +
+ audio/dialogue/takes/S32_astra.json       |    1 +
+ audio/dialogue/takes/S32_astra.stt.json   |    1 +
+ audio/dialogue/takes/S32_neon.json        |    1 +
+ audio/dialogue/takes/S32_neon.stt.json    |    1 +
+ audio/dialogue/takes/S33_astra.json       |    1 +
+ audio/dialogue/takes/S33_astra.stt.json   |    1 +
+ audio/dialogue/takes/S33_fable.json       |    1 +
+ audio/dialogue/takes/S33_fable.stt.json   |    1 +
+ audio/dialogue/takes/S34_astra.json       |    1 +
+ audio/dialogue/takes/S34_astra.stt.json   |    1 +
+ audio/dialogue/takes/S34_fable.json       |    1 +
+ audio/dialogue/takes/S34_fable.stt.json   |    1 +
+ audio/dialogue/takes/S34_neon.json        |    1 +
+ audio/dialogue/takes/S34_neon.stt.json    |    1 +
+ audio/dialogue/takes/S35_astra.json       |    1 +
+ audio/dialogue/takes/S35_astra.stt.json   |    1 +
+ audio/dialogue/takes/S35_fable.json       |    1 +
+ audio/dialogue/takes/S35_fable.stt.json   |    1 +
+ audio/dialogue/takes/S35_neon.json        |    1 +
+ audio/dialogue/takes/S35_neon.stt.json    |    1 +
+ audio/dialogue/takes/S36_astra.json       |    1 +
+ audio/dialogue/takes/S36_astra.stt.json   |    1 +
+ audio/dialogue/takes/S36_fable.json       |    1 +
+ audio/dialogue/takes/S36_fable.stt.json   |    1 +
+ audio/dialogue/takes/S36_neon.json        |    1 +
+ audio/dialogue/takes/S36_neon.stt.json    |    1 +
+ audio/dialogue/takes/S38_astra.json       |    1 +
+ audio/dialogue/takes/S38_astra.stt.json   |    1 +
+ audio/dialogue/takes/S38_fable.json       |    1 +
+ audio/dialogue/takes/S38_fable.stt.json   |    1 +
+ audio/dialogue/takes/S38_neon.json        |    1 +
+ audio/dialogue/takes/S38_neon.stt.json    |    1 +
+ audio/dialogue/takes/S39_astra.json       |    1 +
+ audio/dialogue/takes/S39_astra.stt.json   |    1 +
+ audio/dialogue/takes/S39_neon.json        |    1 +
+ audio/dialogue/takes/S39_neon.stt.json    |    1 +
+ audio/dialogue/takes/S40_astra.json       |    1 +
+ audio/dialogue/takes/S40_astra.stt.json   |    1 +
+ audio/dialogue/takes/S40_fable.json       |    1 +
+ audio/dialogue/takes/S40_fable.stt.json   |    1 +
+ audio/dialogue/takes/S40_neon.json        |    1 +
+ audio/dialogue/takes/S40_neon.stt.json    |    1 +
+ audio/dialogue/takes/S41_neon.json        |    1 +
+ audio/dialogue/takes/S41_neon.stt.json    |    1 +
+ audio/dialogue/takes/S42_jeremy.json      |    1 +
+ audio/dialogue/takes/S42_jeremy.stt.json  |    1 +
+ audio/dialogue/takes/S43_fable.json       |    1 +
+ audio/dialogue/takes/S43_fable.stt.json   |    1 +
+ audio/dialogue/takes/S44_astra.json       |    1 +
+ audio/dialogue/takes/S44_astra.stt.json   |    1 +
+ audio/dialogue/takes/S45_neon.json        |    1 +
+ audio/dialogue/takes/S45_neon.stt.json    |    1 +
+ audio/dialogue/takes/S46_astra.json       |    1 +
+ audio/dialogue/takes/S46_astra.stt.json   |    1 +
+ audio/dialogue/takes/S46_fable.json       |    1 +
+ audio/dialogue/takes/S46_fable.stt.json   |    1 +
+ audio/dialogue/takes/S47a_jeremy.json     |    1 +
+ audio/dialogue/takes/S47a_jeremy.stt.json |    1 +
+ audio/dialogue/takes/S47b_jeremy.json     |    1 +
+ audio/dialogue/takes/S47b_jeremy.stt.json |    1 +
+ audio/dialogue/takes/S48_astra.json       |    1 +
+ audio/dialogue/takes/S48_astra.stt.json   |    1 +
+ audio/dialogue/takes/S48_neon.json        |    1 +
+ audio/dialogue/takes/S48_neon.stt.json    |    1 +
+ audio/dialogue/timings.json               | 2071 +++++++++++++++++++++++++++++
+ audio/dialogue/tts.py                     |   28 +
+ audio/mix/mix.py                          |   85 ++
+ audio/mix/mix_v1.stt.json                 |    1 +
+ audio/music/coda.plan.json                |   36 +
+ audio/music/coda_v1.request.json          |   38 +
+ audio/music/cueA.plan.json                |  119 ++
+ audio/music/cueA_v1.request.json          |  121 ++
+ audio/music/cueB.plan.json                |   84 ++
+ audio/music/cueB_v1.request.json          |   86 ++
+ audio/music/cueC.plan.json                |   77 ++
+ audio/music/cueC_v1.request.json          |   79 ++
+ audio/music/music.py                      |   14 +
+ audio/music/plan_probe.json               |    1 +
+ audio/sfx/belt_motor.json                 |    5 +
+ audio/sfx/blowout_smoke.json              |    5 +
+ audio/sfx/ceramic_clink.json              |    5 +
+ audio/sfx/child_blow.json                 |    5 +
+ audio/sfx/child_giggle.json               |    5 +
+ audio/sfx/child_inhale.json               |    5 +
+ audio/sfx/child_laugh_claps.json          |    5 +
+ audio/sfx/child_oh.json                   |    5 +
+ audio/sfx/cream_splut.json                |    5 +
+ audio/sfx/crease_click.json               |    5 +
+ audio/sfx/fan_hum.json                    |    5 +
+ audio/sfx/fan_oscillate_clack.json        |    5 +
+ audio/sfx/flame_sputter.json              |    5 +
+ audio/sfx/gust_whumph.json                |    5 +
+ audio/sfx/match_strike.json               |    5 +
+ audio/sfx/paper_rustle_accordion.json     |    5 +
+ audio/sfx/paper_whistle.json              |    5 +
+ audio/sfx/pleat_snap.json                 |    5 +
+ audio/sfx/seaside_bed.json                |    5 +
+ audio/sfx/sfx.py                          |   14 +
+ audio/sfx/umbrella_pop.json               |    5 +
+ audio/sfx/wick_catch.json                 |    5 +
+ audio/voices/analyze.py                   |    8 +
+ audio/voices/astra/preview0.stt.txt       |    1 +
+ audio/voices/astra/preview1.stt.txt       |    1 +
+ audio/voices/astra/preview2.stt.txt       |    1 +
+ audio/voices/astra/previews.json          |   17 +
+ audio/voices/astra/request.json           |    6 +
+ audio/voices/astra/saved.json             |    1 +
+ audio/voices/design.py                    |   20 +
+ audio/voices/fable/preview0.stt.txt       |    1 +
+ audio/voices/fable/preview1.stt.txt       |    1 +
+ audio/voices/fable/preview2.stt.txt       |    1 +
+ audio/voices/fable/previews.json          |   17 +
+ audio/voices/fable/request.json           |    6 +
+ audio/voices/fable/saved.json             |    1 +
+ audio/voices/neon/preview0.stt.txt        |    1 +
+ audio/voices/neon/preview1.stt.txt        |    1 +
+ audio/voices/neon/preview2.stt.txt        |    1 +
+ audio/voices/neon/previews.json           |   17 +
+ audio/voices/neon/request.json            |    6 +
+ audio/voices/neon/saved.json              |    1 +
+ notes/cast.md                             |   11 +
+ notes/script-brief.md                     |    2 +-
+ notes/script-iter2.md                     |  807 +++++++++++
+ notes/script-v1-workflow.json             |    6 +-
+ notes/script.md                           |  809 +++++++++++
+ 217 files changed, 6007 insertions(+), 4 deletions(-)
+commit 47c35dad3b2599aacf8e0f1ffb796bfe6bc3a0d5
+Author: Fable <fable@bar6.local>
+Date:   2026-12-13T13:19:56-05:00
+
+    Initial bar6 workspace
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+
+ .gitignore                    |   16 +
+ ELEVENLABS.md                 |   52 ++
+ GOAL.md                       |    3 +
+ README.md                     |  101 ++++
+ WORKFLOW.md                   |   86 +++
+ chat                          |  226 ++++++++
+ goals.json                    |    8 +
+ mission                       |  240 ++++++++
+ notes/Fable-history.md        |  246 +++++++++
+ notes/pitches.md              |   12 +
+ notes/script-brief.md         |   29 +
+ notes/script-v1-workflow.json |  100 ++++
+ tests/chat-test.sh            |  128 +++++
+ tests/mission-test.py         |  245 +++++++++
+ view                          |  315 +++++++++++
+ web/app.js                    | 1203 +++++++++++++++++++++++++++++++++++++++++
+ web/crew.svg                  |   80 +++
+ web/index.html                |  168 ++++++
+ web/polish.css                |  108 ++++
+ web/style.css                 | 1149 +++++++++++++++++++++++++++++++++++++++
+ 20 files changed, 4515 insertions(+)

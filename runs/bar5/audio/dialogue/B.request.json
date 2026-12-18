@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model_id": "eleven_v3",
+  "inputs": [
+   {
+    "text": "Three minutes. Exactly?",
+    "voice_id": "vJz7FP0ctNmfalcl89rt"
+   },
+   {
+    "text": "[amused] They said \"three minutes.\" \"Exactly\" is your idea.",
+    "voice_id": "lCRGRkL8hSvyCK0gosFc"
+   }
+  ]
+ },
+ "speakers": [
+  "ASTRA",
+  "FABLE"
+ ]
+}

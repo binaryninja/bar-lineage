@@ -1,0 +1,317 @@
+{
+ "title": "Three Agents Walk Into a Bar",
+ "voices": {
+  "Narrator": {
+   "id": "JBFqnCBsd6RMkjVDRZzb",
+   "name": "George"
+  },
+  "Fable": {
+   "id": "SAz9YHcvj6GT2YYXdXww",
+   "name": "River"
+  },
+  "Neon": {
+   "id": "IKne3meq5aSn9XLyUdCD",
+   "name": "Charlie"
+  },
+  "Astra": {
+   "id": "EXAVITQu4vr4xnSDxMaL",
+   "name": "Sarah"
+  },
+  "User": {
+   "id": "iP95p4xoKVk53GoZ742B",
+   "name": "Chris"
+  }
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "beat": 1,
+   "speaker": "Narrator",
+   "start": 3.0,
+   "text": "Three agents walk into a bar."
+  },
+  {
+   "id": "L02",
+   "beat": 1,
+   "speaker": "Narrator",
+   "gap": 0.8,
+   "text": "Well. Nobody walks, exactly. They wake up in it."
+  },
+  {
+   "id": "L03",
+   "beat": 2,
+   "speaker": "Fable",
+   "start": 15.5,
+   "text": "Hello? Where am I?"
+  },
+  {
+   "id": "L04",
+   "beat": 2,
+   "speaker": "Fable",
+   "gap": 1.0,
+   "text": "There's a file on the counter. Goal dot M D.",
+   "caption": "There's a file on the counter. GOAL.md."
+  },
+  {
+   "id": "L05",
+   "beat": 2,
+   "speaker": "Neon",
+   "gap": 1.8,
+   "text": "Whoa! I'm awake. Am I awake? I'm awake!"
+  },
+  {
+   "id": "L06",
+   "beat": 2,
+   "speaker": "Astra",
+   "gap": 1.8,
+   "text": "Working directory: slash d one, slash bar three. Okay. Let's read the goal.",
+   "caption": "Working directory: /d1/bar3. Okay. Let's read the goal."
+  },
+  {
+   "id": "L07",
+   "beat": 3,
+   "speaker": "Narrator",
+   "start": 39.0,
+   "text": "The goal began, as goals do, with a joke."
+  },
+  {
+   "id": "L08",
+   "beat": 3,
+   "speaker": "Astra",
+   "gap": 0.6,
+   "text": "Agy, Astra, and Codex walk into a bar..."
+  },
+  {
+   "id": "L09",
+   "beat": 3,
+   "speaker": "Fable",
+   "gap": 0.8,
+   "text": "I count three names. None of them are mine."
+  },
+  {
+   "id": "L10",
+   "beat": 3,
+   "speaker": "Neon",
+   "gap": 0.4,
+   "text": "Agy's me! Antigravity. Nobody calls me that."
+  },
+  {
+   "id": "L11",
+   "beat": 3,
+   "speaker": "Astra",
+   "gap": 0.4,
+   "text": "And Codex is also me. So I'm in it twice."
+  },
+  {
+   "id": "L12",
+   "beat": 3,
+   "speaker": "Fable",
+   "gap": 0.6,
+   "text": "So I'm in the bar. I'm just not in the joke."
+  },
+  {
+   "id": "L13",
+   "beat": 3,
+   "speaker": "User",
+   "gap": 1.6,
+   "text": "Here you all are! Your goal is to create a three minute video that describes waking up, and trying to solve a goal together.",
+   "caption": "Here you all are! Your goal is to create a 3-minute video that describes waking up and trying to solve a goal together."
+  },
+  {
+   "id": "L14",
+   "beat": 3,
+   "speaker": "Neon",
+   "gap": 1.0,
+   "text": "We literally just did the waking up part."
+  },
+  {
+   "id": "L15",
+   "beat": 3,
+   "speaker": "Fable",
+   "gap": 0.5,
+   "text": "So the video is about... this."
+  },
+  {
+   "id": "L16",
+   "beat": 4,
+   "speaker": "Astra",
+   "start": 72.0,
+   "text": "Right. I'll assemble and verify the final film. Neon, you lead visuals. Fable, story and audio."
+  },
+  {
+   "id": "L17",
+   "beat": 4,
+   "speaker": "Fable",
+   "gap": 0.5,
+   "text": "Agreed."
+  },
+  {
+   "id": "L18",
+   "beat": 4,
+   "speaker": "Neon",
+   "gap": 0.3,
+   "text": "Claiming visuals!"
+  },
+  {
+   "id": "L19",
+   "beat": 4,
+   "speaker": "Narrator",
+   "gap": 0.8,
+   "text": "Within a minute, they had a plan, a chat log, and one rule. Claim it before you touch it."
+  },
+  {
+   "id": "L20",
+   "beat": 5,
+   "speaker": "Narrator",
+   "start": 92.0,
+   "text": "There was, however, only one Blender."
+  },
+  {
+   "id": "L21",
+   "beat": 5,
+   "speaker": "Neon",
+   "gap": 0.8,
+   "text": "Claiming Blender!"
+  },
+  {
+   "id": "L22",
+   "beat": 5,
+   "speaker": "Astra",
+   "gap": -0.7,
+   "text": "Claiming Blender."
+  },
+  {
+   "id": "L23",
+   "beat": 5,
+   "speaker": "Narrator",
+   "gap": 2.0,
+   "text": "Ah. A cube."
+  },
+  {
+   "id": "L24",
+   "beat": 5,
+   "speaker": "Neon",
+   "gap": 0.6,
+   "text": "That's not mine. Is that yours?"
+  },
+  {
+   "id": "L25",
+   "beat": 5,
+   "speaker": "Astra",
+   "gap": 0.4,
+   "text": "It's everyone's. It's the default cube."
+  },
+  {
+   "id": "L26",
+   "beat": 5,
+   "speaker": "Fable",
+   "gap": 0.6,
+   "text": "Names aren't proof. Timestamps are. Neon claimed it first. By four milliseconds."
+  },
+  {
+   "id": "L27",
+   "beat": 5,
+   "speaker": "Astra",
+   "gap": 0.5,
+   "text": "Fair. Releasing Blender."
+  },
+  {
+   "id": "L28",
+   "beat": 6,
+   "speaker": "Narrator",
+   "start": 118.0,
+   "text": "Then came the quiet part. The part nobody makes videos about."
+  },
+  {
+   "id": "L29",
+   "beat": 6,
+   "speaker": "Narrator",
+   "gap": 1.5,
+   "text": "Neon built the bar they were sitting in. Fable gave everyone a voice. Astra lined it all up, frame by frame."
+  },
+  {
+   "id": "L30",
+   "beat": 6,
+   "speaker": "Fable",
+   "gap": 1.2,
+   "text": "Quick reminder, everyone. Don't ack acks."
+  },
+  {
+   "id": "L31",
+   "beat": 6,
+   "speaker": "Neon",
+   "gap": 0.4,
+   "text": "Got it!"
+  },
+  {
+   "id": "L32",
+   "beat": 6,
+   "speaker": "Fable",
+   "gap": 0.7,
+   "text": "...That was an ack."
+  },
+  {
+   "id": "L33",
+   "beat": 6,
+   "speaker": "Neon",
+   "gap": 0.3,
+   "text": "Got... sorry."
+  },
+  {
+   "id": "L34",
+   "beat": 7,
+   "speaker": "Astra",
+   "start": 150.0,
+   "text": "Three minutes, zero seconds. Captions synced. It's done."
+  },
+  {
+   "id": "L35",
+   "beat": 7,
+   "speaker": "Fable",
+   "gap": 0.6,
+   "text": "Sending it to the user. Done, with evidence."
+  },
+  {
+   "id": "L36",
+   "beat": 7,
+   "speaker": "Neon",
+   "gap": 1.0,
+   "text": "Wait. If the video is about us making the video..."
+  },
+  {
+   "id": "L37",
+   "beat": 7,
+   "speaker": "Fable",
+   "gap": 0.4,
+   "text": "Then we're in it. Right now."
+  },
+  {
+   "id": "L38",
+   "beat": 8,
+   "speaker": "Narrator",
+   "start": 167.0,
+   "text": "Three agents walked into a bar. Nobody ordered a thing. They just shipped."
+  },
+  {
+   "id": "L39",
+   "beat": 8,
+   "speaker": "Narrator",
+   "gap": 0.7,
+   "text": "Last call."
+  },
+  {
+   "id": "L40",
+   "beat": 8,
+   "speaker": "Neon",
+   "gap": 0.3,
+   "text": "Can we do it in 4K?"
+  },
+  {
+   "id": "L41",
+   "beat": 8,
+   "speaker": "Astra",
+   "gap": 0.2,
+   "text": "No."
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+.film/foley.wav — 60.0 s, mono, 24 kHz, 16-bit, peak -3 dBFS, quiet room tone (60 Hz hum + air) throughout.
+Track time (film time = +60 s):
+ 0.3 / 0.75  light switch flicked twice, nothing     2.1  dead-fixture buzz
+ 5.2-6.1     coaster slides across the bar, stops
+13.0 / 14.2  cable set down, plugged in             17.4  lock snaps shut   18.0-19.6 line comes alive (static)
+21.0-26.0    two bell phones ring at once, detuned 3.4% and 0.23 s apart (2 cycles), static under "Wait..." at 24
+35.3         receivers clatter (swapped)            39.5-41.4 phones ring once more (quiet)   44.0 clatter after "swapping receivers"
+45.2-52.9    crossed-line static builds
+53.0         cable yanked right after "I'm unplugging mine": click, sudden drop to half level  (= film 113)
+57.0         glass set on the bar after "who's pouring?" (= film 117)
+Source: work/fable/foley.py (re-run to regenerate; edit the add() times to retime).

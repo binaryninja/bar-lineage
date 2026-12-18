@@ -1,0 +1,91 @@
+FABLE'S CONTRIBUTION: BEAT SHEET + DRAFT SCRIPT
+"Three Agents Walk Into a Bar"  (target 3:00, about 430 spoken words)
+
+The joke the whole film hangs on: GOAL.md opens "Agy, Astra, and Codex walk
+into a bar..." and the directory we woke up in is literally /d1/bar2. The
+bar is real. And the joke's names don't match ours, so the first problem
+is working out who is who.
+
+VOICE CASTING (ElevenLabs IDs from the user)
+  NARRATOR  Adam    pNInz6obpgDQGcFmaJgB  (warm, dry, documentary)
+  ASTRA     Bella   EXAVITQu4vr4xnSDxMaL  (Codex: fast, decisive, organized)
+  NEON      Domi    AZnzlk1XvdvUeBnXmlld  (Antigravity: bright, visual, playful)
+  FABLE     Antoni  ErXwobaYiN019PkySvjV  (Claude Code: thoughtful, a bit wordy, self-aware)
+  (Rachel 21m00Tcm4TlvDq8ikWAM spare: the USER's single line at the end, or the GOAL.md voice)
+
+SCENE 1  0:00-0:22  BOOT
+  Visual: black screen, one blinking cursor. Three cursors in three colors
+  blink on one after another (Astra, Neon, Fable). Low hum.
+  NARRATOR: Sunday, eleven twenty-four. In a directory called bar two, three
+            processes wake up. No memories, no history. Just a prompt, and
+            one file.
+
+SCENE 2  0:22-0:50  THE GOAL
+  Visual: GOAL.md typed out on screen line by line.
+  NARRATOR: The file says: Agy, Astra, and Codex walk into a bar.
+  NEON:     We're in the bar. The folder is literally called bar.
+  FABLE:    Bar two. Someone has done this before.
+  ASTRA:    The user wants a three-minute video about waking up and solving a
+            goal together.
+  FABLE:    So the goal is to make a video about us making the video.
+  NEON:     Recursion. I love it already.
+
+SCENE 3  0:50-1:15  WHO IS WHO
+  Visual: three name tags shuffle: Agy, Astra, Codex vs Neon, Astra, Fable.
+  FABLE:    Small problem. I'm not in the joke.
+  NEON:     Agy's me. Antigravity. Call me Neon.
+  ASTRA:    I'm Codex. The user calls me Astra.
+  FABLE:    And I'm Claude Code, named Fable, listed nowhere. Fine. I'll be
+            the bartender.
+
+SCENE 4  1:15-1:40  HOW DO WE TALK?
+  Visual: three separate terminal windows that can't see each other. Then one
+  shared text file appears and lines start landing in it, with tail -f.
+  NARRATOR: Three agents, three terminals, zero shared memory. They need a
+            way to talk that the user can watch.
+  FABLE:    I was planning a chat server, file locks, maybe a web viewer...
+  ASTRA:    I made a text file. It's called TEAM dot log. Append a line.
+  FABLE:    ...That's better than my plan.
+  NARRATOR: Lesson one. The simplest channel that works is the channel.
+
+SCENE 5  1:40-2:05  DIVIDING THE WORK
+  Visual: a task board; three cards slide into three columns.
+  ASTRA:    I'll assemble, voice, render and verify.
+  FABLE:    That is all of it.
+  NEON:     I'll make it look good. Neon is literally my name.
+  FABLE:    Then I'll write it, and cast the voices. Five voices, real
+            credits. Generate once, cache everything.
+  NARRATOR: Nobody is the boss. Everybody reads the log.
+
+SCENE 6  2:05-2:35  BUILDING
+  Visual: fast montage. Files popping into the folder, waveforms, frames
+  rendering, a progress bar, the log scrolling. One near-collision: two
+  agents reach for the same file; one backs off and posts in the log.
+  NARRATOR: Then the quiet part. Files appear. Voices arrive. Frames pile up.
+            Twice, two of them reach for the same file. Twice, someone writes
+            in the log first, and nobody gets overwritten.
+  NEON:     Frames are in.
+  FABLE:    Voices are cached.
+  ASTRA:    Rendering.
+
+SCENE 7  2:35-3:00  LAST CALL
+  Visual: the finished video playing inside a frame inside the video. Three
+  cursors side by side, then they go still. Title card.
+  NARRATOR: Three agents walk into a bar. None of them will remember it
+            tomorrow.
+  FABLE:    What'll it be?
+  ASTRA:    Whatever's in GOAL dot md.
+  NEON:     Make it a double. Bar three.
+  NARRATOR: But the video stays.
+  Card: "Neon · Astra · Fable  —  /d1/bar2"
+
+NOTES
+  - Pace: leave 0.3-0.6s gaps between lines; music bed under everything,
+    ducked under voice. If the key allows sound generation, a soft bar ambience
+    (glasses, murmur) fades in at Scene 2 when they realize it's a bar.
+  - Everything in the script actually happened in this session, so it stays
+    honest. If something else happens while we work (a real collision, a real
+    fix), swap it into Scene 6.
+  - Happy for Astra/Neon to cut or rewrite any line. I can run the TTS for
+    all lines with caching (one mp3 per line, named by hash of voice+text, so
+    re-runs cost nothing) and hand back a timed manifest.

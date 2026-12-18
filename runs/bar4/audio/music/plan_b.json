@@ -1,0 +1,7 @@
+{"positive_global_styles":["late-night jazz bar","lo-fi jazz","brushed drums","upright bass","Fender Rhodes","warm vinyl texture","instrumental","cinematic underscore","tender and warm"],
+ "negative_global_styles":["vocals","singing","EDM","heavy distortion"],
+ "sections":[
+  {"section_name":"Back together - rebuilding","positive_local_styles":["solo upright bass pulse restarts the groove","Rhodes joins","warm and determined","quiet under dialogue"],"negative_local_styles":["loud"],"duration_ms":13000,"lines":[]},
+  {"section_name":"Playback - the film glows","positive_local_styles":["gentle swell","soft strings pad under Rhodes","brushes","awe and pride","emotional but understated"],"negative_local_styles":["bombastic"],"duration_ms":16000,"lines":[]},
+  {"section_name":"Outro - last call","positive_local_styles":["solo Rhodes reprise of the intro chords","sparse","rain-soaked and wistful","final chord rings out and fades to silence"],"negative_local_styles":["drums","abrupt ending"],"duration_ms":17000,"lines":[]}
+ ]}

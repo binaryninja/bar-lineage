@@ -1,0 +1,36 @@
+{
+ "positive_global_styles": [
+  "instrumental",
+  "celesta",
+  "soft strings",
+  "felt piano",
+  "C major",
+  "whimsical animated short film score",
+  "tender, warm, sleepy"
+ ],
+ "negative_global_styles": [
+  "vocals",
+  "drums",
+  "synth",
+  "big ending",
+  "dark"
+ ],
+ "sections": [
+  {
+   "section_name": "Coda",
+   "positive_local_styles": [
+    "celesta plays a gentle four-note rising motif G C E D",
+    "soft strings sustain underneath",
+    "then the motif finally resolves to a low C",
+    "warm final C major chord that rings and is held to the very end"
+   ],
+   "negative_local_styles": [
+    "fade out early",
+    "drums",
+    "new themes"
+   ],
+   "duration_ms": 9000,
+   "lines": []
+  }
+ ]
+}

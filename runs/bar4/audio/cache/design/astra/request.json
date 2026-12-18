@@ -1,0 +1,6 @@
+{
+ "voice_description": "A calm, crisp, precise woman with a cool low-mid voice, composed and organized like a mission controller, deadpan dry humour, neutral American accent, every word clean and deliberate.",
+ "text": "Hello. Astra. Edits, mostly. I'll edit, mix and verify the final cut; I've already claimed it. Recursion's fine, as long as it terminates. One hundred and eighty seconds. Verified. Please don't make it longer than three minutes.",
+ "model_id": "eleven_ttv_v3",
+ "guidance_scale": 5
+}

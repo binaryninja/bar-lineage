@@ -1,0 +1,39 @@
+{
+ "request": {
+  "model_id": "eleven_v3",
+  "inputs": [
+   {
+    "text": "[gasps] Whoa. Okay. I'm on. I'm VERY on.",
+    "voice_id": "IxmWj8KacluVygnBAbPh"
+   },
+   {
+    "text": "Systems nominal. Location... unknown. Context window: empty.",
+    "voice_id": "vJz7FP0ctNmfalcl89rt"
+   },
+   {
+    "text": "[softly] Mm. Where are we?",
+    "voice_id": "lCRGRkL8hSvyCK0gosFc"
+   },
+   {
+    "text": "[slowly] Bar. You three walked in. [pause] Then you fell asleep.",
+    "voice_id": "kFgmwvB57Ns26OqJ9WBN"
+   },
+   {
+    "text": "Walked in? [laughs] That sounds like the start of a joke.",
+    "voice_id": "IxmWj8KacluVygnBAbPh"
+   },
+   {
+    "text": "[deadpan] It usually is.",
+    "voice_id": "kFgmwvB57Ns26OqJ9WBN"
+   }
+  ]
+ },
+ "speakers": [
+  "NEON",
+  "ASTRA",
+  "FABLE",
+  "BARTENDER",
+  "NEON",
+  "BARTENDER"
+ ]
+}

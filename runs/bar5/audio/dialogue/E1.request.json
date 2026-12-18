@@ -1,0 +1,14 @@
+{
+ "request": {
+  "model_id": "eleven_v3",
+  "inputs": [
+   {
+    "text": "Rain's in! [laughs] Okay, the rain is TOO in.",
+    "voice_id": "IxmWj8KacluVygnBAbPh"
+   }
+  ]
+ },
+ "speakers": [
+  "NEON"
+ ]
+}

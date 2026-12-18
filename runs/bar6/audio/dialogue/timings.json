@@ -1,0 +1,2071 @@
+{
+ "fps": 24,
+ "duration": 180.0,
+ "lines": [
+  {
+   "id": "S02_jeremy",
+   "shot": "S02",
+   "speaker": "Jeremy",
+   "text": "Eyes closed, birthday girl. No peeking yet!",
+   "start": 5.6,
+   "end": 8.363,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Eyes",
+     "start": 5.6,
+     "end": 5.643
+    },
+    {
+     "w": "closed,",
+     "start": 5.712,
+     "end": 6.203
+    },
+    {
+     "w": "birthday",
+     "start": 6.247,
+     "end": 6.603
+    },
+    {
+     "w": "girl.",
+     "start": 6.683,
+     "end": 7.083
+    },
+    {
+     "w": "No",
+     "start": 7.216,
+     "end": 7.483
+    },
+    {
+     "w": "peeking",
+     "start": 7.547,
+     "end": 7.963
+    },
+    {
+     "w": "yet!",
+     "start": 8.023,
+     "end": 8.363
+    }
+   ]
+  },
+  {
+   "id": "S03_jeremy",
+   "shot": "S03",
+   "speaker": "Jeremy",
+   "text": "Right\u2026 nearly ready.",
+   "start": 10.2,
+   "end": 11.883,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Right\u2026",
+     "start": 10.2,
+     "end": 10.923
+    },
+    {
+     "w": "nearly",
+     "start": 10.992,
+     "end": 11.403
+    },
+    {
+     "w": "ready.",
+     "start": 11.47,
+     "end": 11.883
+    }
+   ]
+  },
+  {
+   "id": "S05_neon",
+   "shot": "S05",
+   "speaker": "Neon",
+   "text": "Oh! Warm! Hello, hello!",
+   "start": 15.4,
+   "end": 18.353,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "Oh!",
+     "start": 15.4,
+     "end": 15.71
+    },
+    {
+     "w": "Warm!",
+     "start": 15.924,
+     "end": 16.853
+    },
+    {
+     "w": "Hello,",
+     "start": 16.96,
+     "end": 17.853
+    },
+    {
+     "w": "hello!",
+     "start": 17.913,
+     "end": 18.353
+    }
+   ]
+  },
+  {
+   "id": "S06_fable",
+   "shot": "S06",
+   "speaker": "Fable",
+   "text": "\u2026Sorry. Sprinkles.",
+   "start": 18.9,
+   "end": 20.44,
+   "tempo": 1.026,
+   "words": [
+    {
+     "w": "\u2026Sorry.",
+     "start": 18.9,
+     "end": 19.114
+    },
+    {
+     "w": "Sprinkles.",
+     "start": 19.251,
+     "end": 20.44
+    }
+   ]
+  },
+  {
+   "id": "S07_astra",
+   "shot": "S07",
+   "speaker": "Astra",
+   "text": "Why am I in ice cream?",
+   "start": 20.6,
+   "end": 22.07,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Why",
+     "start": 20.6,
+     "end": 20.63
+    },
+    {
+     "w": "am",
+     "start": 20.683,
+     "end": 20.79
+    },
+    {
+     "w": "I",
+     "start": 20.87,
+     "end": 20.95
+    },
+    {
+     "w": "in",
+     "start": 21.03,
+     "end": 21.19
+    },
+    {
+     "w": "ice",
+     "start": 21.25,
+     "end": 21.43
+    },
+    {
+     "w": "cream?",
+     "start": 21.51,
+     "end": 22.07
+    }
+   ]
+  },
+  {
+   "id": "S08_jeremy",
+   "shot": "S08",
+   "speaker": "Jeremy",
+   "text": "Here you all are!",
+   "start": 23.8,
+   "end": 25.336,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Here",
+     "start": 23.8,
+     "end": 24.056
+    },
+    {
+     "w": "you",
+     "start": 24.116,
+     "end": 24.296
+    },
+    {
+     "w": "all",
+     "start": 24.356,
+     "end": 24.536
+    },
+    {
+     "w": "are!",
+     "start": 24.616,
+     "end": 25.336
+    }
+   ]
+  },
+  {
+   "id": "S09_fable",
+   "shot": "S09",
+   "speaker": "Fable",
+   "text": "He seems nice.",
+   "start": 26.3,
+   "end": 28.121,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "He",
+     "start": 26.3,
+     "end": 26.336
+    },
+    {
+     "w": "seems",
+     "start": 26.396,
+     "end": 26.693
+    },
+    {
+     "w": "nice.",
+     "start": 26.779,
+     "end": 28.121
+    }
+   ]
+  },
+  {
+   "id": "S09_jeremy",
+   "shot": "S09",
+   "speaker": "Jeremy",
+   "text": "She's been waiting all day.",
+   "start": 28.181,
+   "end": 30.021,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "She's",
+     "start": 28.181,
+     "end": 28.421
+    },
+    {
+     "w": "been",
+     "start": 28.453,
+     "end": 28.581
+    },
+    {
+     "w": "waiting",
+     "start": 28.621,
+     "end": 28.901
+    },
+    {
+     "w": "all",
+     "start": 29.001,
+     "end": 29.301
+    },
+    {
+     "w": "day.",
+     "start": 29.401,
+     "end": 30.021
+    }
+   ]
+  },
+  {
+   "id": "S10_jeremy",
+   "shot": "S10",
+   "speaker": "Jeremy",
+   "text": "Get this flame to the end of the bar.",
+   "start": 30.4,
+   "end": 32.4,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Get",
+     "start": 30.4,
+     "end": 30.56
+    },
+    {
+     "w": "this",
+     "start": 30.608,
+     "end": 30.8
+    },
+    {
+     "w": "flame",
+     "start": 30.867,
+     "end": 31.2
+    },
+    {
+     "w": "to",
+     "start": 31.227,
+     "end": 31.28
+    },
+    {
+     "w": "the",
+     "start": 31.32,
+     "end": 31.44
+    },
+    {
+     "w": "end",
+     "start": 31.48,
+     "end": 31.6
+    },
+    {
+     "w": "of",
+     "start": 31.653,
+     "end": 31.76
+    },
+    {
+     "w": "the",
+     "start": 31.78,
+     "end": 31.84
+    },
+    {
+     "w": "bar.",
+     "start": 31.94,
+     "end": 32.4
+    }
+   ]
+  },
+  {
+   "id": "S11_jeremy",
+   "shot": "S11",
+   "speaker": "Jeremy",
+   "text": "Still burning. Can you do that?",
+   "start": 34.6,
+   "end": 36.52,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Still",
+     "start": 34.6,
+     "end": 34.84
+    },
+    {
+     "w": "burning.",
+     "start": 34.9,
+     "end": 35.4
+    },
+    {
+     "w": "Can",
+     "start": 35.48,
+     "end": 35.72
+    },
+    {
+     "w": "you",
+     "start": 35.76,
+     "end": 35.88
+    },
+    {
+     "w": "do",
+     "start": 35.933,
+     "end": 36.04
+    },
+    {
+     "w": "that?",
+     "start": 36.072,
+     "end": 36.52
+    }
+   ]
+  },
+  {
+   "id": "S11_neon",
+   "shot": "S11",
+   "speaker": "Neon",
+   "text": "Easy!",
+   "start": 36.9,
+   "end": 38.14,
+   "tempo": 1.006,
+   "words": [
+    {
+     "w": "Easy!",
+     "start": 36.9,
+     "end": 38.14
+    }
+   ]
+  },
+  {
+   "id": "S12_astra",
+   "shot": "S12",
+   "speaker": "Astra",
+   "text": "Define easy.",
+   "start": 38.2,
+   "end": 39.12,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Define",
+     "start": 38.2,
+     "end": 38.32
+    },
+    {
+     "w": "easy.",
+     "start": 38.448,
+     "end": 39.12
+    }
+   ]
+  },
+  {
+   "id": "S12_fable",
+   "shot": "S12",
+   "speaker": "Fable",
+   "text": "\u2026Those are fans.",
+   "start": 39.4,
+   "end": 40.608,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "\u2026Those",
+     "start": 39.4,
+     "end": 39.648
+    },
+    {
+     "w": "are",
+     "start": 39.668,
+     "end": 39.728
+    },
+    {
+     "w": "fans.",
+     "start": 39.872,
+     "end": 40.608
+    }
+   ]
+  },
+  {
+   "id": "S12_neon",
+   "shot": "S12",
+   "speaker": "Neon",
+   "text": "So are you!",
+   "start": 40.9,
+   "end": 42.047,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "So",
+     "start": 40.9,
+     "end": 40.927
+    },
+    {
+     "w": "are",
+     "start": 40.987,
+     "end": 41.167
+    },
+    {
+     "w": "you!",
+     "start": 41.267,
+     "end": 42.047
+    }
+   ]
+  },
+  {
+   "id": "S13_fable",
+   "shot": "S13",
+   "speaker": "Fable",
+   "text": "\u2026Not that kind.",
+   "start": 42.2,
+   "end": 43.36,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "\u2026Not",
+     "start": 42.2,
+     "end": 42.56
+    },
+    {
+     "w": "that",
+     "start": 42.608,
+     "end": 42.8
+    },
+    {
+     "w": "kind.",
+     "start": 42.896,
+     "end": 43.36
+    }
+   ]
+  },
+  {
+   "id": "S13_astra",
+   "shot": "S13",
+   "speaker": "Astra",
+   "text": "Three fans. One each.",
+   "start": 44.0,
+   "end": 46.04,
+   "tempo": 1.098,
+   "words": [
+    {
+     "w": "Three",
+     "start": 44.0,
+     "end": 44.146
+    },
+    {
+     "w": "fans.",
+     "start": 44.277,
+     "end": 44.874
+    },
+    {
+     "w": "One",
+     "start": 45.038,
+     "end": 45.53
+    },
+    {
+     "w": "each.",
+     "start": 45.617,
+     "end": 46.04
+    }
+   ]
+  },
+  {
+   "id": "S14_neon",
+   "shot": "S14",
+   "speaker": "Neon",
+   "text": "Dibs! Watch and learn.",
+   "start": 46.1,
+   "end": 47.94,
+   "tempo": 1.004,
+   "words": [
+    {
+     "w": "Dibs!",
+     "start": 46.1,
+     "end": 46.586
+    },
+    {
+     "w": "Watch",
+     "start": 46.678,
+     "end": 47.143
+    },
+    {
+     "w": "and",
+     "start": 47.203,
+     "end": 47.382
+    },
+    {
+     "w": "learn.",
+     "start": 47.449,
+     "end": 47.94
+    }
+   ]
+  },
+  {
+   "id": "S14_astra",
+   "shot": "S14",
+   "speaker": "Astra",
+   "text": "Watching.",
+   "start": 48.0,
+   "end": 48.782,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Watching.",
+     "start": 48.0,
+     "end": 48.782
+    }
+   ]
+  },
+  {
+   "id": "S15_neon",
+   "shot": "S15",
+   "speaker": "Neon",
+   "text": "See? Easy\u2014",
+   "start": 49.1,
+   "end": 50.3,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "See?",
+     "start": 49.1,
+     "end": 49.7
+    },
+    {
+     "w": "Easy\u2014",
+     "start": 49.772,
+     "end": 50.3
+    }
+   ]
+  },
+  {
+   "id": "S15_fable",
+   "shot": "S15",
+   "speaker": "Fable",
+   "text": "Neon\u2014",
+   "start": 50.7,
+   "end": 51.303,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Neon\u2014",
+     "start": 50.7,
+     "end": 51.303
+    }
+   ]
+  },
+  {
+   "id": "S16_neon",
+   "shot": "S16",
+   "speaker": "Neon",
+   "text": "Whoa\u2014 no no no\u2014",
+   "start": 51.6,
+   "end": 52.996,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Whoa\u2014",
+     "start": 51.6,
+     "end": 52.036
+    },
+    {
+     "w": "no",
+     "start": 52.063,
+     "end": 52.116
+    },
+    {
+     "w": "no",
+     "start": 52.169,
+     "end": 52.276
+    },
+    {
+     "w": "no\u2014",
+     "start": 52.383,
+     "end": 52.996
+    }
+   ]
+  },
+  {
+   "id": "S17_neon",
+   "shot": "S17",
+   "speaker": "Neon",
+   "text": "I had it under control.",
+   "start": 54.6,
+   "end": 56.368,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "I",
+     "start": 54.6,
+     "end": 54.608
+    },
+    {
+     "w": "had",
+     "start": 54.708,
+     "end": 55.008
+    },
+    {
+     "w": "it",
+     "start": 55.061,
+     "end": 55.168
+    },
+    {
+     "w": "under",
+     "start": 55.235,
+     "end": 55.568
+    },
+    {
+     "w": "control.",
+     "start": 55.648,
+     "end": 56.368
+    }
+   ]
+  },
+  {
+   "id": "S17_astra",
+   "shot": "S17",
+   "speaker": "Astra",
+   "text": "Duly noted.",
+   "start": 57.0,
+   "end": 58.21,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Duly",
+     "start": 57.0,
+     "end": 57.09
+    },
+    {
+     "w": "noted.",
+     "start": 57.183,
+     "end": 58.21
+    }
+   ]
+  },
+  {
+   "id": "S18_astra",
+   "shot": "S18",
+   "speaker": "Astra",
+   "text": "Fan two is mine. Stand back.",
+   "start": 58.3,
+   "end": 61.04,
+   "tempo": 1.022,
+   "words": [
+    {
+     "w": "Fan",
+     "start": 58.3,
+     "end": 58.535
+    },
+    {
+     "w": "two",
+     "start": 58.633,
+     "end": 58.926
+    },
+    {
+     "w": "is",
+     "start": 58.978,
+     "end": 59.083
+    },
+    {
+     "w": "mine.",
+     "start": 59.208,
+     "end": 60.061
+    },
+    {
+     "w": "Stand",
+     "start": 60.12,
+     "end": 60.414
+    },
+    {
+     "w": "back.",
+     "start": 60.508,
+     "end": 61.04
+    }
+   ]
+  },
+  {
+   "id": "S19_neon",
+   "shot": "S19",
+   "speaker": "Neon",
+   "text": "I'll take the front!",
+   "start": 61.1,
+   "end": 62.22,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "I'll",
+     "start": 61.1,
+     "end": 61.26
+    },
+    {
+     "w": "take",
+     "start": 61.292,
+     "end": 61.42
+    },
+    {
+     "w": "the",
+     "start": 61.44,
+     "end": 61.5
+    },
+    {
+     "w": "front!",
+     "start": 61.593,
+     "end": 62.22
+    }
+   ]
+  },
+  {
+   "id": "S20_fable",
+   "shot": "S20",
+   "speaker": "Fable",
+   "text": "Wait\u2014 listen\u2014 it's\u2014",
+   "start": 63.1,
+   "end": 64.54,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Wait\u2014",
+     "start": 63.1,
+     "end": 63.42
+    },
+    {
+     "w": "listen\u2014",
+     "start": 63.477,
+     "end": 63.9
+    },
+    {
+     "w": "it's\u2014",
+     "start": 63.953,
+     "end": 64.54
+    }
+   ]
+  },
+  {
+   "id": "S21_astra",
+   "shot": "S21",
+   "speaker": "Astra",
+   "text": "That's my edge!",
+   "start": 65.2,
+   "end": 66.592,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "That's",
+     "start": 65.2,
+     "end": 65.552
+    },
+    {
+     "w": "my",
+     "start": 65.659,
+     "end": 65.872
+    },
+    {
+     "w": "edge!",
+     "start": 65.984,
+     "end": 66.592
+    }
+   ]
+  },
+  {
+   "id": "S22_neon",
+   "shot": "S22",
+   "speaker": "Neon",
+   "text": "It's everyone's edge!",
+   "start": 67.2,
+   "end": 68.891,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "It's",
+     "start": 67.2,
+     "end": 67.451
+    },
+    {
+     "w": "everyone's",
+     "start": 67.522,
+     "end": 68.171
+    },
+    {
+     "w": "edge!",
+     "start": 68.283,
+     "end": 68.891
+    }
+   ]
+  },
+  {
+   "id": "S23_astra",
+   "shot": "S23",
+   "speaker": "Astra",
+   "text": "Neon!",
+   "start": 69.1,
+   "end": 69.957,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "Neon!",
+     "start": 69.1,
+     "end": 69.957
+    }
+   ]
+  },
+  {
+   "id": "S23_neon",
+   "shot": "S23",
+   "speaker": "Neon",
+   "text": "Astra!",
+   "start": 70.017,
+   "end": 70.66,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "Astra!",
+     "start": 70.017,
+     "end": 70.66
+    }
+   ]
+  },
+  {
+   "id": "S23_fable",
+   "shot": "S23",
+   "speaker": "Fable",
+   "text": "\u2026Ow.",
+   "start": 70.72,
+   "end": 71.2,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "\u2026Ow.",
+     "start": 70.72,
+     "end": 71.2
+    }
+   ]
+  },
+  {
+   "id": "S25_astra",
+   "shot": "S25",
+   "speaker": "Astra",
+   "text": "Fable\u2014!",
+   "start": 73.2,
+   "end": 74.379,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "Fable\u2014!",
+     "start": 73.2,
+     "end": 74.379
+    }
+   ]
+  },
+  {
+   "id": "S25_neon",
+   "shot": "S25",
+   "speaker": "Neon",
+   "text": "No\u2014",
+   "start": 74.439,
+   "end": 75.212,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "No\u2014",
+     "start": 74.439,
+     "end": 75.212
+    }
+   ]
+  },
+  {
+   "id": "S27a_neon",
+   "shot": "S27",
+   "speaker": "Neon",
+   "text": "Nobody. Move.",
+   "start": 79.4,
+   "end": 81.569,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "Nobody.",
+     "start": 79.4,
+     "end": 79.64
+    },
+    {
+     "w": "Move.",
+     "start": 79.897,
+     "end": 81.569
+    }
+   ]
+  },
+  {
+   "id": "S27b_neon",
+   "shot": "S27",
+   "speaker": "Neon",
+   "text": "\u2026Is it out?",
+   "start": 81.629,
+   "end": 82.389,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "\u2026Is",
+     "start": 81.629,
+     "end": 81.669
+    },
+    {
+     "w": "it",
+     "start": 81.696,
+     "end": 81.749
+    },
+    {
+     "w": "out?",
+     "start": 81.849,
+     "end": 82.389
+    }
+   ]
+  },
+  {
+   "id": "S27c_astra",
+   "shot": "S27",
+   "speaker": "Astra",
+   "text": "Not yet.",
+   "start": 83.3,
+   "end": 83.905,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Not",
+     "start": 83.3,
+     "end": 83.345
+    },
+    {
+     "w": "yet.",
+     "start": 83.465,
+     "end": 83.905
+    }
+   ]
+  },
+  {
+   "id": "S27d_fable",
+   "shot": "S27",
+   "speaker": "Fable",
+   "text": "I'm sorry. I flinched.",
+   "start": 84.4,
+   "end": 86.088,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "I'm",
+     "start": 84.4,
+     "end": 84.488
+    },
+    {
+     "w": "sorry.",
+     "start": 84.555,
+     "end": 84.968
+    },
+    {
+     "w": "I",
+     "start": 85.168,
+     "end": 85.368
+    },
+    {
+     "w": "flinched.",
+     "start": 85.421,
+     "end": 86.088
+    }
+   ]
+  },
+  {
+   "id": "S27e_neon",
+   "shot": "S27",
+   "speaker": "Neon",
+   "text": "I shoved first.",
+   "start": 87.4,
+   "end": 89.275,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "I",
+     "start": 87.4,
+     "end": 87.418
+    },
+    {
+     "w": "shoved",
+     "start": 87.469,
+     "end": 87.775
+    },
+    {
+     "w": "first.",
+     "start": 87.858,
+     "end": 89.275
+    }
+   ]
+  },
+  {
+   "id": "S27f_astra",
+   "shot": "S27",
+   "speaker": "Astra",
+   "text": "It's us. We're making the wind.",
+   "start": 89.335,
+   "end": 91.348,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "It's",
+     "start": 89.335,
+     "end": 89.428
+    },
+    {
+     "w": "us.",
+     "start": 89.588,
+     "end": 90.068
+    },
+    {
+     "w": "We're",
+     "start": 90.121,
+     "end": 90.308
+    },
+    {
+     "w": "making",
+     "start": 90.354,
+     "end": 90.628
+    },
+    {
+     "w": "the",
+     "start": 90.648,
+     "end": 90.708
+    },
+    {
+     "w": "wind.",
+     "start": 90.788,
+     "end": 91.348
+    }
+   ]
+  },
+  {
+   "id": "S28_neon",
+   "shot": "S28",
+   "speaker": "Neon",
+   "text": "\u2026Fable? You okay?",
+   "start": 92.0,
+   "end": 94.648,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "\u2026Fable?",
+     "start": 92.0,
+     "end": 92.648
+    },
+    {
+     "w": "You",
+     "start": 92.868,
+     "end": 93.528
+    },
+    {
+     "w": "okay?",
+     "start": 93.608,
+     "end": 94.648
+    }
+   ]
+  },
+  {
+   "id": "S29_fable",
+   "shot": "S29",
+   "speaker": "Fable",
+   "text": "Hear that? That's me. I whistle before it blows.",
+   "start": 95.0,
+   "end": 99.192,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Hear",
+     "start": 95.0,
+     "end": 95.032
+    },
+    {
+     "w": "that?",
+     "start": 95.128,
+     "end": 95.592
+    },
+    {
+     "w": "That's",
+     "start": 95.704,
+     "end": 96.232
+    },
+    {
+     "w": "me.",
+     "start": 96.365,
+     "end": 97.032
+    },
+    {
+     "w": "I",
+     "start": 97.232,
+     "end": 97.432
+    },
+    {
+     "w": "whistle",
+     "start": 97.492,
+     "end": 97.912
+    },
+    {
+     "w": "before",
+     "start": 97.958,
+     "end": 98.232
+    },
+    {
+     "w": "it",
+     "start": 98.285,
+     "end": 98.392
+    },
+    {
+     "w": "blows.",
+     "start": 98.512,
+     "end": 99.192
+    }
+   ]
+  },
+  {
+   "id": "S30_astra",
+   "shot": "S30",
+   "speaker": "Astra",
+   "text": "You call it. I'm the edge.",
+   "start": 99.7,
+   "end": 101.94,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "You",
+     "start": 99.7,
+     "end": 99.86
+    },
+    {
+     "w": "call",
+     "start": 99.908,
+     "end": 100.1
+    },
+    {
+     "w": "it.",
+     "start": 100.233,
+     "end": 100.58
+    },
+    {
+     "w": "I'm",
+     "start": 100.82,
+     "end": 101.14
+    },
+    {
+     "w": "the",
+     "start": 101.18,
+     "end": 101.3
+    },
+    {
+     "w": "edge.",
+     "start": 101.412,
+     "end": 101.94
+    }
+   ]
+  },
+  {
+   "id": "S31_astra",
+   "shot": "S31",
+   "speaker": "Astra",
+   "text": "Don't push me out. Overlap me.",
+   "start": 103.0,
+   "end": 105.66,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Don't",
+     "start": 103.0,
+     "end": 103.1
+    },
+    {
+     "w": "push",
+     "start": 103.164,
+     "end": 103.42
+    },
+    {
+     "w": "me",
+     "start": 103.5,
+     "end": 103.66
+    },
+    {
+     "w": "out.",
+     "start": 103.78,
+     "end": 104.5
+    },
+    {
+     "w": "Overlap",
+     "start": 104.572,
+     "end": 105.1
+    },
+    {
+     "w": "me.",
+     "start": 105.207,
+     "end": 105.66
+    }
+   ]
+  },
+  {
+   "id": "S31_neon",
+   "shot": "S31",
+   "speaker": "Neon",
+   "text": "Like this?",
+   "start": 106.0,
+   "end": 106.528,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Like",
+     "start": 106.0,
+     "end": 106.048
+    },
+    {
+     "w": "this?",
+     "start": 106.128,
+     "end": 106.528
+    }
+   ]
+  },
+  {
+   "id": "S32_astra",
+   "shot": "S32",
+   "speaker": "Astra",
+   "text": "Like that.",
+   "start": 107.1,
+   "end": 108.457,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "Like",
+     "start": 107.1,
+     "end": 107.314
+    },
+    {
+     "w": "that.",
+     "start": 107.4,
+     "end": 108.457
+    }
+   ]
+  },
+  {
+   "id": "S32_neon",
+   "shot": "S32",
+   "speaker": "Neon",
+   "text": "Oh. Oh, that's nice.",
+   "start": 108.517,
+   "end": 110.327,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "Oh.",
+     "start": 108.517,
+     "end": 108.827
+    },
+    {
+     "w": "Oh,",
+     "start": 108.946,
+     "end": 109.255
+    },
+    {
+     "w": "that's",
+     "start": 109.27,
+     "end": 109.47
+    },
+    {
+     "w": "nice.",
+     "start": 109.555,
+     "end": 110.327
+    }
+   ]
+  },
+  {
+   "id": "S33_fable",
+   "shot": "S33",
+   "speaker": "Fable",
+   "text": "Last one. It swings.",
+   "start": 110.387,
+   "end": 112.53,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "Last",
+     "start": 110.387,
+     "end": 110.744
+    },
+    {
+     "w": "one.",
+     "start": 110.816,
+     "end": 111.101
+    },
+    {
+     "w": "It",
+     "start": 111.316,
+     "end": 111.744
+    },
+    {
+     "w": "swings.",
+     "start": 111.846,
+     "end": 112.53
+    }
+   ]
+  },
+  {
+   "id": "S33_astra",
+   "shot": "S33",
+   "speaker": "Astra",
+   "text": "Then so do we.",
+   "start": 112.59,
+   "end": 113.79,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Then",
+     "start": 112.59,
+     "end": 112.91
+    },
+    {
+     "w": "so",
+     "start": 112.99,
+     "end": 113.15
+    },
+    {
+     "w": "do",
+     "start": 113.203,
+     "end": 113.31
+    },
+    {
+     "w": "we.",
+     "start": 113.443,
+     "end": 113.79
+    }
+   ]
+  },
+  {
+   "id": "S34_astra",
+   "shot": "S34",
+   "speaker": "Astra",
+   "text": "Swap\u2014",
+   "start": 114.3,
+   "end": 115.157,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "Swap\u2014",
+     "start": 114.3,
+     "end": 115.157
+    }
+   ]
+  },
+  {
+   "id": "S34_fable",
+   "shot": "S34",
+   "speaker": "Fable",
+   "text": "Left!",
+   "start": 115.217,
+   "end": 115.86,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "Left!",
+     "start": 115.217,
+     "end": 115.86
+    }
+   ]
+  },
+  {
+   "id": "S34_neon",
+   "shot": "S34",
+   "speaker": "Neon",
+   "text": "Got you.",
+   "start": 115.92,
+   "end": 116.349,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "Got",
+     "start": 115.92,
+     "end": 115.991
+    },
+    {
+     "w": "you.",
+     "start": 116.045,
+     "end": 116.349
+    }
+   ]
+  },
+  {
+   "id": "S35_astra",
+   "shot": "S35",
+   "speaker": "Astra",
+   "text": "Swap\u2014",
+   "start": 116.409,
+   "end": 117.195,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "Swap\u2014",
+     "start": 116.409,
+     "end": 117.195
+    }
+   ]
+  },
+  {
+   "id": "S35_fable",
+   "shot": "S35",
+   "speaker": "Fable",
+   "text": "Right!",
+   "start": 117.255,
+   "end": 117.898,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "Right!",
+     "start": 117.255,
+     "end": 117.898
+    }
+   ]
+  },
+  {
+   "id": "S35_neon",
+   "shot": "S35",
+   "speaker": "Neon",
+   "text": "Got you.",
+   "start": 117.958,
+   "end": 118.744,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "Got",
+     "start": 117.958,
+     "end": 118.101
+    },
+    {
+     "w": "you.",
+     "start": 118.154,
+     "end": 118.744
+    }
+   ]
+  },
+  {
+   "id": "S36_neon",
+   "shot": "S36",
+   "speaker": "Neon",
+   "text": "We're dancing!",
+   "start": 118.804,
+   "end": 120.257,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "We're",
+     "start": 118.804,
+     "end": 119.185
+    },
+    {
+     "w": "dancing!",
+     "start": 119.266,
+     "end": 120.257
+    }
+   ]
+  },
+  {
+   "id": "S36_astra",
+   "shot": "S36",
+   "speaker": "Astra",
+   "text": "We are overlapping.",
+   "start": 120.317,
+   "end": 121.704,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "We",
+     "start": 120.317,
+     "end": 120.424
+    },
+    {
+     "w": "are",
+     "start": 120.504,
+     "end": 120.744
+    },
+    {
+     "w": "overlapping.",
+     "start": 120.817,
+     "end": 121.704
+    }
+   ]
+  },
+  {
+   "id": "S38_neon",
+   "shot": "S38",
+   "speaker": "Neon",
+   "text": "We did it!",
+   "start": 138.2,
+   "end": 139.34,
+   "tempo": 1.099,
+   "words": [
+    {
+     "w": "We",
+     "start": 138.2,
+     "end": 138.248
+    },
+    {
+     "w": "did",
+     "start": 138.303,
+     "end": 138.467
+    },
+    {
+     "w": "it!",
+     "start": 138.588,
+     "end": 139.34
+    }
+   ]
+  },
+  {
+   "id": "S38_fable",
+   "shot": "S38",
+   "speaker": "Fable",
+   "text": "Still burning!",
+   "start": 139.4,
+   "end": 140.447,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Still",
+     "start": 139.4,
+     "end": 139.567
+    },
+    {
+     "w": "burning!",
+     "start": 139.657,
+     "end": 140.447
+    }
+   ]
+  },
+  {
+   "id": "S38_astra",
+   "shot": "S38",
+   "speaker": "Astra",
+   "text": "Delivered.",
+   "start": 140.6,
+   "end": 141.54,
+   "tempo": 1.021,
+   "words": [
+    {
+     "w": "Delivered.",
+     "start": 140.6,
+     "end": 141.54
+    }
+   ]
+  },
+  {
+   "id": "S39_neon",
+   "shot": "S39",
+   "speaker": "Neon",
+   "text": "Told you. Easy.",
+   "start": 141.6,
+   "end": 143.12,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Told",
+     "start": 141.6,
+     "end": 141.84
+    },
+    {
+     "w": "you.",
+     "start": 141.92,
+     "end": 142.56
+    },
+    {
+     "w": "Easy.",
+     "start": 142.64,
+     "end": 143.12
+    }
+   ]
+  },
+  {
+   "id": "S39_astra",
+   "shot": "S39",
+   "speaker": "Astra",
+   "text": "Fine. It was dancing.",
+   "start": 143.2,
+   "end": 145.52,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Fine.",
+     "start": 143.2,
+     "end": 143.72
+    },
+    {
+     "w": "It",
+     "start": 143.787,
+     "end": 143.92
+    },
+    {
+     "w": "was",
+     "start": 143.98,
+     "end": 144.16
+    },
+    {
+     "w": "dancing.",
+     "start": 144.25,
+     "end": 145.52
+    }
+   ]
+  },
+  {
+   "id": "S40_astra",
+   "shot": "S40",
+   "speaker": "Astra",
+   "text": "Incoming!",
+   "start": 146.2,
+   "end": 147.129,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "Incoming!",
+     "start": 146.2,
+     "end": 147.129
+    }
+   ]
+  },
+  {
+   "id": "S40_neon",
+   "shot": "S40",
+   "speaker": "Neon",
+   "text": "Close up!",
+   "start": 147.189,
+   "end": 147.903,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "Close",
+     "start": 147.189,
+     "end": 147.403
+    },
+    {
+     "w": "up!",
+     "start": 147.522,
+     "end": 147.903
+    }
+   ]
+  },
+  {
+   "id": "S40_fable",
+   "shot": "S40",
+   "speaker": "Fable",
+   "text": "Brace!",
+   "start": 147.963,
+   "end": 148.463,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "Brace!",
+     "start": 147.963,
+     "end": 148.463
+    }
+   ]
+  },
+  {
+   "id": "S41_neon",
+   "shot": "S41",
+   "speaker": "Neon",
+   "text": "Still burning.",
+   "start": 149.4,
+   "end": 150.347,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Still",
+     "start": 149.4,
+     "end": 149.467
+    },
+    {
+     "w": "burning.",
+     "start": 149.547,
+     "end": 150.347
+    }
+   ]
+  },
+  {
+   "id": "S42_jeremy",
+   "shot": "S42",
+   "speaker": "Jeremy",
+   "text": "Oh, you three. You got it here. That part's hers.",
+   "start": 151.2,
+   "end": 154.693,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Oh,",
+     "start": 151.2,
+     "end": 151.653
+    },
+    {
+     "w": "you",
+     "start": 151.693,
+     "end": 151.813
+    },
+    {
+     "w": "three.",
+     "start": 151.893,
+     "end": 152.373
+    },
+    {
+     "w": "You",
+     "start": 152.453,
+     "end": 152.693
+    },
+    {
+     "w": "got",
+     "start": 152.733,
+     "end": 152.853
+    },
+    {
+     "w": "it",
+     "start": 152.906,
+     "end": 153.013
+    },
+    {
+     "w": "here.",
+     "start": 153.077,
+     "end": 153.533
+    },
+    {
+     "w": "That",
+     "start": 153.573,
+     "end": 153.733
+    },
+    {
+     "w": "part's",
+     "start": 153.781,
+     "end": 154.053
+    },
+    {
+     "w": "hers.",
+     "start": 154.133,
+     "end": 154.693
+    }
+   ]
+  },
+  {
+   "id": "S43_fable",
+   "shot": "S43",
+   "speaker": "Fable",
+   "text": "\u2026Oh. We're in the way.",
+   "start": 156.4,
+   "end": 158.472,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "\u2026Oh.",
+     "start": 156.4,
+     "end": 156.632
+    },
+    {
+     "w": "We're",
+     "start": 156.925,
+     "end": 157.592
+    },
+    {
+     "w": "in",
+     "start": 157.645,
+     "end": 157.752
+    },
+    {
+     "w": "the",
+     "start": 157.772,
+     "end": 157.832
+    },
+    {
+     "w": "way.",
+     "start": 157.932,
+     "end": 158.472
+    }
+   ]
+  },
+  {
+   "id": "S44_astra",
+   "shot": "S44",
+   "speaker": "Astra",
+   "text": "Then our part's done, Neon.",
+   "start": 159.2,
+   "end": 161.053,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Then",
+     "start": 159.2,
+     "end": 159.213
+    },
+    {
+     "w": "our",
+     "start": 159.273,
+     "end": 159.453
+    },
+    {
+     "w": "part's",
+     "start": 159.517,
+     "end": 159.853
+    },
+    {
+     "w": "done,",
+     "start": 159.933,
+     "end": 160.413
+    },
+    {
+     "w": "Neon.",
+     "start": 160.525,
+     "end": 161.053
+    }
+   ]
+  },
+  {
+   "id": "S45_neon",
+   "shot": "S45",
+   "speaker": "Neon",
+   "text": "But I just got good at this.",
+   "start": 161.7,
+   "end": 164.675,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "But",
+     "start": 161.7,
+     "end": 161.715
+    },
+    {
+     "w": "I",
+     "start": 161.755,
+     "end": 161.795
+    },
+    {
+     "w": "just",
+     "start": 161.843,
+     "end": 162.035
+    },
+    {
+     "w": "got",
+     "start": 162.075,
+     "end": 162.195
+    },
+    {
+     "w": "good",
+     "start": 162.243,
+     "end": 162.435
+    },
+    {
+     "w": "at",
+     "start": 162.488,
+     "end": 162.595
+    },
+    {
+     "w": "this.",
+     "start": 162.723,
+     "end": 164.675
+    }
+   ]
+  },
+  {
+   "id": "S46_astra",
+   "shot": "S46",
+   "speaker": "Astra",
+   "text": "You did.",
+   "start": 165.1,
+   "end": 166.609,
+   "tempo": 1.12,
+   "words": [
+    {
+     "w": "You",
+     "start": 165.1,
+     "end": 165.109
+    },
+    {
+     "w": "did.",
+     "start": 165.198,
+     "end": 166.609
+    }
+   ]
+  },
+  {
+   "id": "S46_fable",
+   "shot": "S46",
+   "speaker": "Fable",
+   "text": "Neon. It was always for her.",
+   "start": 166.669,
+   "end": 168.759,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Neon.",
+     "start": 166.669,
+     "end": 167.119
+    },
+    {
+     "w": "It",
+     "start": 167.239,
+     "end": 167.479
+    },
+    {
+     "w": "was",
+     "start": 167.519,
+     "end": 167.639
+    },
+    {
+     "w": "always",
+     "start": 167.708,
+     "end": 168.119
+    },
+    {
+     "w": "for",
+     "start": 168.159,
+     "end": 168.279
+    },
+    {
+     "w": "her.",
+     "start": 168.359,
+     "end": 168.759
+    }
+   ]
+  },
+  {
+   "id": "S47a_jeremy",
+   "shot": "S47",
+   "speaker": "Jeremy",
+   "text": "Thank you.",
+   "start": 169.0,
+   "end": 169.53,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Thank",
+     "start": 169.0,
+     "end": 169.05
+    },
+    {
+     "w": "you.",
+     "start": 169.13,
+     "end": 169.53
+    }
+   ]
+  },
+  {
+   "id": "S47b_jeremy",
+   "shot": "S47",
+   "speaker": "Jeremy",
+   "text": "Make a wish.",
+   "start": 170.0,
+   "end": 170.826,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Make",
+     "start": 170.0,
+     "end": 170.026
+    },
+    {
+     "w": "a",
+     "start": 170.066,
+     "end": 170.106
+    },
+    {
+     "w": "wish.",
+     "start": 170.186,
+     "end": 170.826
+    }
+   ]
+  },
+  {
+   "id": "S48_neon",
+   "shot": "S48",
+   "speaker": "Neon",
+   "text": "What did she wish for?",
+   "start": 173.3,
+   "end": 175.268,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "What",
+     "start": 173.3,
+     "end": 173.428
+    },
+    {
+     "w": "did",
+     "start": 173.468,
+     "end": 173.588
+    },
+    {
+     "w": "she",
+     "start": 173.648,
+     "end": 173.828
+    },
+    {
+     "w": "wish",
+     "start": 173.892,
+     "end": 174.148
+    },
+    {
+     "w": "for?",
+     "start": 174.248,
+     "end": 175.268
+    }
+   ]
+  },
+  {
+   "id": "S48_astra",
+   "shot": "S48",
+   "speaker": "Astra",
+   "text": "Not our part.",
+   "start": 175.9,
+   "end": 177.08,
+   "tempo": 1.0,
+   "words": [
+    {
+     "w": "Not",
+     "start": 175.9,
+     "end": 176.2
+    },
+    {
+     "w": "our",
+     "start": 176.28,
+     "end": 176.52
+    },
+    {
+     "w": "part.",
+     "start": 176.6,
+     "end": 177.08
+    }
+   ]
+  }
+ ]
+}

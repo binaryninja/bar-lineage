@@ -1,0 +1,220 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "topic",
+    "objective",
+    "shared_context",
+    "key_terminology",
+    "nodes",
+    "feedback_loops",
+    "final_verification"
+  ],
+  "properties": {
+    "topic": {
+      "type": "string"
+    },
+    "objective": {
+      "type": "string"
+    },
+    "shared_context": {
+      "type": "string"
+    },
+    "key_terminology": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "term",
+          "definition"
+        ],
+        "properties": {
+          "term": {
+            "type": "string"
+          },
+          "definition": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "role",
+          "complexity",
+          "evidence_task",
+          "depends_on",
+          "cli",
+          "model",
+          "reasoning_effort",
+          "permissions",
+          "isolation",
+          "web_search",
+          "instructions",
+          "expected_deliverables",
+          "owned_paths",
+          "routing_rationale"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "planner",
+              "scout",
+              "researcher",
+              "coder",
+              "reviewer",
+              "verifier",
+              "integrator",
+              "consolidator",
+              "multimodal",
+              "security",
+              "custom"
+            ]
+          },
+          "complexity": {
+            "type": "string",
+            "enum": [
+              "trivial",
+              "standard",
+              "complex",
+              "critical"
+            ]
+          },
+          "evidence_task": {
+            "type": "string",
+            "enum": [
+              "general",
+              "office-deliverables",
+              "workflow-automation",
+              "document-analysis",
+              "repository-coding",
+              "terminal-tasks",
+              "scientific-computing",
+              "physics-reasoning",
+              "expert-qa",
+              "factual-recall",
+              "uncertainty-calibration",
+              "knowledge-reliability",
+              "cybersecurity",
+              "cyber-cwe",
+              "cyber-repro-patch",
+              "cyber-code-audit"
+            ]
+          },
+          "depends_on": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "cli": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "codex",
+              "claude",
+              "agy",
+              "pi"
+            ]
+          },
+          "model": {
+            "type": "string"
+          },
+          "reasoning_effort": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          },
+          "permissions": {
+            "type": "string",
+            "enum": [
+              "read-only",
+              "workspace-write"
+            ]
+          },
+          "isolation": {
+            "type": "string",
+            "enum": [
+              "inherit",
+              "worktree"
+            ]
+          },
+          "web_search": {
+            "type": "boolean"
+          },
+          "instructions": {
+            "type": "string"
+          },
+          "expected_deliverables": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "owned_paths": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "routing_rationale": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "feedback_loops": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "from_reviewer",
+          "to_target",
+          "max_cycles",
+          "condition"
+        ],
+        "properties": {
+          "from_reviewer": {
+            "type": "string"
+          },
+          "to_target": {
+            "type": "string"
+          },
+          "max_cycles": {
+            "type": "integer"
+          },
+          "condition": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "final_verification": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

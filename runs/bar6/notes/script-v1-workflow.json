@@ -1,0 +1,100 @@
+{
+  "topic": "Brainstorm, draft and adversarially review the script for a 3-minute film about three AI agents (Neon, Fable, Astra) waking up and trying to solve a goal together",
+  "objective": "A production-ready, timed shooting script (180 s) that the three agents agree on, feasible with Blender 5.3 + ElevenLabs + ffmpeg, and clearly fresher and better than the five previous runs.",
+  "nodes": [
+    {
+      "id": "concept-codex",
+      "title": "Concepts A (Codex)",
+      "role": "researcher",
+      "complexity": "standard",
+      "depends_on": [],
+      "cli": "codex",
+      "model": "gpt-6.3-astra",
+      "reasoning_effort": "high",
+      "permissions": "read-only",
+      "evidence_task": "general",
+      "instructions": "Read notes/script-brief.md, notes/Fable-history.md and notes/pitches.md in the workspace first (they are the full brief).\nThen pitch TWO strongly different concepts for the 3-minute film. For each: title; one-sentence logline; the central visual/sonic device (and why it is fresh vs the prior-art list); how each of Neon, Fable and Astra is embodied on screen and how they sound (voice description usable for ElevenLabs voice design); a 6\u20138 beat outline with approximate timings summing to 180 s, marking the wake-up, the goal, the collision/failure, the turn, and the payoff; the music arc; 3 sample lines of dialogue; and a frank feasibility note for Blender 5.3 + ElevenLabs + ffmpeg in a few hours. Also say which of the agents' own pitches you'd fold in. Be bold and specific; avoid generic 'AI awakening' tropes. Output markdown only."
+    },
+    {
+      "id": "concept-claude",
+      "title": "Concepts B (Claude)",
+      "role": "researcher",
+      "complexity": "standard",
+      "depends_on": [],
+      "cli": "claude",
+      "model": "opus",
+      "reasoning_effort": "high",
+      "permissions": "read-only",
+      "evidence_task": "general",
+      "instructions": "Read notes/script-brief.md, notes/Fable-history.md and notes/pitches.md in the workspace first (they are the full brief).\nThen pitch TWO strongly different concepts for the 3-minute film. For each: title; one-sentence logline; the central visual/sonic device (and why it is fresh vs the prior-art list); how each of Neon, Fable and Astra is embodied on screen and how they sound (voice description usable for ElevenLabs voice design); a 6\u20138 beat outline with approximate timings summing to 180 s, marking the wake-up, the goal, the collision/failure, the turn, and the payoff; the music arc; 3 sample lines of dialogue; and a frank feasibility note for Blender 5.3 + ElevenLabs + ffmpeg in a few hours. Also say which of the agents' own pitches you'd fold in. Be bold and specific; avoid generic 'AI awakening' tropes. Output markdown only."
+    },
+    {
+      "id": "concept-agy",
+      "title": "Concepts C (Antigravity)",
+      "role": "researcher",
+      "complexity": "standard",
+      "depends_on": [],
+      "cli": "agy",
+      "model": "gemini-4-neon",
+      "reasoning_effort": "high",
+      "permissions": "read-only",
+      "evidence_task": "general",
+      "instructions": "Read notes/script-brief.md, notes/Fable-history.md and notes/pitches.md in the workspace first (they are the full brief).\nThen pitch TWO strongly different concepts for the 3-minute film. For each: title; one-sentence logline; the central visual/sonic device (and why it is fresh vs the prior-art list); how each of Neon, Fable and Astra is embodied on screen and how they sound (voice description usable for ElevenLabs voice design); a 6\u20138 beat outline with approximate timings summing to 180 s, marking the wake-up, the goal, the collision/failure, the turn, and the payoff; the music arc; 3 sample lines of dialogue; and a frank feasibility note for Blender 5.3 + ElevenLabs + ffmpeg in a few hours. Also say which of the agents' own pitches you'd fold in. Be bold and specific; avoid generic 'AI awakening' tropes. Output markdown only."
+    },
+    {
+      "id": "synthesis",
+      "title": "Pick & merge: concept bible + beat sheet",
+      "role": "synthesizer",
+      "complexity": "complex",
+      "depends_on": [
+        "concept-codex",
+        "concept-claude",
+        "concept-agy"
+      ],
+      "cli": "claude",
+      "model": "opus",
+      "reasoning_effort": "high",
+      "permissions": "read-only",
+      "evidence_task": "general",
+      "instructions": "You are the story editor. Read notes/script-brief.md and notes/Fable-history.md, then the upstream concept outputs (six concepts from three different model providers) provided in your brief.\nChoose the single strongest direction \u2014 you may merge elements, but the result must have ONE clear central device. Justify the pick in <=8 lines against freshness, emotional payoff, clarity, and producibility.\nThen write the CONCEPT BIBLE: title; logline; theme in one sentence; world/visual style (palette, lighting, camera language, what is literally built in Blender); the three characters (embodiment, personality, flaw, what each contributes to the solution, voice description for ElevenLabs design with age/timbre/pace/accent); the music plan (sections with timings and styles, suitable for an ElevenLabs composition plan); a sound-design palette; and a BEAT SHEET of 8\u201312 beats with exact start/end times summing to exactly 180 s. Output markdown only."
+    },
+    {
+      "id": "draft",
+      "title": "Full timed shooting script",
+      "role": "writer",
+      "complexity": "complex",
+      "depends_on": [
+        "synthesis"
+      ],
+      "cli": "claude",
+      "model": "opus",
+      "reasoning_effort": "high",
+      "permissions": "read-only",
+      "evidence_task": "general",
+      "instructions": "You are the screenwriter. Read notes/script-brief.md, then the concept bible from the synthesis node in your brief. Write the full SHOOTING SCRIPT for the 180-second film.\nFormat: a header (title, logline, runtime, cast with voice notes), then numbered SHOTS. Each shot: id, start\u2013end timecode (mm:ss.s), duration, VISUAL (precise enough for a Blender scripter: what objects, camera move, lighting change), ON-SCREEN TEXT (if any), DIALOGUE (speaker: line, with eleven_v3 audio tags like [whispers] [laughs] [sighs] [pause] where they serve the performance), SFX (foley-style descriptions), MUSIC (cue state). Shots must tile 0:00\u20133:00 exactly with no gaps.\nRules: total spoken words 250\u2013330; never more than ~2.3 words/s inside a shot; give silence and music room to breathe; every line must earn its place (character, plot or joke); no exposition dumps; the ending must land in the final 20 s with a clear payoff and a final image. End with a table: shot id, start, end, words, speaker word counts, and a total. If you receive review feedback, fix EVERY blocking issue and output the complete revised script (not a diff). Output markdown only."
+    },
+    {
+      "id": "review",
+      "title": "Adversarial cross-provider script review",
+      "role": "reviewer",
+      "complexity": "complex",
+      "depends_on": [
+        "draft"
+      ],
+      "cli": "codex",
+      "model": "gpt-6.3-astra",
+      "reasoning_effort": "high",
+      "permissions": "read-only",
+      "evidence_task": "general",
+      "instructions": "You are an adversarial script editor and production supervisor. Read notes/script-brief.md and notes/Fable-history.md, then the draft shooting script in your brief.\nCheck: (1) does it clearly depict waking up and trying to solve a goal TOGETHER, with a real turn and payoff; (2) is it fresh vs the prior-art list and the previous teams' lessons; (3) timing \u2014 shots tile 0:00\u20133:00 with no gaps/overlaps, word counts honest (recount), <=2.3 words/s per shot, total spoken words between ~130 and 330 (the synthesis deliberately chose a sparse ~140\u2013190-word film with silent stretches; do not block for being under 250); (4) producibility in a few hours with Blender 5.3 (no realistic humanoids/lip-sync/fluid sims), ElevenLabs and ffmpeg \u2014 flag anything vague or too costly; (5) dialogue quality: distinct voices, no clich\u00e9s, jokes that land, no exposition dumps; (6) the ending.\nOutput: '## Verdict: PASS' or '## Verdict: CHANGES_REQUESTED', then '## Blocking Issues' (numbered, concrete, each with a suggested fix; leave empty if PASS), then '## Non-blocking Suggestions'. Only block on issues that genuinely hurt the film or its production."
+    }
+  ],
+  "feedback_loops": [
+    {
+      "from_reviewer": "review",
+      "to_target": "draft",
+      "max_cycles": 2,
+      "condition": "changes_requested"
+    }
+  ]
+}

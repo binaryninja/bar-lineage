@@ -1,0 +1,7 @@
+.film/wakeup.wav — 6.0s mono 24 kHz 16-bit PCM (0:00–0:06)
+0.00–0.55s : Low "building breathing" sub-hum in the dark bar
+0.55s      : Wall breaker switch double-click + thump
+0.58–1.48s : Neon ballast transformer warming up
+1.48–2.90s : Neon gas-tube flicker/stutter ignition arcs (5 short sparks)
+3.15s      : Sign catches — full warm 60/120/240 Hz glow + cold-glass shimmer
+4.00–6.00s : Ducks smoothly (-9 dB) under Neon's opening voice at 4.0s and fades cleanly to 0

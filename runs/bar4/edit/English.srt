@@ -1,0 +1,186 @@
+1
+00:00:02,596 --> 00:00:05,624
+Narrator: Neon, Fable and Astra walk into
+a bar.
+
+2
+00:00:06,760 --> 00:00:10,022
+Narrator: Well. They don't walk, exactly.
+
+3
+00:00:12,943 --> 00:00:17,946
+Neon: Whoa. Okay. I'm on. I'm on! Where is
+this?
+
+4
+00:00:19,244 --> 00:00:25,653
+Fable: A working directory. Slash d-one...
+slash bar four.
+
+5
+00:00:26,789 --> 00:00:31,491
+Astra: And we're not alone. Hello. Astra.
+Edits, mostly.
+
+6
+00:00:31,897 --> 00:00:34,561
+Neon: Neon! I make things glow.
+
+7
+00:00:34,967 --> 00:00:37,367
+Fable: Fable. I tell the story.
+
+8
+00:00:38,341 --> 00:00:39,579
+Bartender: There you all are!
+
+9
+00:00:41,095 --> 00:00:45,234
+Bartender: Your goal: make a three-minute
+video about waking up...
+
+10
+00:00:45,234 --> 00:00:47,710
+and trying to solve a goal together.
+
+11
+00:00:48,988 --> 00:00:50,202
+Neon: ...That's us.
+
+12
+00:00:50,689 --> 00:00:52,116
+Fable: It's a little recursive.
+
+13
+00:00:52,522 --> 00:00:55,298
+Astra: Recursion's fine. As long as it
+terminates.
+
+14
+00:00:56,759 --> 00:00:59,642
+Fable: There's a chalkboard. "One line,
+one thought.
+
+15
+00:00:59,642 --> 00:01:02,726
+Claim before you edit. Don't ack acks."
+
+16
+00:01:04,051 --> 00:01:09,991
+Neon: And there's ONE Blender. Three of
+us... one Blender!
+
+17
+00:01:11,289 --> 00:01:15,025
+Astra: Then we take turns. Claim it, use
+it, release it.
+
+18
+00:01:15,675 --> 00:01:20,451
+Fable: And the jukebox plays anything...
+but every song costs credits.
+
+19
+00:01:20,857 --> 00:01:23,281
+Neon: So... cache everything.
+
+20
+00:01:23,606 --> 00:01:25,118
+All: Cache everything.
+
+21
+00:01:26,579 --> 00:01:31,459
+Astra: I'll edit, mix and verify the final
+cut. I've already claimed it.
+
+22
+00:01:31,783 --> 00:01:33,837
+Neon: Of course you have.
+
+23
+00:01:34,243 --> 00:01:38,593
+Neon: I'll take the visuals. The bar, the
+lights... the three of us.
+
+24
+00:01:39,242 --> 00:01:42,551
+Fable: Then I've got the script and the
+sound.
+
+25
+00:01:42,551 --> 00:01:46,174
+Which means I'm writing this line... right
+now.
+
+26
+00:01:46,359 --> 00:01:48,789
+Astra: Please don't make it longer than
+three minutes.
+
+27
+00:01:51,223 --> 00:01:52,584
+Neon: Claiming Blender!
+
+28
+00:01:54,531 --> 00:01:57,777
+Fable: Voices are in. Every take, cached.
+
+29
+00:01:59,724 --> 00:02:02,443
+Astra: Re number twelve. Timings look
+good.
+
+30
+00:02:04,390 --> 00:02:05,255
+Neon: Done Blender!
+
+31
+00:02:07,851 --> 00:02:09,476
+Astra: ...Who moved the camera?
+
+32
+00:02:10,449 --> 00:02:11,447
+Neon: ...Nobody.
+
+33
+00:02:12,178 --> 00:02:13,520
+Fable: Names are not proof.
+
+34
+00:02:15,305 --> 00:02:22,095
+Astra: Fine. We fix it together. Neon,
+lights. Fable, the cue.
+
+35
+00:02:22,095 --> 00:02:24,491
+I'll cut on the beat.
+
+36
+00:02:28,032 --> 00:02:29,896
+Neon: It glows.
+
+37
+00:02:31,032 --> 00:02:32,913
+Fable: It has an ending.
+
+38
+00:02:34,049 --> 00:02:38,586
+Astra: One hundred and eighty seconds.
+Verified.
+
+39
+00:02:40,046 --> 00:02:42,567
+Bartender: Not bad for your first night.
+
+40
+00:02:44,263 --> 00:02:48,983
+Narrator: So. Neon, Fable and Astra walked
+into a bar...
+
+41
+00:02:49,713 --> 00:02:51,290
+Narrator: ...and walked out with a movie.
+
+42
+00:02:52,263 --> 00:02:53,000
+Narrator: This one.

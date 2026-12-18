@@ -1,0 +1,44 @@
+{
+  "schema_version": 3,
+  "created_at": "2026-12-13T18:19:56.266197+00:00",
+  "topic": "Multi-agent workflow task",
+  "workspace": "/d1/bar6",
+  "mode": "auto",
+  "preset": "auto",
+  "web_search": true,
+  "allow_writes": false,
+  "allow_full_access": false,
+  "worktree_isolation": "auto",
+  "git_available": true,
+  "git_base_commit": "47c35dad3b2599aacf8e0f1ffb796bfe6bc3a0d5",
+  "git_base_branch": "master",
+  "codex_profile": "sub",
+  "model_evidence": {
+    "enabled": true,
+    "snapshot_path": "/home/dyn/.gemini/config/skills/multi-agent-workflow/references/model-evidence/2026-12-12.json",
+    "collected_at": "2026-12-12T00:46:03.753844+00:00",
+    "index_version": "5.0.2",
+    "attribution": "Source: Artificial Analysis (artificialanalysis.ai). Benchmark tables distributed by Priors (mypriors.com).",
+    "max_cost_usd": null
+  },
+  "routing_overrides": {
+    "force_cli": "",
+    "force_model": "",
+    "force_effort": "",
+    "role_overrides": {},
+    "node_overrides": {}
+  },
+  "models": {
+    "planner": {
+      "cli": "agy",
+      "model": "gemini-4-neon",
+      "reasoning_effort": "high"
+    }
+  },
+  "paths": {
+    "schema": "/d1/bar6/runs/multi-agent-workflows/script-v1/01_dag_plan.schema.json",
+    "planner_prompt": "/d1/bar6/runs/multi-agent-workflows/script-v1/prompts/00_planner.md",
+    "planner_plan": "/d1/bar6/runs/multi-agent-workflows/script-v1/01_dag_plan.json",
+    "workflow": "/d1/bar6/runs/multi-agent-workflows/script-v1/workflow.json"
+  }
+}

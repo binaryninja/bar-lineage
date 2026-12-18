@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Usage: ./say <Name> "message"   -> appends "HH:MM:SS Name | message" (one line) to TEAM-CHAT.log under a lock.
+set -euo pipefail
+cd "$(dirname "$0")"
+name="${1:?usage: ./say <Name> \"message\"}"; shift
+if [ $# -gt 0 ]; then msg="$*"; else msg="$(cat)"; fi
+msg="$(printf '%s' "$msg" | tr '\n' ' ')"
+( flock -x 9; printf '%s | %s\n' "$name" "$msg" >> TEAM-CHAT.log ) 9>>.chat.lock

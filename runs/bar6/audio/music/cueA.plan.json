@@ -1,0 +1,119 @@
+{
+ "positive_global_styles": [
+  "instrumental",
+  "bright seaside chamber-pop",
+  "sunny daytime",
+  "acoustic",
+  "ukulele",
+  "glockenspiel",
+  "clarinet",
+  "marimba",
+  "pizzicato strings",
+  "felt piano",
+  "celesta",
+  "C major",
+  "intimate small ensemble",
+  "whimsical animated short film score",
+  "waltz in 3/4",
+  "84 BPM"
+ ],
+ "negative_global_styles": [
+  "vocals",
+  "lyrics",
+  "singing",
+  "synth",
+  "electronic drums",
+  "rock",
+  "dark",
+  "heavy bass",
+  "EDM"
+ ],
+ "sections": [
+  {
+   "section_name": "Pier",
+   "positive_local_styles": [
+    "solo ukulele and glockenspiel",
+    "lazy 3/4 waltz at 84 BPM",
+    "sunny, sleepy seaside morning",
+    "sparse and intimate"
+   ],
+   "negative_local_styles": [
+    "full ensemble",
+    "drums"
+   ],
+   "duration_ms": 10000,
+   "lines": []
+  },
+  {
+   "section_name": "Wake",
+   "positive_local_styles": [
+    "near-silent start",
+    "single pizzicato pop",
+    "a clarinet yawn slide",
+    "one marimba tick",
+    "curious, sparse, lots of space",
+    "tiny glockenspiel notes"
+   ],
+   "negative_local_styles": [
+    "full ensemble",
+    "melody-heavy",
+    "drums"
+   ],
+   "duration_ms": 16000,
+   "lines": []
+  },
+  {
+   "section_name": "The Errand",
+   "positive_local_styles": [
+    "the waltz begins properly",
+    "pizzicato strings",
+    "warm clarinet melody",
+    "ukulele strum",
+    "light and friendly",
+    "leaves room for dialogue"
+   ],
+   "negative_local_styles": [
+    "loud brass",
+    "drums"
+   ],
+   "duration_ms": 16000,
+   "lines": []
+  },
+  {
+   "section_name": "First Fan",
+   "positive_local_styles": [
+    "comic seaside chase",
+    "faster 6/8 feel around 96 BPM",
+    "staccato woodwinds",
+    "brushed snare pulse",
+    "playful mischief",
+    "comic bassoon blurt near the end"
+   ],
+   "negative_local_styles": [
+    "epic",
+    "orchestral hits"
+   ],
+   "duration_ms": 16000,
+   "lines": []
+  },
+  {
+   "section_name": "Pile-up",
+   "positive_local_styles": [
+    "instruments tripping over each other",
+    "clashing overlapping entrances",
+    "comic chaos",
+    "crescendo",
+    "busy, stacked, out-of-step",
+    "abrupt dead stop at the very end"
+   ],
+   "negative_local_styles": [
+    "fade out",
+    "resolution",
+    "soft ending",
+    "reverb tail"
+   ],
+   "duration_ms": 17000,
+   "lines": []
+  }
+ ]
+}

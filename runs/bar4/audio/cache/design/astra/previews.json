@@ -1,0 +1,29 @@
+[
+ {
+  "generated_voice_id": "IOH9riOa8oBbrUtBflrD",
+  "media_type": "audio/mpeg",
+  "duration_secs": 18.679375,
+  "language": "en",
+  "detected_labels": null,
+  "previews": null,
+  "file": "preview0.mp3"
+ },
+ {
+  "generated_voice_id": "vJz7FP0ctNmfalcl89rt",
+  "media_type": "audio/mpeg",
+  "duration_secs": 18.365916666666667,
+  "language": "en",
+  "detected_labels": null,
+  "previews": null,
+  "file": "preview1.mp3"
+ },
+ {
+  "generated_voice_id": "2pdQ42NMlSMEcHKj7MDc",
+  "media_type": "audio/mpeg",
+  "duration_secs": 20.507916666666667,
+  "language": "en",
+  "detected_labels": null,
+  "previews": null,
+  "file": "preview2.mp3"
+ }
+]

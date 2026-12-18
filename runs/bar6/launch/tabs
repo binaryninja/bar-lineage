@@ -1,0 +1,5 @@
+title: Mission Control;; workdir: /d1/bar6;; command: /home/dyn/.cache/agent-launch/bar6/mission.sh
+title: Workflow UI;; workdir: /d1/bar6;; command: /home/dyn/.cache/agent-launch/bar6/workflow-ui.sh
+title: Neon (agy);; workdir: /d1/bar6;; command: /home/dyn/.cache/agent-launch/bar6/neon.sh
+title: Fable (claude);; workdir: /d1/bar6;; command: /home/dyn/.cache/agent-launch/bar6/fable.sh
+title: Astra (codex);; workdir: /d1/bar6;; command: /home/dyn/.cache/agent-launch/bar6/astra.sh

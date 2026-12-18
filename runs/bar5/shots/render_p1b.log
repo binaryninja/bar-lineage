@@ -1,0 +1,781 @@
+00:00.914  blend            | Read blend: "/d1/bar5/blender/bar5_animated.blend"
+00:01.022  render           | Rendering animation (frames 499..996)
+00:01.022  render           | Rendering frame 499
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+00:01.111  render           | Start rendering: Scene, ViewLayer
+00:01.111  render           | Engine: EEVEE
+00:10.177  render           | Fra: 499 | Rendering 1 / 16 samples
+00:10.580  render           | Fra: 499 | Rendering 16 / 16 samples
+00:10.671  render           | Executing compositor
+00:10.671  render           | Fra: 499 | Compositing
+00:12.937  render           | Saved: '/d1/bar5/shots/frames/f_0499.png'
+00:12.938  render           | Time: 00:11.91 (Saving: 00:00.30)
+00:12.938  render           | Rendering frame 500
+00:12.939  render           | Start rendering: Scene, ViewLayer
+00:12.939  render           | Engine: EEVEE
+00:13.048  render           | Fra: 500 | Rendering 1 / 16 samples
+00:13.304  render           | Fra: 500 | Rendering 16 / 16 samples
+00:13.384  render           | Executing compositor
+00:13.384  render           | Fra: 500 | Compositing
+00:15.622  render           | Saved: '/d1/bar5/shots/frames/f_0500.png'
+00:15.622  render           | Time: 00:02.68 (Saving: 00:00.22)
+00:15.622  render           | Rendering frame 501
+00:15.635  render           | Start rendering: Scene, ViewLayer
+00:15.635  render           | Engine: EEVEE
+00:15.686  render           | Fra: 501 | Rendering 1 / 16 samples
+00:16.134  render           | Fra: 501 | Rendering 16 / 16 samples
+00:16.226  render           | Executing compositor
+00:16.226  render           | Fra: 501 | Compositing
+00:17.976  render           | Saved: '/d1/bar5/shots/frames/f_0501.png'
+00:17.976  render           | Time: 00:02.34 (Saving: 00:00.21)
+00:17.976  render           | Rendering frame 502
+00:17.999  render           | Start rendering: Scene, ViewLayer
+00:17.999  render           | Engine: EEVEE
+00:18.056  render           | Fra: 502 | Rendering 1 / 16 samples
+00:18.558  render           | Fra: 502 | Rendering 16 / 16 samples
+00:18.604  render           | Executing compositor
+00:18.604  render           | Fra: 502 | Compositing
+00:20.307  render           | Saved: '/d1/bar5/shots/frames/f_0502.png'
+00:20.307  render           | Time: 00:02.30 (Saving: 00:00.37)
+00:20.307  render           | Rendering frame 503
+00:20.308  render           | Start rendering: Scene, ViewLayer
+00:20.308  render           | Engine: EEVEE
+00:20.408  render           | Fra: 503 | Rendering 1 / 16 samples
+00:20.709  render           | Fra: 503 | Rendering 16 / 16 samples
+00:20.755  render           | Executing compositor
+00:20.755  render           | Fra: 503 | Compositing
+00:21.865  render           | Saved: '/d1/bar5/shots/frames/f_0503.png'
+00:21.865  render           | Time: 00:01.55 (Saving: 00:00.25)
+00:21.865  render           | Rendering frame 504
+00:21.865  render           | Start rendering: Scene, ViewLayer
+00:21.865  render           | Engine: EEVEE
+00:21.928  render           | Fra: 504 | Rendering 1 / 16 samples
+00:22.244  render           | Fra: 504 | Rendering 16 / 16 samples
+00:22.304  render           | Executing compositor
+00:22.304  render           | Fra: 504 | Compositing
+00:23.198  render           | Saved: '/d1/bar5/shots/frames/f_0504.png'
+00:23.198  render           | Time: 00:01.33 (Saving: 00:00.28)
+00:23.198  render           | Rendering frame 505
+00:23.199  render           | Start rendering: Scene, ViewLayer
+00:23.199  render           | Engine: EEVEE
+00:23.266  render           | Fra: 505 | Rendering 1 / 16 samples
+00:23.605  render           | Fra: 505 | Rendering 16 / 16 samples
+00:23.663  render           | Executing compositor
+00:23.663  render           | Fra: 505 | Compositing
+00:24.825  render           | Saved: '/d1/bar5/shots/frames/f_0505.png'
+00:24.825  render           | Time: 00:01.62 (Saving: 00:00.25)
+00:24.825  render           | Rendering frame 506
+00:24.825  render           | Start rendering: Scene, ViewLayer
+00:24.825  render           | Engine: EEVEE
+00:24.908  render           | Fra: 506 | Rendering 1 / 16 samples
+00:25.166  render           | Fra: 506 | Rendering 16 / 16 samples
+00:25.239  render           | Executing compositor
+00:25.239  render           | Fra: 506 | Compositing
+00:26.326  render           | Saved: '/d1/bar5/shots/frames/f_0506.png'
+00:26.326  render           | Time: 00:01.50 (Saving: 00:00.17)
+00:26.326  render           | Rendering frame 507
+00:26.330  render           | Start rendering: Scene, ViewLayer
+00:26.330  render           | Engine: EEVEE
+00:26.379  render           | Fra: 507 | Rendering 1 / 16 samples
+00:26.777  render           | Fra: 507 | Rendering 16 / 16 samples
+00:26.825  render           | Executing compositor
+00:26.825  render           | Fra: 507 | Compositing
+00:28.453  render           | Saved: '/d1/bar5/shots/frames/f_0507.png'
+00:28.453  render           | Time: 00:02.12 (Saving: 00:00.20)
+00:28.453  render           | Rendering frame 508
+00:28.457  render           | Start rendering: Scene, ViewLayer
+00:28.457  render           | Engine: EEVEE
+00:28.510  render           | Fra: 508 | Rendering 1 / 16 samples
+00:28.786  render           | Fra: 508 | Rendering 16 / 16 samples
+00:28.828  render           | Executing compositor
+00:28.828  render           | Fra: 508 | Compositing
+00:30.034  render           | Saved: '/d1/bar5/shots/frames/f_0508.png'
+00:30.034  render           | Time: 00:01.57 (Saving: 00:00.17)
+00:30.034  render           | Rendering frame 509
+00:30.040  render           | Start rendering: Scene, ViewLayer
+00:30.040  render           | Engine: EEVEE
+00:30.094  render           | Fra: 509 | Rendering 1 / 16 samples
+00:30.518  render           | Fra: 509 | Rendering 16 / 16 samples
+00:30.562  render           | Executing compositor
+00:30.564  render           | Fra: 509 | Compositing
+00:32.095  render           | Saved: '/d1/bar5/shots/frames/f_0509.png'
+00:32.095  render           | Time: 00:02.05 (Saving: 00:00.20)
+00:32.095  render           | Rendering frame 510
+00:32.101  render           | Start rendering: Scene, ViewLayer
+00:32.101  render           | Engine: EEVEE
+00:32.158  render           | Fra: 510 | Rendering 1 / 16 samples
+00:32.658  render           | Fra: 510 | Rendering 16 / 16 samples
+00:32.709  render           | Executing compositor
+00:32.710  render           | Fra: 510 | Compositing
+00:34.174  render           | Saved: '/d1/bar5/shots/frames/f_0510.png'
+00:34.174  render           | Time: 00:02.07 (Saving: 00:00.22)
+00:34.174  render           | Rendering frame 511
+00:34.178  render           | Start rendering: Scene, ViewLayer
+00:34.178  render           | Engine: EEVEE
+00:34.233  render           | Fra: 511 | Rendering 1 / 16 samples
+00:34.654  render           | Fra: 511 | Rendering 16 / 16 samples
+00:34.761  render           | Executing compositor
+00:34.761  render           | Fra: 511 | Compositing
+00:36.133  render           | Saved: '/d1/bar5/shots/frames/f_0511.png'
+00:36.133  render           | Time: 00:01.95 (Saving: 00:00.18)
+00:36.133  render           | Rendering frame 512
+00:36.137  render           | Start rendering: Scene, ViewLayer
+00:36.137  render           | Engine: EEVEE
+00:36.189  render           | Fra: 512 | Rendering 1 / 16 samples
+00:36.653  render           | Fra: 512 | Rendering 16 / 16 samples
+00:36.695  render           | Executing compositor
+00:36.695  render           | Fra: 512 | Compositing
+00:37.936  render           | Saved: '/d1/bar5/shots/frames/f_0512.png'
+00:37.936  render           | Time: 00:01.79 (Saving: 00:00.27)
+00:37.936  render           | Rendering frame 513
+00:37.936  render           | Start rendering: Scene, ViewLayer
+00:37.936  render           | Engine: EEVEE
+00:38.009  render           | Fra: 513 | Rendering 1 / 16 samples
+00:38.462  render           | Fra: 513 | Rendering 16 / 16 samples
+00:38.517  render           | Executing compositor
+00:38.517  render           | Fra: 513 | Compositing
+00:39.972  render           | Saved: '/d1/bar5/shots/frames/f_0513.png'
+00:39.972  render           | Time: 00:02.03 (Saving: 00:00.32)
+00:39.972  render           | Rendering frame 514
+00:39.973  render           | Start rendering: Scene, ViewLayer
+00:39.973  render           | Engine: EEVEE
+00:40.040  render           | Fra: 514 | Rendering 1 / 16 samples
+00:40.486  render           | Fra: 514 | Rendering 16 / 16 samples
+00:40.571  render           | Executing compositor
+00:40.571  render           | Fra: 514 | Compositing
+00:42.251  render           | Saved: '/d1/bar5/shots/frames/f_0514.png'
+00:42.251  render           | Time: 00:02.27 (Saving: 00:00.19)
+00:42.251  render           | Rendering frame 515
+00:42.256  render           | Start rendering: Scene, ViewLayer
+00:42.256  render           | Engine: EEVEE
+00:42.310  render           | Fra: 515 | Rendering 1 / 16 samples
+00:42.754  render           | Fra: 515 | Rendering 16 / 16 samples
+00:42.796  render           | Executing compositor
+00:42.796  render           | Fra: 515 | Compositing
+00:43.925  render           | Saved: '/d1/bar5/shots/frames/f_0515.png'
+00:43.925  render           | Time: 00:01.66 (Saving: 00:00.35)
+00:43.925  render           | Rendering frame 516
+00:43.925  render           | Start rendering: Scene, ViewLayer
+00:43.925  render           | Engine: EEVEE
+00:44.001  render           | Fra: 516 | Rendering 1 / 16 samples
+00:44.485  render           | Fra: 516 | Rendering 16 / 16 samples
+00:44.565  render           | Executing compositor
+00:44.565  render           | Fra: 516 | Compositing
+00:46.348  render           | Saved: '/d1/bar5/shots/frames/f_0516.png'
+00:46.348  render           | Time: 00:02.42 (Saving: 00:00.22)
+00:46.348  render           | Rendering frame 517
+00:46.349  render           | Start rendering: Scene, ViewLayer
+00:46.349  render           | Engine: EEVEE
+00:46.427  render           | Fra: 517 | Rendering 1 / 16 samples
+00:46.897  render           | Fra: 517 | Rendering 16 / 16 samples
+00:46.937  render           | Executing compositor
+00:46.937  render           | Fra: 517 | Compositing
+00:48.556  render           | Saved: '/d1/bar5/shots/frames/f_0517.png'
+00:48.556  render           | Time: 00:02.20 (Saving: 00:00.34)
+00:48.556  render           | Rendering frame 518
+00:48.556  render           | Start rendering: Scene, ViewLayer
+00:48.556  render           | Engine: EEVEE
+00:48.624  render           | Fra: 518 | Rendering 1 / 16 samples
+00:49.086  render           | Fra: 518 | Rendering 16 / 16 samples
+00:49.130  render           | Executing compositor
+00:49.130  render           | Fra: 518 | Compositing
+00:50.573  render           | Saved: '/d1/bar5/shots/frames/f_0518.png'
+00:50.573  render           | Time: 00:02.01 (Saving: 00:00.34)
+00:50.573  render           | Rendering frame 519
+00:50.573  render           | Start rendering: Scene, ViewLayer
+00:50.573  render           | Engine: EEVEE
+00:50.635  render           | Fra: 519 | Rendering 1 / 16 samples
+00:51.104  render           | Fra: 519 | Rendering 16 / 16 samples
+00:51.148  render           | Executing compositor
+00:51.148  render           | Fra: 519 | Compositing
+00:53.008  render           | Saved: '/d1/bar5/shots/frames/f_0519.png'
+00:53.008  render           | Time: 00:02.43 (Saving: 00:00.28)
+00:53.008  render           | Rendering frame 520
+00:53.008  render           | Start rendering: Scene, ViewLayer
+00:53.008  render           | Engine: EEVEE
+00:53.073  render           | Fra: 520 | Rendering 1 / 16 samples
+00:53.539  render           | Fra: 520 | Rendering 16 / 16 samples
+00:53.575  render           | Executing compositor
+00:53.575  render           | Fra: 520 | Compositing
+00:55.139  render           | Saved: '/d1/bar5/shots/frames/f_0520.png'
+00:55.139  render           | Time: 00:02.13 (Saving: 00:00.22)
+00:55.139  render           | Rendering frame 521
+00:55.140  render           | Start rendering: Scene, ViewLayer
+00:55.140  render           | Engine: EEVEE
+00:55.226  render           | Fra: 521 | Rendering 1 / 16 samples
+00:55.608  render           | Fra: 521 | Rendering 16 / 16 samples
+00:55.650  render           | Executing compositor
+00:55.650  render           | Fra: 521 | Compositing
+00:56.964  render           | Saved: '/d1/bar5/shots/frames/f_0521.png'
+00:56.964  render           | Time: 00:01.82 (Saving: 00:00.33)
+00:56.964  render           | Rendering frame 522
+00:56.970  render           | Start rendering: Scene, ViewLayer
+00:56.970  render           | Engine: EEVEE
+00:57.026  render           | Fra: 522 | Rendering 1 / 16 samples
+00:57.440  render           | Fra: 522 | Rendering 16 / 16 samples
+00:57.481  render           | Executing compositor
+00:57.481  render           | Fra: 522 | Compositing
+00:58.936  render           | Saved: '/d1/bar5/shots/frames/f_0522.png'
+00:58.936  render           | Time: 00:01.96 (Saving: 00:00.39)
+00:58.936  render           | Rendering frame 523
+00:58.936  render           | Start rendering: Scene, ViewLayer
+00:58.936  render           | Engine: EEVEE
+00:58.995  render           | Fra: 523 | Rendering 1 / 16 samples
+00:59.404  render           | Fra: 523 | Rendering 16 / 16 samples
+00:59.457  render           | Executing compositor
+00:59.457  render           | Fra: 523 | Compositing
+01:00.943  render           | Saved: '/d1/bar5/shots/frames/f_0523.png'
+01:00.943  render           | Time: 00:02.00 (Saving: 00:00.24)
+01:00.943  render           | Rendering frame 524
+01:00.950  render           | Start rendering: Scene, ViewLayer
+01:00.950  render           | Engine: EEVEE
+01:01.006  render           | Fra: 524 | Rendering 1 / 16 samples
+01:01.407  render           | Fra: 524 | Rendering 16 / 16 samples
+01:01.483  render           | Executing compositor
+01:01.483  render           | Fra: 524 | Compositing
+01:02.926  render           | Saved: '/d1/bar5/shots/frames/f_0524.png'
+01:02.926  render           | Time: 00:01.97 (Saving: 00:00.19)
+01:02.926  render           | Rendering frame 525
+01:02.930  render           | Start rendering: Scene, ViewLayer
+01:02.930  render           | Engine: EEVEE
+01:02.977  render           | Fra: 525 | Rendering 1 / 16 samples
+01:03.441  render           | Fra: 525 | Rendering 16 / 16 samples
+01:03.483  render           | Executing compositor
+01:03.483  render           | Fra: 525 | Compositing
+01:04.870  render           | Saved: '/d1/bar5/shots/frames/f_0525.png'
+01:04.870  render           | Time: 00:01.94 (Saving: 00:00.27)
+01:04.870  render           | Rendering frame 526
+01:04.874  render           | Start rendering: Scene, ViewLayer
+01:04.874  render           | Engine: EEVEE
+01:04.923  render           | Fra: 526 | Rendering 1 / 16 samples
+01:05.349  render           | Fra: 526 | Rendering 16 / 16 samples
+01:05.401  render           | Executing compositor
+01:05.401  render           | Fra: 526 | Compositing
+01:07.053  render           | Saved: '/d1/bar5/shots/frames/f_0526.png'
+01:07.053  render           | Time: 00:02.17 (Saving: 00:00.24)
+01:07.053  render           | Rendering frame 527
+01:07.057  render           | Start rendering: Scene, ViewLayer
+01:07.057  render           | Engine: EEVEE
+01:07.107  render           | Fra: 527 | Rendering 1 / 16 samples
+01:07.569  render           | Fra: 527 | Rendering 16 / 16 samples
+01:07.613  render           | Executing compositor
+01:07.613  render           | Fra: 527 | Compositing
+01:09.872  render           | Saved: '/d1/bar5/shots/frames/f_0527.png'
+01:09.872  render           | Time: 00:02.81 (Saving: 00:00.32)
+01:09.872  render           | Rendering frame 528
+01:09.873  render           | Start rendering: Scene, ViewLayer
+01:09.873  render           | Engine: EEVEE
+01:10.003  render           | Fra: 528 | Rendering 1 / 16 samples
+01:10.454  render           | Fra: 528 | Rendering 16 / 16 samples
+01:10.566  render           | Executing compositor
+01:10.566  render           | Fra: 528 | Compositing
+01:13.102  render           | Saved: '/d1/bar5/shots/frames/f_0528.png'
+01:13.102  render           | Time: 00:03.22 (Saving: 00:00.34)
+01:13.102  render           | Rendering frame 529
+01:13.103  render           | Start rendering: Scene, ViewLayer
+01:13.103  render           | Engine: EEVEE
+01:13.199  render           | Fra: 529 | Rendering 1 / 16 samples
+01:13.576  render           | Fra: 529 | Rendering 16 / 16 samples
+01:13.658  render           | Executing compositor
+01:13.658  render           | Fra: 529 | Compositing
+01:16.012  render           | Saved: '/d1/bar5/shots/frames/f_0529.png'
+01:16.012  render           | Time: 00:02.90 (Saving: 00:00.25)
+01:16.012  render           | Rendering frame 530
+01:16.012  render           | Start rendering: Scene, ViewLayer
+01:16.012  render           | Engine: EEVEE
+01:16.089  render           | Fra: 530 | Rendering 1 / 16 samples
+01:16.485  render           | Fra: 530 | Rendering 16 / 16 samples
+01:16.520  render           | Executing compositor
+01:16.520  render           | Fra: 530 | Compositing
+01:18.264  render           | Saved: '/d1/bar5/shots/frames/f_0530.png'
+01:18.264  render           | Time: 00:02.25 (Saving: 00:00.39)
+01:18.264  render           | Rendering frame 531
+01:18.268  render           | Start rendering: Scene, ViewLayer
+01:18.268  render           | Engine: EEVEE
+01:18.319  render           | Fra: 531 | Rendering 1 / 16 samples
+01:18.741  render           | Fra: 531 | Rendering 16 / 16 samples
+01:18.786  render           | Executing compositor
+01:18.786  render           | Fra: 531 | Compositing
+01:20.329  render           | Saved: '/d1/bar5/shots/frames/f_0531.png'
+01:20.329  render           | Time: 00:02.06 (Saving: 00:00.31)
+01:20.329  render           | Rendering frame 532
+01:20.330  render           | Start rendering: Scene, ViewLayer
+01:20.330  render           | Engine: EEVEE
+01:20.398  render           | Fra: 532 | Rendering 1 / 16 samples
+01:20.828  render           | Fra: 532 | Rendering 16 / 16 samples
+01:20.874  render           | Executing compositor
+01:20.874  render           | Fra: 532 | Compositing
+01:22.606  render           | Saved: '/d1/bar5/shots/frames/f_0532.png'
+01:22.606  render           | Time: 00:02.27 (Saving: 00:00.36)
+01:22.606  render           | Rendering frame 533
+01:22.607  render           | Start rendering: Scene, ViewLayer
+01:22.607  render           | Engine: EEVEE
+01:22.690  render           | Fra: 533 | Rendering 1 / 16 samples
+01:23.161  render           | Fra: 533 | Rendering 16 / 16 samples
+01:23.218  render           | Executing compositor
+01:23.218  render           | Fra: 533 | Compositing
+01:24.799  render           | Saved: '/d1/bar5/shots/frames/f_0533.png'
+01:24.799  render           | Time: 00:02.19 (Saving: 00:00.18)
+01:24.799  render           | Rendering frame 534
+01:24.803  render           | Start rendering: Scene, ViewLayer
+01:24.803  render           | Engine: EEVEE
+01:24.859  render           | Fra: 534 | Rendering 1 / 16 samples
+01:25.327  render           | Fra: 534 | Rendering 16 / 16 samples
+01:25.369  render           | Executing compositor
+01:25.369  render           | Fra: 534 | Compositing
+01:26.746  render           | Saved: '/d1/bar5/shots/frames/f_0534.png'
+01:26.746  render           | Time: 00:01.94 (Saving: 00:00.20)
+01:26.746  render           | Rendering frame 535
+01:26.751  render           | Start rendering: Scene, ViewLayer
+01:26.751  render           | Engine: EEVEE
+01:26.802  render           | Fra: 535 | Rendering 1 / 16 samples
+01:27.213  render           | Fra: 535 | Rendering 16 / 16 samples
+01:27.260  render           | Executing compositor
+01:27.260  render           | Fra: 535 | Compositing
+01:28.868  render           | Saved: '/d1/bar5/shots/frames/f_0535.png'
+01:28.868  render           | Time: 00:02.11 (Saving: 00:00.45)
+01:28.868  render           | Rendering frame 536
+01:28.870  render           | Start rendering: Scene, ViewLayer
+01:28.870  render           | Engine: EEVEE
+01:28.958  render           | Fra: 536 | Rendering 1 / 16 samples
+01:29.305  render           | Fra: 536 | Rendering 16 / 16 samples
+01:29.347  render           | Executing compositor
+01:29.347  render           | Fra: 536 | Compositing
+01:31.099  render           | Saved: '/d1/bar5/shots/frames/f_0536.png'
+01:31.099  render           | Time: 00:02.23 (Saving: 00:00.19)
+01:31.099  render           | Rendering frame 537
+01:31.115  render           | Start rendering: Scene, ViewLayer
+01:31.115  render           | Engine: EEVEE
+01:31.208  render           | Fra: 537 | Rendering 1 / 16 samples
+01:31.686  render           | Fra: 537 | Rendering 16 / 16 samples
+01:31.725  render           | Executing compositor
+01:31.725  render           | Fra: 537 | Compositing
+01:33.015  render           | Saved: '/d1/bar5/shots/frames/f_0537.png'
+01:33.015  render           | Time: 00:01.89 (Saving: 00:00.28)
+01:33.015  render           | Rendering frame 538
+01:33.020  render           | Start rendering: Scene, ViewLayer
+01:33.020  render           | Engine: EEVEE
+01:33.066  render           | Fra: 538 | Rendering 1 / 16 samples
+01:33.517  render           | Fra: 538 | Rendering 16 / 16 samples
+01:33.561  render           | Executing compositor
+01:33.561  render           | Fra: 538 | Compositing
+01:34.508  render           | Saved: '/d1/bar5/shots/frames/f_0538.png'
+01:34.508  render           | Time: 00:01.48 (Saving: 00:00.18)
+01:34.508  render           | Rendering frame 539
+01:34.508  render           | Start rendering: Scene, ViewLayer
+01:34.508  render           | Engine: EEVEE
+01:34.561  render           | Fra: 539 | Rendering 1 / 16 samples
+01:34.780  render           | Fra: 539 | Rendering 16 / 16 samples
+01:34.830  render           | Executing compositor
+01:34.830  render           | Fra: 539 | Compositing
+01:36.660  render           | Saved: '/d1/bar5/shots/frames/f_0539.png'
+01:36.660  render           | Time: 00:02.15 (Saving: 00:00.53)
+01:36.660  render           | Rendering frame 540
+01:36.661  render           | Start rendering: Scene, ViewLayer
+01:36.661  render           | Engine: EEVEE
+01:36.738  render           | Fra: 540 | Rendering 1 / 16 samples
+01:37.172  render           | Fra: 540 | Rendering 16 / 16 samples
+01:37.230  render           | Executing compositor
+01:37.230  render           | Fra: 540 | Compositing
+01:38.631  render           | Saved: '/d1/bar5/shots/frames/f_0540.png'
+01:38.631  render           | Time: 00:01.97 (Saving: 00:00.37)
+01:38.631  render           | Rendering frame 541
+01:38.631  render           | Start rendering: Scene, ViewLayer
+01:38.631  render           | Engine: EEVEE
+01:38.728  render           | Fra: 541 | Rendering 1 / 16 samples
+01:39.196  render           | Fra: 541 | Rendering 16 / 16 samples
+01:39.238  render           | Executing compositor
+01:39.238  render           | Fra: 541 | Compositing
+01:40.633  render           | Saved: '/d1/bar5/shots/frames/f_0541.png'
+01:40.633  render           | Time: 00:02.00 (Saving: 00:00.41)
+01:40.633  render           | Rendering frame 542
+01:40.634  render           | Start rendering: Scene, ViewLayer
+01:40.634  render           | Engine: EEVEE
+01:40.705  render           | Fra: 542 | Rendering 1 / 16 samples
+01:41.197  render           | Fra: 542 | Rendering 16 / 16 samples
+01:41.256  render           | Executing compositor
+01:41.256  render           | Fra: 542 | Compositing
+01:42.414  render           | Saved: '/d1/bar5/shots/frames/f_0542.png'
+01:42.414  render           | Time: 00:01.78 (Saving: 00:00.27)
+01:42.414  render           | Rendering frame 543
+01:42.414  render           | Start rendering: Scene, ViewLayer
+01:42.414  render           | Engine: EEVEE
+01:42.526  render           | Fra: 543 | Rendering 1 / 16 samples
+01:42.913  render           | Fra: 543 | Rendering 16 / 16 samples
+01:42.967  render           | Executing compositor
+01:42.967  render           | Fra: 543 | Compositing
+01:44.847  render           | Saved: '/d1/bar5/shots/frames/f_0543.png'
+01:44.847  render           | Time: 00:02.43 (Saving: 00:00.37)
+01:44.847  render           | Rendering frame 544
+01:44.849  render           | Start rendering: Scene, ViewLayer
+01:44.849  render           | Engine: EEVEE
+01:44.930  render           | Fra: 544 | Rendering 1 / 16 samples
+01:45.431  render           | Fra: 544 | Rendering 16 / 16 samples
+01:45.474  render           | Executing compositor
+01:45.474  render           | Fra: 544 | Compositing
+01:46.797  render           | Saved: '/d1/bar5/shots/frames/f_0544.png'
+01:46.797  render           | Time: 00:01.94 (Saving: 00:00.36)
+01:46.797  render           | Rendering frame 545
+01:46.801  render           | Start rendering: Scene, ViewLayer
+01:46.801  render           | Engine: EEVEE
+01:46.857  render           | Fra: 545 | Rendering 1 / 16 samples
+01:47.349  render           | Fra: 545 | Rendering 16 / 16 samples
+01:47.385  render           | Executing compositor
+01:47.385  render           | Fra: 545 | Compositing
+01:48.635  render           | Saved: '/d1/bar5/shots/frames/f_0545.png'
+01:48.635  render           | Time: 00:01.83 (Saving: 00:00.27)
+01:48.635  render           | Rendering frame 546
+01:48.650  render           | Start rendering: Scene, ViewLayer
+01:48.650  render           | Engine: EEVEE
+01:48.717  render           | Fra: 546 | Rendering 1 / 16 samples
+01:49.136  render           | Fra: 546 | Rendering 16 / 16 samples
+01:49.180  render           | Executing compositor
+01:49.180  render           | Fra: 546 | Compositing
+01:51.168  render           | Saved: '/d1/bar5/shots/frames/f_0546.png'
+01:51.168  render           | Time: 00:02.51 (Saving: 00:00.51)
+01:51.168  render           | Rendering frame 547
+01:51.170  render           | Start rendering: Scene, ViewLayer
+01:51.170  render           | Engine: EEVEE
+01:51.263  render           | Fra: 547 | Rendering 1 / 16 samples
+01:51.676  render           | Fra: 547 | Rendering 16 / 16 samples
+01:51.727  render           | Executing compositor
+01:51.727  render           | Fra: 547 | Compositing
+01:53.011  render           | Saved: '/d1/bar5/shots/frames/f_0547.png'
+01:53.011  render           | Time: 00:01.84 (Saving: 00:00.37)
+01:53.011  render           | Rendering frame 548
+01:53.011  render           | Start rendering: Scene, ViewLayer
+01:53.011  render           | Engine: EEVEE
+01:53.079  render           | Fra: 548 | Rendering 1 / 16 samples
+01:53.519  render           | Fra: 548 | Rendering 16 / 16 samples
+01:53.567  render           | Executing compositor
+01:53.567  render           | Fra: 548 | Compositing
+01:54.929  render           | Saved: '/d1/bar5/shots/frames/f_0548.png'
+01:54.930  render           | Time: 00:01.91 (Saving: 00:00.30)
+01:54.930  render           | Rendering frame 549
+01:54.933  render           | Start rendering: Scene, ViewLayer
+01:54.933  render           | Engine: EEVEE
+01:54.985  render           | Fra: 549 | Rendering 1 / 16 samples
+01:55.457  render           | Fra: 549 | Rendering 16 / 16 samples
+01:55.499  render           | Executing compositor
+01:55.499  render           | Fra: 549 | Compositing
+01:57.174  render           | Saved: '/d1/bar5/shots/frames/f_0549.png'
+01:57.174  render           | Time: 00:02.24 (Saving: 00:00.18)
+01:57.174  render           | Rendering frame 550
+01:57.179  render           | Start rendering: Scene, ViewLayer
+01:57.179  render           | Engine: EEVEE
+01:57.235  render           | Fra: 550 | Rendering 1 / 16 samples
+01:57.627  render           | Fra: 550 | Rendering 16 / 16 samples
+01:57.672  render           | Executing compositor
+01:57.672  render           | Fra: 550 | Compositing
+01:59.212  render           | Saved: '/d1/bar5/shots/frames/f_0550.png'
+01:59.212  render           | Time: 00:02.03 (Saving: 00:00.24)
+01:59.212  render           | Rendering frame 551
+01:59.213  render           | Start rendering: Scene, ViewLayer
+01:59.213  render           | Engine: EEVEE
+01:59.270  render           | Fra: 551 | Rendering 1 / 16 samples
+01:59.712  render           | Fra: 551 | Rendering 16 / 16 samples
+01:59.760  render           | Executing compositor
+01:59.760  render           | Fra: 551 | Compositing
+02:01.082  render           | Saved: '/d1/bar5/shots/frames/f_0551.png'
+02:01.082  render           | Time: 00:01.86 (Saving: 00:00.24)
+02:01.082  render           | Rendering frame 552
+02:01.093  render           | Start rendering: Scene, ViewLayer
+02:01.093  render           | Engine: EEVEE
+02:01.159  render           | Fra: 552 | Rendering 1 / 16 samples
+02:01.521  render           | Fra: 552 | Rendering 16 / 16 samples
+02:01.567  render           | Executing compositor
+02:01.567  render           | Fra: 552 | Compositing
+02:02.606  render           | Saved: '/d1/bar5/shots/frames/f_0552.png'
+02:02.606  render           | Time: 00:01.51 (Saving: 00:00.21)
+02:02.606  render           | Rendering frame 553
+02:02.606  render           | Start rendering: Scene, ViewLayer
+02:02.606  render           | Engine: EEVEE
+02:02.779  render           | Fra: 553 | Rendering 1 / 16 samples
+02:03.157  render           | Fra: 553 | Rendering 16 / 16 samples
+02:03.208  render           | Executing compositor
+02:03.208  render           | Fra: 553 | Compositing
+02:04.682  render           | Saved: '/d1/bar5/shots/frames/f_0553.png'
+02:04.682  render           | Time: 00:02.07 (Saving: 00:00.36)
+02:04.682  render           | Rendering frame 554
+02:04.689  render           | Start rendering: Scene, ViewLayer
+02:04.689  render           | Engine: EEVEE
+02:04.769  render           | Fra: 554 | Rendering 1 / 16 samples
+02:05.011  render           | Fra: 554 | Rendering 16 / 16 samples
+02:05.090  render           | Executing compositor
+02:05.090  render           | Fra: 554 | Compositing
+02:06.593  render           | Saved: '/d1/bar5/shots/frames/f_0554.png'
+02:06.593  render           | Time: 00:01.90 (Saving: 00:00.29)
+02:06.593  render           | Rendering frame 555
+02:06.601  render           | Start rendering: Scene, ViewLayer
+02:06.601  render           | Engine: EEVEE
+02:06.658  render           | Fra: 555 | Rendering 1 / 16 samples
+02:07.009  render           | Fra: 555 | Rendering 16 / 16 samples
+02:07.076  render           | Executing compositor
+02:07.076  render           | Fra: 555 | Compositing
+02:08.135  render           | Saved: '/d1/bar5/shots/frames/f_0555.png'
+02:08.135  render           | Time: 00:01.54 (Saving: 00:00.17)
+02:08.135  render           | Rendering frame 556
+02:08.170  render           | Start rendering: Scene, ViewLayer
+02:08.170  render           | Engine: EEVEE
+02:08.208  render           | Fra: 556 | Rendering 1 / 16 samples
+02:08.428  render           | Fra: 556 | Rendering 16 / 16 samples
+02:08.491  render           | Executing compositor
+02:08.491  render           | Fra: 556 | Compositing
+02:12.638  render           | Saved: '/d1/bar5/shots/frames/f_0556.png'
+02:12.638  render           | Time: 00:04.46 (Saving: 00:00.88)
+02:12.638  render           | Rendering frame 557
+02:12.638  render           | Start rendering: Scene, ViewLayer
+02:12.638  render           | Engine: EEVEE
+02:12.789  render           | Fra: 557 | Rendering 1 / 16 samples
+02:13.228  render           | Fra: 557 | Rendering 16 / 16 samples
+02:13.397  render           | Executing compositor
+02:13.397  render           | Fra: 557 | Compositing
+02:15.987  render           | Saved: '/d1/bar5/shots/frames/f_0557.png'
+02:15.987  render           | Time: 00:03.34 (Saving: 00:00.23)
+02:15.987  render           | Rendering frame 558
+02:15.987  render           | Start rendering: Scene, ViewLayer
+02:15.987  render           | Engine: EEVEE
+02:16.109  render           | Fra: 558 | Rendering 1 / 16 samples
+02:16.428  render           | Fra: 558 | Rendering 16 / 16 samples
+02:16.478  render           | Executing compositor
+02:16.478  render           | Fra: 558 | Compositing
+02:17.984  render           | Saved: '/d1/bar5/shots/frames/f_0558.png'
+02:17.984  render           | Time: 00:01.99 (Saving: 00:00.20)
+02:17.984  render           | Rendering frame 559
+02:17.990  render           | Start rendering: Scene, ViewLayer
+02:17.990  render           | Engine: EEVEE
+02:18.043  render           | Fra: 559 | Rendering 1 / 16 samples
+02:18.465  render           | Fra: 559 | Rendering 16 / 16 samples
+02:18.526  render           | Executing compositor
+02:18.526  render           | Fra: 559 | Compositing
+02:21.009  render           | Saved: '/d1/bar5/shots/frames/f_0559.png'
+02:21.009  render           | Time: 00:03.01 (Saving: 00:00.54)
+02:21.009  render           | Rendering frame 560
+02:21.009  render           | Start rendering: Scene, ViewLayer
+02:21.009  render           | Engine: EEVEE
+02:21.069  render           | Fra: 560 | Rendering 1 / 16 samples
+02:21.633  render           | Fra: 560 | Rendering 16 / 16 samples
+02:21.765  render           | Executing compositor
+02:21.765  render           | Fra: 560 | Compositing
+02:23.559  render           | Saved: '/d1/bar5/shots/frames/f_0560.png'
+02:23.559  render           | Time: 00:02.54 (Saving: 00:00.27)
+02:23.559  render           | Rendering frame 561
+02:23.559  render           | Start rendering: Scene, ViewLayer
+02:23.559  render           | Engine: EEVEE
+02:23.633  render           | Fra: 561 | Rendering 1 / 16 samples
+02:24.142  render           | Fra: 561 | Rendering 16 / 16 samples
+02:24.282  render           | Executing compositor
+02:24.282  render           | Fra: 561 | Compositing
+02:25.864  render           | Saved: '/d1/bar5/shots/frames/f_0561.png'
+02:25.864  render           | Time: 00:02.30 (Saving: 00:00.36)
+02:25.864  render           | Rendering frame 562
+02:25.868  render           | Start rendering: Scene, ViewLayer
+02:25.868  render           | Engine: EEVEE
+02:25.919  render           | Fra: 562 | Rendering 1 / 16 samples
+02:26.442  render           | Fra: 562 | Rendering 16 / 16 samples
+02:26.551  render           | Executing compositor
+02:26.551  render           | Fra: 562 | Compositing
+02:29.035  render           | Saved: '/d1/bar5/shots/frames/f_0562.png'
+02:29.035  render           | Time: 00:03.16 (Saving: 00:00.39)
+02:29.035  render           | Rendering frame 563
+02:29.036  render           | Start rendering: Scene, ViewLayer
+02:29.036  render           | Engine: EEVEE
+02:29.141  render           | Fra: 563 | Rendering 1 / 16 samples
+02:29.497  render           | Fra: 563 | Rendering 16 / 16 samples
+02:29.557  render           | Executing compositor
+02:29.557  render           | Fra: 563 | Compositing
+02:31.163  render           | Saved: '/d1/bar5/shots/frames/f_0563.png'
+02:31.163  render           | Time: 00:02.12 (Saving: 00:00.35)
+02:31.163  render           | Rendering frame 564
+02:31.163  render           | Start rendering: Scene, ViewLayer
+02:31.163  render           | Engine: EEVEE
+02:31.226  render           | Fra: 564 | Rendering 1 / 16 samples
+02:31.611  render           | Fra: 564 | Rendering 16 / 16 samples
+02:31.652  render           | Executing compositor
+02:31.652  render           | Fra: 564 | Compositing
+02:33.265  render           | Saved: '/d1/bar5/shots/frames/f_0564.png'
+02:33.265  render           | Time: 00:02.10 (Saving: 00:00.66)
+02:33.265  render           | Rendering frame 565
+02:33.265  render           | Start rendering: Scene, ViewLayer
+02:33.265  render           | Engine: EEVEE
+02:33.333  render           | Fra: 565 | Rendering 1 / 16 samples
+02:33.785  render           | Fra: 565 | Rendering 16 / 16 samples
+02:33.853  render           | Executing compositor
+02:33.853  render           | Fra: 565 | Compositing
+02:35.816  render           | Saved: '/d1/bar5/shots/frames/f_0565.png'
+02:35.816  render           | Time: 00:02.55 (Saving: 00:00.39)
+02:35.816  render           | Rendering frame 566
+02:35.819  render           | Start rendering: Scene, ViewLayer
+02:35.819  render           | Engine: EEVEE
+02:36.074  render           | Fra: 566 | Rendering 1 / 16 samples
+02:36.509  render           | Fra: 566 | Rendering 16 / 16 samples
+02:36.605  render           | Executing compositor
+02:36.605  render           | Fra: 566 | Compositing
+02:38.435  render           | Saved: '/d1/bar5/shots/frames/f_0566.png'
+02:38.436  render           | Time: 00:02.61 (Saving: 00:00.52)
+02:38.436  render           | Rendering frame 567
+02:38.446  render           | Start rendering: Scene, ViewLayer
+02:38.446  render           | Engine: EEVEE
+02:38.519  render           | Fra: 567 | Rendering 1 / 16 samples
+02:39.079  render           | Fra: 567 | Rendering 16 / 16 samples
+02:39.124  render           | Executing compositor
+02:39.124  render           | Fra: 567 | Compositing
+02:40.560  render           | Saved: '/d1/bar5/shots/frames/f_0567.png'
+02:40.560  render           | Time: 00:02.11 (Saving: 00:00.34)
+02:40.560  render           | Rendering frame 568
+02:40.560  render           | Start rendering: Scene, ViewLayer
+02:40.560  render           | Engine: EEVEE
+02:40.625  render           | Fra: 568 | Rendering 1 / 16 samples
+02:41.013  render           | Fra: 568 | Rendering 16 / 16 samples
+02:41.063  render           | Executing compositor
+02:41.063  render           | Fra: 568 | Compositing
+02:42.398  render           | Saved: '/d1/bar5/shots/frames/f_0568.png'
+02:42.398  render           | Time: 00:01.83 (Saving: 00:00.24)
+02:42.398  render           | Rendering frame 569
+02:42.399  render           | Start rendering: Scene, ViewLayer
+02:42.399  render           | Engine: EEVEE
+02:42.476  render           | Fra: 569 | Rendering 1 / 16 samples
+02:42.783  render           | Fra: 569 | Rendering 16 / 16 samples
+02:42.890  render           | Executing compositor
+02:42.890  render           | Fra: 569 | Compositing
+02:44.404  render           | Saved: '/d1/bar5/shots/frames/f_0569.png'
+02:44.404  render           | Time: 00:02.00 (Saving: 00:00.21)
+02:44.404  render           | Rendering frame 570
+02:44.405  render           | Start rendering: Scene, ViewLayer
+02:44.405  render           | Engine: EEVEE
+02:44.508  render           | Fra: 570 | Rendering 1 / 16 samples
+02:44.966  render           | Fra: 570 | Rendering 16 / 16 samples
+02:45.041  render           | Executing compositor
+02:45.041  render           | Fra: 570 | Compositing
+02:46.447  render           | Saved: '/d1/bar5/shots/frames/f_0570.png'
+02:46.447  render           | Time: 00:02.04 (Saving: 00:00.15)
+02:46.447  render           | Rendering frame 571
+02:46.456  render           | Start rendering: Scene, ViewLayer
+02:46.456  render           | Engine: EEVEE
+02:46.511  render           | Fra: 571 | Rendering 1 / 16 samples
+02:47.013  render           | Fra: 571 | Rendering 16 / 16 samples
+02:47.064  render           | Executing compositor
+02:47.064  render           | Fra: 571 | Compositing
+02:48.790  render           | Saved: '/d1/bar5/shots/frames/f_0571.png'
+02:48.790  render           | Time: 00:02.33 (Saving: 00:00.25)
+02:48.790  render           | Rendering frame 572
+02:48.791  render           | Start rendering: Scene, ViewLayer
+02:48.791  render           | Engine: EEVEE
+02:48.968  render           | Fra: 572 | Rendering 1 / 16 samples
+02:49.369  render           | Fra: 572 | Rendering 16 / 16 samples
+02:49.577  render           | Executing compositor
+02:49.577  render           | Fra: 572 | Compositing
+02:51.745  render           | Saved: '/d1/bar5/shots/frames/f_0572.png'
+02:51.745  render           | Time: 00:02.95 (Saving: 00:00.50)
+02:51.745  render           | Rendering frame 573
+02:51.746  render           | Start rendering: Scene, ViewLayer
+02:51.746  render           | Engine: EEVEE
+02:51.841  render           | Fra: 573 | Rendering 1 / 16 samples
+02:52.148  render           | Fra: 573 | Rendering 16 / 16 samples
+02:52.200  render           | Executing compositor
+02:52.200  render           | Fra: 573 | Compositing
+02:53.525  render           | Saved: '/d1/bar5/shots/frames/f_0573.png'
+02:53.525  render           | Time: 00:01.77 (Saving: 00:00.27)
+02:53.525  render           | Rendering frame 574
+02:53.531  render           | Start rendering: Scene, ViewLayer
+02:53.531  render           | Engine: EEVEE
+02:53.594  render           | Fra: 574 | Rendering 1 / 16 samples
+02:53.984  render           | Fra: 574 | Rendering 16 / 16 samples
+02:54.033  render           | Executing compositor
+02:54.033  render           | Fra: 574 | Compositing
+02:55.522  render           | Saved: '/d1/bar5/shots/frames/f_0574.png'
+02:55.522  render           | Time: 00:01.99 (Saving: 00:00.19)
+02:55.522  render           | Rendering frame 575
+02:55.529  render           | Start rendering: Scene, ViewLayer
+02:55.529  render           | Engine: EEVEE
+02:55.598  render           | Fra: 575 | Rendering 1 / 16 samples
+02:56.055  render           | Fra: 575 | Rendering 16 / 16 samples
+02:56.124  render           | Executing compositor
+02:56.124  render           | Fra: 575 | Compositing
+02:57.727  render           | Saved: '/d1/bar5/shots/frames/f_0575.png'
+02:57.727  render           | Time: 00:02.19 (Saving: 00:00.30)
+02:57.727  render           | Rendering frame 576
+02:57.728  render           | Start rendering: Scene, ViewLayer
+02:57.728  render           | Engine: EEVEE
+02:57.813  render           | Fra: 576 | Rendering 1 / 16 samples
+02:58.345  render           | Fra: 576 | Rendering 16 / 16 samples
+02:58.442  render           | Executing compositor
+02:58.442  render           | Fra: 576 | Compositing
+02:59.844  render           | Saved: '/d1/bar5/shots/frames/f_0576.png'
+02:59.844  render           | Time: 00:02.11 (Saving: 00:00.16)
+02:59.844  render           | Rendering frame 577
+02:59.846  render           | Start rendering: Scene, ViewLayer
+02:59.846  render           | Engine: EEVEE
+02:59.904  render           | Fra: 577 | Rendering 1 / 16 samples
+03:00.418  render           | Fra: 577 | Rendering 16 / 16 samples
+03:00.463  render           | Executing compositor
+03:00.463  render           | Fra: 577 | Compositing
+03:01.819  render           | Saved: '/d1/bar5/shots/frames/f_0577.png'
+03:01.819  render           | Time: 00:01.97 (Saving: 00:00.18)
+03:01.819  render           | Rendering frame 578
+03:01.823  render           | Start rendering: Scene, ViewLayer
+03:01.823  render           | Engine: EEVEE
+03:01.877  render           | Fra: 578 | Rendering 1 / 16 samples
+03:02.302  render           | Fra: 578 | Rendering 16 / 16 samples
+03:02.344  render           | Executing compositor
+03:02.344  render           | Fra: 578 | Compositing
+03:03.393  render           | Saved: '/d1/bar5/shots/frames/f_0578.png'
+03:03.393  render           | Time: 00:01.57 (Saving: 00:00.21)
+03:03.393  render           | Rendering frame 579
+03:03.423  render           | Start rendering: Scene, ViewLayer
+03:03.423  render           | Engine: EEVEE
+03:03.492  render           | Fra: 579 | Rendering 1 / 16 samples
+03:03.736  render           | Fra: 579 | Rendering 16 / 16 samples
+03:03.771  render           | Executing compositor
+03:03.771  render           | Fra: 579 | Compositing
+03:05.297  render           | Saved: '/d1/bar5/shots/frames/f_0579.png'
+03:05.297  render           | Time: 00:01.87 (Saving: 00:00.52)
+03:05.297  render           | Rendering frame 580
+03:05.297  render           | Start rendering: Scene, ViewLayer
+03:05.297  render           | Engine: EEVEE
+03:05.368  render           | Fra: 580 | Rendering 1 / 16 samples
+03:05.688  render           | Fra: 580 | Rendering 16 / 16 samples
+03:05.769  render           | Executing compositor
+03:05.769  render           | Fra: 580 | Compositing
+03:06.840  render           | Saved: '/d1/bar5/shots/frames/f_0580.png'
+03:06.840  render           | Time: 00:01.54 (Saving: 00:00.23)
+03:06.840  render           | Rendering frame 581
+03:06.840  render           | Start rendering: Scene, ViewLayer
+03:06.840  render           | Engine: EEVEE
+03:06.939  render           | Fra: 581 | Rendering 1 / 16 samples
+03:07.372  render           | Fra: 581 | Rendering 16 / 16 samples
+03:07.408  render           | Executing compositor
+03:07.408  render           | Fra: 581 | Compositing
+03:08.262  render           | Saved: '/d1/bar5/shots/frames/f_0581.png'
+03:08.262  render           | Time: 00:01.42 (Saving: 00:00.16)
+03:08.262  render           | Rendering frame 582
+03:08.262  render           | Start rendering: Scene, ViewLayer
+03:08.262  render           | Engine: EEVEE
+03:08.331  render           | Fra: 582 | Rendering 1 / 16 samples
+03:08.647  render           | Fra: 582 | Rendering 16 / 16 samples
+03:08.698  render           | Executing compositor
+03:08.698  render           | Fra: 582 | Compositing
+03:10.913  render           | Saved: '/d1/bar5/shots/frames/f_0582.png'
+03:10.913  render           | Time: 00:02.65 (Saving: 00:00.36)
+03:10.913  render           | Rendering frame 583
+03:10.913  render           | Start rendering: Scene, ViewLayer
+03:10.913  render           | Engine: EEVEE
+03:10.977  render           | Fra: 583 | Rendering 1 / 16 samples
+03:11.406  render           | Fra: 583 | Rendering 16 / 16 samples
+03:11.565  render           | Executing compositor
+03:11.565  render           | Fra: 583 | Compositing
+03:14.080  render           | Saved: '/d1/bar5/shots/frames/f_0583.png'
+03:14.080  render           | Time: 00:03.16 (Saving: 00:00.45)
+03:14.080  render           | Rendering frame 584
+03:14.127  render           | Start rendering: Scene, ViewLayer
+03:14.127  render           | Engine: EEVEE
+03:14.286  render           | Fra: 584 | Rendering 1 / 16 samples
+03:14.727  render           | Fra: 584 | Rendering 16 / 16 samples
+03:14.835  render           | Executing compositor
+03:14.835  render           | Fra: 584 | Compositing
+03:16.262  render           | Saved: '/d1/bar5/shots/frames/f_0584.png'
+03:16.262  render           | Time: 00:02.13 (Saving: 00:00.17)
+03:16.262  render           | Rendering frame 585
+03:16.266  render           | Start rendering: Scene, ViewLayer
+03:16.266  render           | Engine: EEVEE
+03:16.321  render           | Fra: 585 | Rendering 1 / 16 samples

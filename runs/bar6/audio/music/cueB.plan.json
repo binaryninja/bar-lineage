@@ -1,0 +1,84 @@
+{
+ "positive_global_styles": [
+  "instrumental",
+  "bright seaside chamber-pop",
+  "sunny daytime",
+  "acoustic",
+  "ukulele",
+  "glockenspiel",
+  "clarinet",
+  "marimba",
+  "pizzicato strings",
+  "felt piano",
+  "celesta",
+  "C major",
+  "intimate small ensemble",
+  "whimsical animated short film score",
+  "84 BPM",
+  "3/4"
+ ],
+ "negative_global_styles": [
+  "vocals",
+  "lyrics",
+  "singing",
+  "synth",
+  "electronic drums",
+  "rock",
+  "dark",
+  "heavy bass",
+  "EDM",
+  "drum kit"
+ ],
+ "sections": [
+  {
+   "section_name": "Whistle",
+   "positive_local_styles": [
+    "very sparse",
+    "solo felt piano starting on a single G",
+    "slow and tender",
+    "hopeful",
+    "pizzicato strings join halfway",
+    "quiet, room for dialogue"
+   ],
+   "negative_local_styles": [
+    "drums",
+    "full ensemble"
+   ],
+   "duration_ms": 18000,
+   "lines": []
+  },
+  {
+   "section_name": "Crossing",
+   "positive_local_styles": [
+    "interlocking 3/4 waltz at 84 BPM",
+    "marimba, clarinet, ukulele and glockenspiel passing one phrase between them",
+    "building steadily",
+    "joyful teamwork",
+    "full ensemble in the last 14 seconds",
+    "bright and soaring"
+   ],
+   "negative_local_styles": [
+    "drum kit",
+    "dark"
+   ],
+   "duration_ms": 28000,
+   "lines": []
+  },
+  {
+   "section_name": "Premature Triumph",
+   "positive_local_styles": [
+    "big bright major cadence",
+    "full ensemble",
+    "triumphant fanfare-like flourish",
+    "celebratory",
+    "abrupt cutoff at the end"
+   ],
+   "negative_local_styles": [
+    "fade out",
+    "reverb tail"
+   ],
+   "duration_ms": 8000,
+   "lines": []
+  }
+ ]
+}

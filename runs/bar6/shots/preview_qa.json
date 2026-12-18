@@ -1,0 +1,334 @@
+{
+  "summary": {
+    "tiles": 54,
+    "min_block_luma_overall": 0.152,
+    "low_luma_tiles": [],
+    "sheet": "/d1/bar6/shots/preview_contact_sheet.jpg"
+  },
+  "tiles": [
+    {
+      "label": "S01 PIER",
+      "frame": 91,
+      "mean_luma": 0.503,
+      "min_block_luma": 0.248
+    },
+    {
+      "label": "S02 CRANE",
+      "frame": 180,
+      "mean_luma": 0.544,
+      "min_block_luma": 0.496
+    },
+    {
+      "label": "S03 MATCH",
+      "frame": 290,
+      "mean_luma": 0.663,
+      "min_block_luma": 0.531
+    },
+    {
+      "label": "S04 FLAME",
+      "frame": 330,
+      "mean_luma": 0.551,
+      "min_block_luma": 0.476
+    },
+    {
+      "label": "S05 NEON_CU",
+      "frame": 390,
+      "mean_luma": 0.514,
+      "min_block_luma": 0.441
+    },
+    {
+      "label": "S06 FABLE_CU",
+      "frame": 450,
+      "mean_luma": 0.554,
+      "min_block_luma": 0.476
+    },
+    {
+      "label": "S07 ASTRA_CU",
+      "frame": 522,
+      "mean_luma": 0.521,
+      "min_block_luma": 0.38
+    },
+    {
+      "label": "S08 THREE_HAND",
+      "frame": 594,
+      "mean_luma": 0.548,
+      "min_block_luma": 0.459
+    },
+    {
+      "label": "S09 TRAY_BELT",
+      "frame": 672,
+      "mean_luma": 0.54,
+      "min_block_luma": 0.491
+    },
+    {
+      "label": "S10 THE_POINT",
+      "frame": 774,
+      "mean_luma": 0.634,
+      "min_block_luma": 0.426
+    },
+    {
+      "label": "S11 MAP",
+      "frame": 870,
+      "mean_luma": 0.543,
+      "min_block_luma": 0.452
+    },
+    {
+      "label": "S12 FANPOV",
+      "frame": 960,
+      "mean_luma": 0.533,
+      "min_block_luma": 0.468
+    },
+    {
+      "label": "S13 TRAVEL",
+      "frame": 1056,
+      "mean_luma": 0.536,
+      "min_block_luma": 0.463
+    },
+    {
+      "label": "S14 NEON_FAN1",
+      "frame": 1140,
+      "mean_luma": 0.54,
+      "min_block_luma": 0.466
+    },
+    {
+      "label": "S15 FLAME",
+      "frame": 1206,
+      "mean_luma": 0.543,
+      "min_block_luma": 0.482
+    },
+    {
+      "label": "S16 BLOWN_AWAY",
+      "frame": 1260,
+      "mean_luma": 0.534,
+      "min_block_luma": 0.46
+    },
+    {
+      "label": "S17 MOUSTACHE",
+      "frame": 1338,
+      "mean_luma": 0.538,
+      "min_block_luma": 0.367
+    },
+    {
+      "label": "S18 MAP",
+      "frame": 1428,
+      "mean_luma": 0.543,
+      "min_block_luma": 0.452
+    },
+    {
+      "label": "S19 NEON_DIVE",
+      "frame": 1488,
+      "mean_luma": 0.535,
+      "min_block_luma": 0.458
+    },
+    {
+      "label": "S20 FABLE_CU",
+      "frame": 1536,
+      "mean_luma": 0.503,
+      "min_block_luma": 0.415
+    },
+    {
+      "label": "S21 FIGHT_1",
+      "frame": 1584,
+      "mean_luma": 0.539,
+      "min_block_luma": 0.466
+    },
+    {
+      "label": "S22 FIGHT_2",
+      "frame": 1632,
+      "mean_luma": 0.539,
+      "min_block_luma": 0.466
+    },
+    {
+      "label": "S23 SANDWICH",
+      "frame": 1680,
+      "mean_luma": 0.536,
+      "min_block_luma": 0.475
+    },
+    {
+      "label": "S24 FLINCH",
+      "frame": 1744,
+      "mean_luma": 0.546,
+      "min_block_luma": 0.406
+    },
+    {
+      "label": "S25 FLAME",
+      "frame": 1776,
+      "mean_luma": 0.541,
+      "min_block_luma": 0.451
+    },
+    {
+      "label": "S26 FREEZE",
+      "frame": 1848,
+      "mean_luma": 0.533,
+      "min_block_luma": 0.484
+    },
+    {
+      "label": "S27 FLAME_LOW",
+      "frame": 2052,
+      "mean_luma": 0.514,
+      "min_block_luma": 0.402
+    },
+    {
+      "label": "S28 WHISTLE",
+      "frame": 2244,
+      "mean_luma": 0.527,
+      "min_block_luma": 0.426
+    },
+    {
+      "label": "S29 FABLE_CU",
+      "frame": 2334,
+      "mean_luma": 0.511,
+      "min_block_luma": 0.379
+    },
+    {
+      "label": "S30 ASTRA_PLAN",
+      "frame": 2430,
+      "mean_luma": 0.528,
+      "min_block_luma": 0.443
+    },
+    {
+      "label": "S31 OVERLAP",
+      "frame": 2520,
+      "mean_luma": 0.492,
+      "min_block_luma": 0.384
+    },
+    {
+      "label": "S32 FLAME_POCKET",
+      "frame": 2604,
+      "mean_luma": 0.553,
+      "min_block_luma": 0.472
+    },
+    {
+      "label": "S33 MAP",
+      "frame": 2688,
+      "mean_luma": 0.543,
+      "min_block_luma": 0.453
+    },
+    {
+      "label": "S34 TRAVEL",
+      "frame": 2760,
+      "mean_luma": 0.539,
+      "min_block_luma": 0.467
+    },
+    {
+      "label": "S35 TRAVEL",
+      "frame": 2814,
+      "mean_luma": 0.538,
+      "min_block_luma": 0.46
+    },
+    {
+      "label": "S36 DANCING",
+      "frame": 2898,
+      "mean_luma": 0.535,
+      "min_block_luma": 0.469
+    },
+    {
+      "label": "S37 CROSSING",
+      "frame": 3132,
+      "mean_luma": 0.553,
+      "min_block_luma": 0.35
+    },
+    {
+      "label": "S38 MAP",
+      "frame": 3354,
+      "mean_luma": 0.543,
+      "min_block_luma": 0.453
+    },
+    {
+      "label": "S39 CELEBRATE",
+      "frame": 3450,
+      "mean_luma": 0.51,
+      "min_block_luma": 0.434
+    },
+    {
+      "label": "S40 INHALE",
+      "frame": 3528,
+      "mean_luma": 0.555,
+      "min_block_luma": 0.152
+    },
+    {
+      "label": "S41 BLOCKED_BLOW",
+      "frame": 3588,
+      "mean_luma": 0.466,
+      "min_block_luma": 0.324
+    },
+    {
+      "label": "S42 REFRAME",
+      "frame": 3684,
+      "mean_luma": 0.508,
+      "min_block_luma": 0.426
+    },
+    {
+      "label": "S43 FABLE_LETGO",
+      "frame": 3780,
+      "mean_luma": 0.479,
+      "min_block_luma": 0.268
+    },
+    {
+      "label": "S44 ASTRA_LETGO",
+      "frame": 3846,
+      "mean_luma": 0.474,
+      "min_block_luma": 0.288
+    },
+    {
+      "label": "S45 NEON_ALONE",
+      "frame": 3918,
+      "mean_luma": 0.527,
+      "min_block_luma": 0.369
+    },
+    {
+      "label": "S46 CANOPY_CLOSE",
+      "frame": 4008,
+      "mean_luma": 0.492,
+      "min_block_luma": 0.386
+    },
+    {
+      "label": "S47 THE_WISH",
+      "frame": 4135,
+      "mean_luma": 0.494,
+      "min_block_luma": 0.372
+    },
+    {
+      "label": "S48 CODA_DROWSE",
+      "frame": 4212,
+      "mean_luma": 0.477,
+      "min_block_luma": 0.351
+    },
+    {
+      "label": "S49 FINAL_BOARD",
+      "frame": 4310,
+      "mean_luma": 0.405,
+      "min_block_luma": 0.165
+    },
+    {
+      "label": "S16 GUST",
+      "frame": 1255,
+      "mean_luma": 0.533,
+      "min_block_luma": 0.439
+    },
+    {
+      "label": "S37 CROSS A",
+      "frame": 3020,
+      "mean_luma": 0.547,
+      "min_block_luma": 0.386
+    },
+    {
+      "label": "S37 FAN3 2:08",
+      "frame": 3080,
+      "mean_luma": 0.532,
+      "min_block_luma": 0.312
+    },
+    {
+      "label": "S37 CROWN",
+      "frame": 3260,
+      "mean_luma": 0.579,
+      "min_block_luma": 0.361
+    },
+    {
+      "label": "S46 CLOSE",
+      "frame": 4035,
+      "mean_luma": 0.48,
+      "min_block_luma": 0.296
+    }
+  ]
+}

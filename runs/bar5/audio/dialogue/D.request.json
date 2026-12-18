@@ -1,0 +1,29 @@
+{
+ "request": {
+  "model_id": "eleven_v3",
+  "inputs": [
+   {
+    "text": "Fine. Then I want the window. [excited] I'll build the whole bar. Lights, rain, us.",
+    "voice_id": "IxmWj8KacluVygnBAbPh"
+   },
+   {
+    "text": "I'll take the jukebox. Voices, music, every little clink of glass.",
+    "voice_id": "lCRGRkL8hSvyCK0gosFc"
+   },
+   {
+    "text": "Script by Fable. Picture by Neon. Cut by me, timed to the audio. Go.",
+    "voice_id": "vJz7FP0ctNmfalcl89rt"
+   },
+   {
+    "text": "[dry] Tab's open.",
+    "voice_id": "kFgmwvB57Ns26OqJ9WBN"
+   }
+  ]
+ },
+ "speakers": [
+  "NEON",
+  "FABLE",
+  "ASTRA",
+  "BARTENDER"
+ ]
+}

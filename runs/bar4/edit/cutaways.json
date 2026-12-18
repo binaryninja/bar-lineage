@@ -1,0 +1,47 @@
+[
+  {
+    "at": 0,
+    "source": "edit/inserts/arrival.mp4",
+    "duration": 5.875,
+    "filter": "fade=t=in:d=0.8"
+  },
+  {
+    "at": 5.875,
+    "source": "edit/cards/opening.jpg",
+    "duration": 4.25,
+    "zoom": 0.045
+  },
+  {
+    "at": 114,
+    "source": "edit/inserts/tape.mp4",
+    "duration": 5
+  },
+  {
+    "at": 119,
+    "source": "edit/inserts/trim.mp4",
+    "duration": 4.25
+  },
+  {
+    "at": 141.75,
+    "source": "edit/inserts/locked.mp4",
+    "duration": 3
+  },
+  {
+    "at": 175.375,
+    "source": "edit/cards/closing.jpg",
+    "duration": 4.625,
+    "zoom": -0.035,
+    "filter": "fade=t=out:st=3.55:d=0.9"
+  },
+  {
+    "at": 169.5,
+    "source": "edit/inserts/playback.mp4",
+    "duration": 3.5,
+    "in": 1.625
+  },
+  {
+    "at": 166.5,
+    "source": "edit/inserts/departure.mp4",
+    "duration": 3
+  }
+]

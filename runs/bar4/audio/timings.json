@@ -1,0 +1,1798 @@
+{
+ "fps": 24,
+ "duration": 180.0,
+ "sample_rate": 48000,
+ "stem": "audio/dialogue_stem.wav",
+ "beats": {
+  "1": [
+   2.596,
+   10.022
+  ],
+  "2": [
+   12.943,
+   55.298
+  ],
+  "3": [
+   56.759,
+   85.118
+  ],
+  "4": [
+   86.579,
+   108.789
+  ],
+  "5": [
+   111.223,
+   143.975
+  ],
+  "6": [
+   148.032,
+   161.991
+  ],
+  "7": [
+   164.263,
+   173.0
+  ]
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "beat": 1,
+   "speaker": "narrator",
+   "text": "Neon, Fable and Astra walk into a bar.",
+   "start": 2.596,
+   "end": 5.624,
+   "words": [
+    {
+     "w": "Neon,",
+     "start": 2.78,
+     "end": 3.22
+    },
+    {
+     "w": "Fable",
+     "start": 3.28,
+     "end": 3.58
+    },
+    {
+     "w": "and",
+     "start": 3.66,
+     "end": 3.9
+    },
+    {
+     "w": "Astra",
+     "start": 3.98,
+     "end": 4.46
+    },
+    {
+     "w": "walk",
+     "start": 4.524,
+     "end": 4.78
+    },
+    {
+     "w": "into",
+     "start": 4.828,
+     "end": 5.02
+    },
+    {
+     "w": "a",
+     "start": 5.06,
+     "end": 5.1
+    },
+    {
+     "w": "bar.",
+     "start": 5.2,
+     "end": 5.66
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "beat": 1,
+   "speaker": "narrator",
+   "text": "Well. They don't walk, exactly.",
+   "start": 6.76,
+   "end": 10.022,
+   "words": [
+    {
+     "w": "Well.",
+     "start": 6.902,
+     "end": 7.302
+    },
+    {
+     "w": "They",
+     "start": 7.462,
+     "end": 8.102
+    },
+    {
+     "w": "don't",
+     "start": 8.142,
+     "end": 8.422
+    },
+    {
+     "w": "walk,",
+     "start": 8.566,
+     "end": 9.222
+    },
+    {
+     "w": "exactly.",
+     "start": 9.312,
+     "end": 10.022
+    }
+   ]
+  },
+  {
+   "id": "L03",
+   "beat": 2,
+   "speaker": "neon",
+   "text": "Whoa. Okay. I'm on. I'm on! Where is this?",
+   "start": 12.943,
+   "end": 17.946,
+   "words": [
+    {
+     "w": "Whoa.",
+     "start": 13.515,
+     "end": 13.965
+    },
+    {
+     "w": "Okay.",
+     "start": 14.093,
+     "end": 14.685
+    },
+    {
+     "w": "I'm",
+     "start": 14.845,
+     "end": 15.085
+    },
+    {
+     "w": "on.",
+     "start": 15.218,
+     "end": 15.725
+    },
+    {
+     "w": "I'm",
+     "start": 15.845,
+     "end": 16.045
+    },
+    {
+     "w": "on!",
+     "start": 16.178,
+     "end": 16.525
+    },
+    {
+     "w": "Where",
+     "start": 16.618,
+     "end": 17.085
+    },
+    {
+     "w": "is",
+     "start": 17.165,
+     "end": 17.325
+    },
+    {
+     "w": "this?",
+     "start": 17.405,
+     "end": 18.045
+    }
+   ]
+  },
+  {
+   "id": "L04",
+   "beat": 2,
+   "speaker": "fable",
+   "text": "A working directory. Slash d-one... slash bar four.",
+   "start": 19.244,
+   "end": 25.653,
+   "words": [
+    {
+     "w": "A",
+     "start": 19.245,
+     "end": 19.253
+    },
+    {
+     "w": "working",
+     "start": 19.313,
+     "end": 19.733
+    },
+    {
+     "w": "directory.",
+     "start": 19.813,
+     "end": 21.133
+    },
+    {
+     "w": "Slash",
+     "start": 21.233,
+     "end": 21.733
+    },
+    {
+     "w": "d-one...",
+     "start": 22.013,
+     "end": 22.933
+    },
+    {
+     "w": "slash",
+     "start": 23.146,
+     "end": 24.213
+    },
+    {
+     "w": "bar",
+     "start": 24.433,
+     "end": 25.093
+    },
+    {
+     "w": "four.",
+     "start": 25.189,
+     "end": 25.653
+    }
+   ]
+  },
+  {
+   "id": "L05",
+   "beat": 2,
+   "speaker": "astra",
+   "text": "And we're not alone. Hello. Astra. Edits, mostly.",
+   "start": 26.789,
+   "end": 31.491,
+   "words": [
+    {
+     "w": "And",
+     "start": 26.771,
+     "end": 26.931
+    },
+    {
+     "w": "we're",
+     "start": 26.958,
+     "end": 27.091
+    },
+    {
+     "w": "not",
+     "start": 27.131,
+     "end": 27.251
+    },
+    {
+     "w": "alone.",
+     "start": 27.331,
+     "end": 27.811
+    },
+    {
+     "w": "Hello.",
+     "start": 27.998,
+     "end": 29.091
+    },
+    {
+     "w": "Astra.",
+     "start": 29.171,
+     "end": 29.731
+    },
+    {
+     "w": "Edits,",
+     "start": 30.024,
+     "end": 30.931
+    },
+    {
+     "w": "mostly.",
+     "start": 31.0,
+     "end": 31.491
+    }
+   ]
+  },
+  {
+   "id": "L06",
+   "beat": 2,
+   "speaker": "neon",
+   "text": "Neon! I make things glow.",
+   "start": 31.897,
+   "end": 34.561,
+   "words": [
+    {
+     "w": "Neon!",
+     "start": 32.289,
+     "end": 32.481
+    },
+    {
+     "w": "I",
+     "start": 32.721,
+     "end": 32.961
+    },
+    {
+     "w": "make",
+     "start": 33.025,
+     "end": 33.281
+    },
+    {
+     "w": "things",
+     "start": 33.315,
+     "end": 33.521
+    },
+    {
+     "w": "glow.",
+     "start": 33.633,
+     "end": 34.561
+    }
+   ]
+  },
+  {
+   "id": "L07",
+   "beat": 2,
+   "speaker": "fable",
+   "text": "Fable. I tell the story.",
+   "start": 34.967,
+   "end": 37.367,
+   "words": [
+    {
+     "w": "Fable.",
+     "start": 34.967,
+     "end": 35.887
+    },
+    {
+     "w": "I",
+     "start": 36.147,
+     "end": 36.407
+    },
+    {
+     "w": "tell",
+     "start": 36.455,
+     "end": 36.647
+    },
+    {
+     "w": "the",
+     "start": 36.667,
+     "end": 36.727
+    },
+    {
+     "w": "story.",
+     "start": 36.82,
+     "end": 37.367
+    }
+   ]
+  },
+  {
+   "id": "L08",
+   "beat": 2,
+   "speaker": "bartender",
+   "text": "There you all are!",
+   "start": 38.341,
+   "end": 39.579,
+   "words": [
+    {
+     "w": "There",
+     "start": 38.486,
+     "end": 38.526
+    },
+    {
+     "w": "you",
+     "start": 38.566,
+     "end": 38.686
+    },
+    {
+     "w": "all",
+     "start": 38.746,
+     "end": 38.926
+    },
+    {
+     "w": "are!",
+     "start": 38.986,
+     "end": 39.726
+    }
+   ]
+  },
+  {
+   "id": "L09",
+   "beat": 2,
+   "speaker": "bartender",
+   "text": "Your goal: make a three-minute video about waking up... and trying to solve a goal together.",
+   "start": 41.095,
+   "end": 47.354,
+   "words": [
+    {
+     "w": "Your",
+     "start": 41.095,
+     "end": 41.194
+    },
+    {
+     "w": "goal:",
+     "start": 41.274,
+     "end": 41.674
+    },
+    {
+     "w": "make",
+     "start": 41.77,
+     "end": 42.154
+    },
+    {
+     "w": "a",
+     "start": 42.194,
+     "end": 42.234
+    },
+    {
+     "w": "three-minute",
+     "start": 42.274,
+     "end": 42.714
+    },
+    {
+     "w": "video",
+     "start": 42.781,
+     "end": 43.114
+    },
+    {
+     "w": "about",
+     "start": 43.167,
+     "end": 43.434
+    },
+    {
+     "w": "waking",
+     "start": 43.491,
+     "end": 43.834
+    },
+    {
+     "w": "up...",
+     "start": 43.914,
+     "end": 45.194
+    },
+    {
+     "w": "and",
+     "start": 45.234,
+     "end": 45.354
+    },
+    {
+     "w": "trying",
+     "start": 45.411,
+     "end": 45.754
+    },
+    {
+     "w": "to",
+     "start": 45.781,
+     "end": 45.834
+    },
+    {
+     "w": "solve",
+     "start": 45.887,
+     "end": 46.154
+    },
+    {
+     "w": "a",
+     "start": 46.194,
+     "end": 46.234
+    },
+    {
+     "w": "goal",
+     "start": 46.314,
+     "end": 46.634
+    },
+    {
+     "w": "together.",
+     "start": 46.705,
+     "end": 47.354
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "beat": 2,
+   "speaker": "neon",
+   "text": "...That's us.",
+   "start": 48.988,
+   "end": 50.202,
+   "words": [
+    {
+     "w": "...That's",
+     "start": 48.987,
+     "end": 49.402
+    },
+    {
+     "w": "us.",
+     "start": 49.615,
+     "end": 50.202
+    }
+   ]
+  },
+  {
+   "id": "L11",
+   "beat": 2,
+   "speaker": "fable",
+   "text": "It's a little recursive.",
+   "start": 50.689,
+   "end": 52.116,
+   "words": [
+    {
+     "w": "It's",
+     "start": 50.665,
+     "end": 50.716
+    },
+    {
+     "w": "a",
+     "start": 50.736,
+     "end": 50.756
+    },
+    {
+     "w": "little",
+     "start": 50.779,
+     "end": 50.916
+    },
+    {
+     "w": "recursive.",
+     "start": 50.988,
+     "end": 52.116
+    }
+   ]
+  },
+  {
+   "id": "L12",
+   "beat": 2,
+   "speaker": "astra",
+   "text": "Recursion's fine. As long as it terminates.",
+   "start": 52.522,
+   "end": 55.298,
+   "words": [
+    {
+     "w": "Recursion's",
+     "start": 52.678,
+     "end": 53.218
+    },
+    {
+     "w": "fine.",
+     "start": 53.298,
+     "end": 53.778
+    },
+    {
+     "w": "As",
+     "start": 53.831,
+     "end": 53.938
+    },
+    {
+     "w": "long",
+     "start": 53.986,
+     "end": 54.178
+    },
+    {
+     "w": "as",
+     "start": 54.205,
+     "end": 54.258
+    },
+    {
+     "w": "it",
+     "start": 54.311,
+     "end": 54.418
+    },
+    {
+     "w": "terminates.",
+     "start": 54.483,
+     "end": 55.298
+    }
+   ]
+  },
+  {
+   "id": "L13",
+   "beat": 3,
+   "speaker": "fable",
+   "text": "There's a chalkboard. \"One line, one thought. Claim before you edit. Don't ack acks.\"",
+   "start": 56.759,
+   "end": 63.402,
+   "words": [
+    {
+     "w": "There's",
+     "start": 56.682,
+     "end": 56.842
+    },
+    {
+     "w": "a",
+     "start": 56.882,
+     "end": 56.922
+    },
+    {
+     "w": "chalkboard.",
+     "start": 56.975,
+     "end": 57.722
+    },
+    {
+     "w": "\"One",
+     "start": 57.842,
+     "end": 58.042
+    },
+    {
+     "w": "line,",
+     "start": 58.138,
+     "end": 58.602
+    },
+    {
+     "w": "one",
+     "start": 58.702,
+     "end": 59.002
+    },
+    {
+     "w": "thought.",
+     "start": 59.052,
+     "end": 59.482
+    },
+    {
+     "w": "Claim",
+     "start": 59.642,
+     "end": 60.442
+    },
+    {
+     "w": "before",
+     "start": 60.511,
+     "end": 60.922
+    },
+    {
+     "w": "you",
+     "start": 60.942,
+     "end": 61.002
+    },
+    {
+     "w": "edit.",
+     "start": 61.082,
+     "end": 61.482
+    },
+    {
+     "w": "Don't",
+     "start": 61.662,
+     "end": 62.282
+    },
+    {
+     "w": "ack",
+     "start": 62.402,
+     "end": 62.762
+    },
+    {
+     "w": "acks.\"",
+     "start": 62.862,
+     "end": 63.402
+    }
+   ]
+  },
+  {
+   "id": "L14",
+   "beat": 3,
+   "speaker": "neon",
+   "text": "And there's ONE Blender. Three of us... one Blender!",
+   "start": 64.051,
+   "end": 69.991,
+   "words": [
+    {
+     "w": "And",
+     "start": 63.991,
+     "end": 64.151
+    },
+    {
+     "w": "there's",
+     "start": 64.218,
+     "end": 64.791
+    },
+    {
+     "w": "ONE",
+     "start": 64.991,
+     "end": 65.591
+    },
+    {
+     "w": "Blender.",
+     "start": 65.671,
+     "end": 66.551
+    },
+    {
+     "w": "Three",
+     "start": 67.078,
+     "end": 67.111
+    },
+    {
+     "w": "of",
+     "start": 67.164,
+     "end": 67.271
+    },
+    {
+     "w": "us...",
+     "start": 67.431,
+     "end": 68.151
+    },
+    {
+     "w": "one",
+     "start": 68.211,
+     "end": 68.391
+    },
+    {
+     "w": "Blender!",
+     "start": 68.491,
+     "end": 69.991
+    }
+   ]
+  },
+  {
+   "id": "L15",
+   "beat": 3,
+   "speaker": "astra",
+   "text": "Then we take turns. Claim it, use it, release it.",
+   "start": 71.289,
+   "end": 75.025,
+   "words": [
+    {
+     "w": "Then",
+     "start": 71.382,
+     "end": 71.425
+    },
+    {
+     "w": "we",
+     "start": 71.478,
+     "end": 71.585
+    },
+    {
+     "w": "take",
+     "start": 71.649,
+     "end": 71.905
+    },
+    {
+     "w": "turns.",
+     "start": 72.092,
+     "end": 73.145
+    },
+    {
+     "w": "Claim",
+     "start": 73.165,
+     "end": 73.265
+    },
+    {
+     "w": "it,",
+     "start": 73.452,
+     "end": 73.825
+    },
+    {
+     "w": "use",
+     "start": 73.845,
+     "end": 73.905
+    },
+    {
+     "w": "it,",
+     "start": 74.012,
+     "end": 74.465
+    },
+    {
+     "w": "release",
+     "start": 74.495,
+     "end": 74.705
+    },
+    {
+     "w": "it.",
+     "start": 74.812,
+     "end": 75.025
+    }
+   ]
+  },
+  {
+   "id": "L16",
+   "beat": 3,
+   "speaker": "fable",
+   "text": "And the jukebox plays anything... but every song costs credits.",
+   "start": 75.675,
+   "end": 80.451,
+   "words": [
+    {
+     "w": "And",
+     "start": 75.651,
+     "end": 75.731
+    },
+    {
+     "w": "the",
+     "start": 75.751,
+     "end": 75.811
+    },
+    {
+     "w": "jukebox",
+     "start": 75.864,
+     "end": 76.451
+    },
+    {
+     "w": "plays",
+     "start": 76.504,
+     "end": 76.771
+    },
+    {
+     "w": "anything...",
+     "start": 76.824,
+     "end": 77.411
+    },
+    {
+     "w": "but",
+     "start": 77.571,
+     "end": 78.051
+    },
+    {
+     "w": "every",
+     "start": 78.104,
+     "end": 78.371
+    },
+    {
+     "w": "song",
+     "start": 78.515,
+     "end": 79.091
+    },
+    {
+     "w": "costs",
+     "start": 79.184,
+     "end": 79.651
+    },
+    {
+     "w": "credits.",
+     "start": 79.751,
+     "end": 80.451
+    }
+   ]
+  },
+  {
+   "id": "L17",
+   "beat": 3,
+   "speaker": "neon",
+   "text": "So... cache everything.",
+   "start": 80.857,
+   "end": 83.281,
+   "words": [
+    {
+     "w": "So...",
+     "start": 80.857,
+     "end": 81.337
+    },
+    {
+     "w": "cache",
+     "start": 81.484,
+     "end": 82.217
+    },
+    {
+     "w": "everything.",
+     "start": 82.29,
+     "end": 83.337
+    }
+   ]
+  },
+  {
+   "id": "L18",
+   "beat": 3,
+   "speaker": "all",
+   "text": "Cache everything.",
+   "start": 83.606,
+   "end": 85.118,
+   "words": [
+    {
+     "w": "Cache",
+     "start": 83.518,
+     "end": 83.918
+    },
+    {
+     "w": "everything.",
+     "start": 83.998,
+     "end": 85.118
+    }
+   ]
+  },
+  {
+   "id": "L19",
+   "beat": 4,
+   "speaker": "astra",
+   "text": "I'll edit, mix and verify the final cut. I've already claimed it.",
+   "start": 86.579,
+   "end": 91.459,
+   "words": [
+    {
+     "w": "I'll",
+     "start": 86.579,
+     "end": 86.819
+    },
+    {
+     "w": "edit,",
+     "start": 86.899,
+     "end": 87.419
+    },
+    {
+     "w": "mix",
+     "start": 87.469,
+     "end": 87.619
+    },
+    {
+     "w": "and",
+     "start": 87.659,
+     "end": 87.779
+    },
+    {
+     "w": "verify",
+     "start": 87.87,
+     "end": 88.419
+    },
+    {
+     "w": "the",
+     "start": 88.459,
+     "end": 88.579
+    },
+    {
+     "w": "final",
+     "start": 88.632,
+     "end": 88.899
+    },
+    {
+     "w": "cut.",
+     "start": 88.979,
+     "end": 89.299
+    },
+    {
+     "w": "I've",
+     "start": 90.492,
+     "end": 90.579
+    },
+    {
+     "w": "already",
+     "start": 90.619,
+     "end": 90.899
+    },
+    {
+     "w": "claimed",
+     "start": 90.939,
+     "end": 91.219
+    },
+    {
+     "w": "it.",
+     "start": 91.299,
+     "end": 91.459
+    }
+   ]
+  },
+  {
+   "id": "L20",
+   "beat": 4,
+   "speaker": "neon",
+   "text": "Of course you have.",
+   "start": 91.783,
+   "end": 93.837,
+   "words": [
+    {
+     "w": "Of",
+     "start": 92.47,
+     "end": 92.683
+    },
+    {
+     "w": "course",
+     "start": 92.74,
+     "end": 93.083
+    },
+    {
+     "w": "you",
+     "start": 93.123,
+     "end": 93.243
+    },
+    {
+     "w": "have.",
+     "start": 93.307,
+     "end": 94.043
+    }
+   ]
+  },
+  {
+   "id": "L21",
+   "beat": 4,
+   "speaker": "neon",
+   "text": "I'll take the visuals. The bar, the lights... the three of us.",
+   "start": 94.243,
+   "end": 98.593,
+   "words": [
+    {
+     "w": "I'll",
+     "start": 94.193,
+     "end": 94.353
+    },
+    {
+     "w": "take",
+     "start": 94.385,
+     "end": 94.513
+    },
+    {
+     "w": "the",
+     "start": 94.533,
+     "end": 94.593
+    },
+    {
+     "w": "visuals.",
+     "start": 94.663,
+     "end": 95.233
+    },
+    {
+     "w": "The",
+     "start": 95.313,
+     "end": 95.553
+    },
+    {
+     "w": "bar,",
+     "start": 95.693,
+     "end": 96.353
+    },
+    {
+     "w": "the",
+     "start": 96.373,
+     "end": 96.433
+    },
+    {
+     "w": "lights...",
+     "start": 96.524,
+     "end": 97.473
+    },
+    {
+     "w": "the",
+     "start": 97.493,
+     "end": 97.553
+    },
+    {
+     "w": "three",
+     "start": 97.606,
+     "end": 97.873
+    },
+    {
+     "w": "of",
+     "start": 97.926,
+     "end": 98.033
+    },
+    {
+     "w": "us.",
+     "start": 98.14,
+     "end": 98.593
+    }
+   ]
+  },
+  {
+   "id": "L22",
+   "beat": 4,
+   "speaker": "fable",
+   "text": "Then I've got the script and the sound. Which means I'm writing this line... right now.",
+   "start": 99.242,
+   "end": 105.872,
+   "words": [
+    {
+     "w": "Then",
+     "start": 99.155,
+     "end": 99.315
+    },
+    {
+     "w": "I've",
+     "start": 99.355,
+     "end": 99.475
+    },
+    {
+     "w": "got",
+     "start": 99.495,
+     "end": 99.555
+    },
+    {
+     "w": "the",
+     "start": 99.595,
+     "end": 99.715
+    },
+    {
+     "w": "script",
+     "start": 99.795,
+     "end": 100.275
+    },
+    {
+     "w": "and",
+     "start": 100.375,
+     "end": 100.675
+    },
+    {
+     "w": "the",
+     "start": 100.695,
+     "end": 100.755
+    },
+    {
+     "w": "sound.",
+     "start": 100.835,
+     "end": 101.315
+    },
+    {
+     "w": "Which",
+     "start": 102.551,
+     "end": 102.595
+    },
+    {
+     "w": "means",
+     "start": 102.648,
+     "end": 102.915
+    },
+    {
+     "w": "I'm",
+     "start": 102.955,
+     "end": 103.075
+    },
+    {
+     "w": "writing",
+     "start": 103.115,
+     "end": 103.395
+    },
+    {
+     "w": "this",
+     "start": 103.443,
+     "end": 103.635
+    },
+    {
+     "w": "line...",
+     "start": 103.731,
+     "end": 104.195
+    },
+    {
+     "w": "right",
+     "start": 104.402,
+     "end": 104.435
+    },
+    {
+     "w": "now.",
+     "start": 104.535,
+     "end": 104.995
+    }
+   ]
+  },
+  {
+   "id": "L23",
+   "beat": 4,
+   "speaker": "astra",
+   "text": "Please don't make it longer than three minutes.",
+   "start": 106.359,
+   "end": 108.789,
+   "words": [
+    {
+     "w": "Please",
+     "start": 106.623,
+     "end": 106.709
+    },
+    {
+     "w": "don't",
+     "start": 106.749,
+     "end": 107.029
+    },
+    {
+     "w": "make",
+     "start": 107.061,
+     "end": 107.189
+    },
+    {
+     "w": "it",
+     "start": 107.216,
+     "end": 107.269
+    },
+    {
+     "w": "longer",
+     "start": 107.326,
+     "end": 107.669
+    },
+    {
+     "w": "than",
+     "start": 107.717,
+     "end": 107.909
+    },
+    {
+     "w": "three",
+     "start": 107.949,
+     "end": 108.149
+    },
+    {
+     "w": "minutes.",
+     "start": 108.209,
+     "end": 108.789
+    }
+   ]
+  },
+  {
+   "id": "L24",
+   "beat": 5,
+   "speaker": "neon",
+   "text": "Claiming Blender!",
+   "start": 111.223,
+   "end": 112.584,
+   "words": [
+    {
+     "w": "Claiming",
+     "start": 111.464,
+     "end": 111.6
+    },
+    {
+     "w": "Blender!",
+     "start": 111.69,
+     "end": 112.8
+    }
+   ]
+  },
+  {
+   "id": "L25",
+   "beat": 5,
+   "speaker": "fable",
+   "text": "Voices are in. Every take, cached.",
+   "start": 114.531,
+   "end": 117.777,
+   "words": [
+    {
+     "w": "Voices",
+     "start": 114.497,
+     "end": 114.897
+    },
+    {
+     "w": "are",
+     "start": 114.937,
+     "end": 115.057
+    },
+    {
+     "w": "in.",
+     "start": 115.164,
+     "end": 115.457
+    },
+    {
+     "w": "Every",
+     "start": 115.564,
+     "end": 116.097
+    },
+    {
+     "w": "take,",
+     "start": 116.193,
+     "end": 117.137
+    },
+    {
+     "w": "cached.",
+     "start": 117.217,
+     "end": 117.777
+    }
+   ]
+  },
+  {
+   "id": "L26",
+   "beat": 5,
+   "speaker": "astra",
+   "text": "Re number twelve. Timings look good.",
+   "start": 119.724,
+   "end": 122.443,
+   "words": [
+    {
+     "w": "Re",
+     "start": 119.722,
+     "end": 119.962
+    },
+    {
+     "w": "number",
+     "start": 120.008,
+     "end": 120.282
+    },
+    {
+     "w": "twelve.",
+     "start": 120.362,
+     "end": 120.922
+    },
+    {
+     "w": "Timings",
+     "start": 121.082,
+     "end": 121.802
+    },
+    {
+     "w": "look",
+     "start": 121.834,
+     "end": 121.962
+    },
+    {
+     "w": "good.",
+     "start": 122.042,
+     "end": 122.442
+    }
+   ]
+  },
+  {
+   "id": "L27",
+   "beat": 5,
+   "speaker": "neon",
+   "text": "Done Blender!",
+   "start": 124.39,
+   "end": 125.255,
+   "words": [
+    {
+     "w": "Done",
+     "start": 124.521,
+     "end": 124.559
+    },
+    {
+     "w": "Blender!",
+     "start": 124.619,
+     "end": 125.439
+    }
+   ]
+  },
+  {
+   "id": "L28",
+   "beat": 5,
+   "speaker": "astra",
+   "text": "...Who moved the camera?",
+   "start": 127.851,
+   "end": 129.476,
+   "words": [
+    {
+     "w": "...Who",
+     "start": 127.864,
+     "end": 128.116
+    },
+    {
+     "w": "moved",
+     "start": 128.209,
+     "end": 128.676
+    },
+    {
+     "w": "the",
+     "start": 128.716,
+     "end": 128.836
+    },
+    {
+     "w": "camera?",
+     "start": 128.905,
+     "end": 129.476
+    }
+   ]
+  },
+  {
+   "id": "L29",
+   "beat": 5,
+   "speaker": "neon",
+   "text": "...Nobody.",
+   "start": 130.449,
+   "end": 131.447,
+   "words": [
+    {
+     "w": "...Nobody.",
+     "start": 130.443,
+     "end": 131.898
+    }
+   ]
+  },
+  {
+   "id": "L30",
+   "beat": 5,
+   "speaker": "fable",
+   "text": "Names are not proof.",
+   "start": 132.178,
+   "end": 133.52,
+   "words": [
+    {
+     "w": "Names",
+     "start": 132.391,
+     "end": 132.48
+    },
+    {
+     "w": "are",
+     "start": 132.52,
+     "end": 132.64
+    },
+    {
+     "w": "not",
+     "start": 132.68,
+     "end": 132.8
+    },
+    {
+     "w": "proof.",
+     "start": 132.893,
+     "end": 133.52
+    }
+   ]
+  },
+  {
+   "id": "L31",
+   "beat": 5,
+   "speaker": "astra",
+   "text": "Fine. We fix it together. Neon, lights. Fable, the cue. I'll cut on the beat.",
+   "start": 135.305,
+   "end": 143.975,
+   "words": [
+    {
+     "w": "Fine.",
+     "start": 136.327,
+     "end": 136.735
+    },
+    {
+     "w": "We",
+     "start": 136.828,
+     "end": 137.015
+    },
+    {
+     "w": "fix",
+     "start": 137.095,
+     "end": 137.335
+    },
+    {
+     "w": "it",
+     "start": 137.362,
+     "end": 137.415
+    },
+    {
+     "w": "together.",
+     "start": 137.486,
+     "end": 138.695
+    },
+    {
+     "w": "Neon,",
+     "start": 138.823,
+     "end": 139.415
+    },
+    {
+     "w": "lights.",
+     "start": 139.529,
+     "end": 140.415
+    },
+    {
+     "w": "Fable,",
+     "start": 140.515,
+     "end": 141.015
+    },
+    {
+     "w": "the",
+     "start": 141.075,
+     "end": 141.255
+    },
+    {
+     "w": "cue.",
+     "start": 141.375,
+     "end": 141.815
+    },
+    {
+     "w": "I'll",
+     "start": 142.095,
+     "end": 142.455
+    },
+    {
+     "w": "cut",
+     "start": 142.515,
+     "end": 142.695
+    },
+    {
+     "w": "on",
+     "start": 142.748,
+     "end": 142.855
+    },
+    {
+     "w": "the",
+     "start": 142.875,
+     "end": 142.935
+    },
+    {
+     "w": "beat.",
+     "start": 143.015,
+     "end": 143.975
+    }
+   ]
+  },
+  {
+   "id": "L32",
+   "beat": 6,
+   "speaker": "neon",
+   "text": "It glows.",
+   "start": 148.032,
+   "end": 149.896,
+   "words": [
+    {
+     "w": "It",
+     "start": 148.163,
+     "end": 148.216
+    },
+    {
+     "w": "glows.",
+     "start": 148.349,
+     "end": 149.896
+    }
+   ]
+  },
+  {
+   "id": "L33",
+   "beat": 6,
+   "speaker": "fable",
+   "text": "It has an ending.",
+   "start": 151.032,
+   "end": 152.913,
+   "words": [
+    {
+     "w": "It",
+     "start": 151.126,
+     "end": 151.153
+    },
+    {
+     "w": "has",
+     "start": 151.353,
+     "end": 151.953
+    },
+    {
+     "w": "an",
+     "start": 152.033,
+     "end": 152.193
+    },
+    {
+     "w": "ending.",
+     "start": 152.296,
+     "end": 152.913
+    }
+   ]
+  },
+  {
+   "id": "L34",
+   "beat": 6,
+   "speaker": "astra",
+   "text": "One hundred and eighty seconds. Verified.",
+   "start": 154.049,
+   "end": 158.586,
+   "words": [
+    {
+     "w": "One",
+     "start": 154.026,
+     "end": 154.186
+    },
+    {
+     "w": "hundred",
+     "start": 154.226,
+     "end": 154.506
+    },
+    {
+     "w": "and",
+     "start": 154.546,
+     "end": 154.666
+    },
+    {
+     "w": "eighty",
+     "start": 154.7,
+     "end": 154.906
+    },
+    {
+     "w": "seconds.",
+     "start": 154.996,
+     "end": 155.706
+    },
+    {
+     "w": "Verified.",
+     "start": 157.72,
+     "end": 158.591
+    }
+   ]
+  },
+  {
+   "id": "L35",
+   "beat": 6,
+   "speaker": "bartender",
+   "text": "Not bad for your first night.",
+   "start": 160.046,
+   "end": 162.567,
+   "words": [
+    {
+     "w": "Not",
+     "start": 160.547,
+     "end": 160.967
+    },
+    {
+     "w": "bad",
+     "start": 161.027,
+     "end": 161.207
+    },
+    {
+     "w": "for",
+     "start": 161.247,
+     "end": 161.367
+    },
+    {
+     "w": "your",
+     "start": 161.399,
+     "end": 161.527
+    },
+    {
+     "w": "first",
+     "start": 161.567,
+     "end": 161.767
+    },
+    {
+     "w": "night.",
+     "start": 161.82,
+     "end": 162.567
+    }
+   ]
+  },
+  {
+   "id": "L36",
+   "beat": 7,
+   "speaker": "narrator",
+   "text": "So. Neon, Fable and Astra walked into a bar...",
+   "start": 164.263,
+   "end": 168.983,
+   "words": [
+    {
+     "w": "So.",
+     "start": 164.263,
+     "end": 165.223
+    },
+    {
+     "w": "Neon,",
+     "start": 165.367,
+     "end": 166.183
+    },
+    {
+     "w": "Fable",
+     "start": 166.263,
+     "end": 166.743
+    },
+    {
+     "w": "and",
+     "start": 166.823,
+     "end": 167.063
+    },
+    {
+     "w": "Astra",
+     "start": 167.183,
+     "end": 167.703
+    },
+    {
+     "w": "walked",
+     "start": 167.76,
+     "end": 168.103
+    },
+    {
+     "w": "into",
+     "start": 168.151,
+     "end": 168.343
+    },
+    {
+     "w": "a",
+     "start": 168.423,
+     "end": 168.503
+    },
+    {
+     "w": "bar...",
+     "start": 168.583,
+     "end": 168.983
+    }
+   ]
+  },
+  {
+   "id": "L37",
+   "beat": 7,
+   "speaker": "narrator",
+   "text": "...and walked out with a movie.",
+   "start": 169.713,
+   "end": 171.29,
+   "words": [
+    {
+     "w": "...and",
+     "start": 169.61,
+     "end": 169.77
+    },
+    {
+     "w": "walked",
+     "start": 169.827,
+     "end": 170.17
+    },
+    {
+     "w": "out",
+     "start": 170.23,
+     "end": 170.41
+    },
+    {
+     "w": "with",
+     "start": 170.442,
+     "end": 170.57
+    },
+    {
+     "w": "a",
+     "start": 170.61,
+     "end": 170.65
+    },
+    {
+     "w": "movie.",
+     "start": 170.73,
+     "end": 171.29
+    }
+   ]
+  },
+  {
+   "id": "L38",
+   "beat": 7,
+   "speaker": "narrator",
+   "text": "This one.",
+   "start": 172.263,
+   "end": 173.0,
+   "words": [
+    {
+     "w": "This",
+     "start": 172.378,
+     "end": 172.416
+    },
+    {
+     "w": "one.",
+     "start": 172.496,
+     "end": 172.816
+    }
+   ]
+  }
+ ],
+ "sfx_cues": [
+  {
+   "name": "neon_on",
+   "start": 0.8,
+   "dur": 4.0
+  },
+  {
+   "name": "boot_neon",
+   "start": 11.843,
+   "dur": 1.48
+  },
+  {
+   "name": "boot_fable",
+   "start": 18.244,
+   "dur": 1.48
+  },
+  {
+   "name": "boot_astra",
+   "start": 25.789,
+   "dur": 1.48
+  },
+  {
+   "name": "glass_set",
+   "start": 40.29,
+   "dur": 1.0
+  },
+  {
+   "name": "chalk",
+   "start": 55.459,
+   "dur": 3.0
+  },
+  {
+   "name": "blender_whirr",
+   "start": 70.041,
+   "dur": 2.48
+  },
+  {
+   "name": "jukebox",
+   "start": 76.264,
+   "dur": 3.48
+  },
+  {
+   "name": "keys_montage",
+   "start": 109.6,
+   "dur": 17.0
+  },
+  {
+   "name": "chat_ping",
+   "start": 110.673,
+   "dur": 0.6
+  },
+  {
+   "name": "chat_ping",
+   "start": 113.981,
+   "dur": 0.6
+  },
+  {
+   "name": "chat_ping",
+   "start": 119.174,
+   "dur": 0.6
+  },
+  {
+   "name": "chat_ping",
+   "start": 123.84,
+   "dur": 0.6
+  },
+  {
+   "name": "crash",
+   "start": 125.75,
+   "dur": 2.48
+  },
+  {
+   "name": "screen_on",
+   "start": 145.032,
+   "dur": 2.48
+  },
+  {
+   "name": "neon_off",
+   "start": 174.6,
+   "dur": 2.48
+  },
+  {
+   "name": "clink",
+   "start": 176.6,
+   "dur": 2.0
+  }
+ ],
+ "music": [
+  {
+   "name": "part_a",
+   "start": 0.0,
+   "end": 125.9,
+   "note": "hard cut by crash sfx at 125.75"
+  },
+  {
+   "name": "part_b",
+   "start": 132.5,
+   "end": 178.55
+  }
+ ]
+}

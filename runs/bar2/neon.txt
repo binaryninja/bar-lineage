@@ -1,0 +1,66 @@
+NEON'S VISUAL CONCEPT — "5:59 AT BAR TWO"
+==========================================
+
+Canvas: 960 x 540 RGB (Pillow ImageDraw + draw._image compositing)
+Subtitle safe band: y = 425 .. 540 (lower 115 px kept dark, clean, warm-vignetted mahogany apron)
+Character stage: three tabletop robots standing on the bar top (surface y = 395, feet y = 403,
+                 x = 245, 475, 705, height ~80 px -> occupying y ~ 323..403)
+
+ATMOSPHERE & PALETTE
+--------------------
+A cozy, nocturnal neighborhood jazz bar ("BAR 2") right before sunrise.
+- Pre-dawn (0:00–2:15): deep midnight indigo shadows (#0b0f1e), warm amber back-bar shelf glow
+  (#f59e0b / #d97706), subtle electric-cyan and magenta neon reflections (#38bdf8, #f43f5e),
+  polished dark walnut woodgrain counter, brass footrail & sconces, drifting warm dust motes.
+- The Shift (2:15–2:35): the jammed GOAL.md card is freed from the steel roll-up shutter tracks;
+  the shutter clanks upward in smooth mechanical beats, revealing a panoramic city-skyline window.
+- Dawn (2:35–3:00): soft violet-to-apricot sunrise floods the room with angled volumetric golden
+  god-rays across the counter, warm rim highlights, and the wall clock finally clicks 5:59 -> 6:00.
+
+COMPOSITION & ARCHITECTURE (layered behind the three robots)
+------------------------------------------------------------
+1. Panoramic Front/Side Window & Roll-Up Steel Shutter (center-left / upper back wall, x=60..410, y=38..278):
+   - Corrugated brushed-steel shutter slats with rivets and guide rails.
+   - A bright cream index card ("GOAL.md") visibly wedged in the right shutter rail until the
+     shutter frees and rolls upward, unveiling a twilight-to-dawn city skyline & warm morning haze.
+   - Subtle light leak glows along the bottom crack of the shutter even while jammed, intensifying
+     as the shutter lifts.
+
+2. Back-Bar Liquor Shelf & Mirror Alcove (center-right, x=440..890, y=56..318):
+   - Recessed dark-mahogany shelving with a smoked-glass mirror back panel reflecting soft bokeh
+     and the neon sign.
+   - Three tiers of hand-drawn glowing glass bottles (amber whiskey, emerald absinthe, ruby vermouth,
+     cobalt gin, tall cocktail shakers, stacked coupes) with backlit warm LED shelf strips and
+     specular glass highlights.
+
+3. Wall Clock (upper center, x=475, y=94, radius=38):
+   - Classic brass-rimmed pub clock with cream dial, subtle glass reflection, and sweeping/trembling
+     second hand stuck straining against 5:59:59 through Acts 1–2, then triumphantly ticking over
+     to 6:00 at the climax with a soft golden chime glow.
+
+4. Glowing Neon Sign — "BAR 2" (upper left/center-right above mirror, warm magenta + electric cyan):
+   - Authentic dual-tube neon typography with multi-pass Gaussian bloom halo and subtle organic
+     electrical hum/flicker (especially during the boot/wake-up beats at 0:00–0:24).
+
+5. Pendant Lamps & Volumetric Cones (three hanging Edison/amber glass pendants at x=245, 475, 705):
+   - Directly aligned above our three tabletop robots so each character sits inside a soft,
+     theatrical spotlight pool on the polished counter!
+   - Lamps warm up sequentially during the opening 0–18s wake-up sequence.
+
+6. Polished Mahogany Bar Counter (y=378..425) & Dark Subtitle Apron (y=425..540):
+   - Perspective bar top surface centered at y=395 with rich woodgrain texture, specular edge
+     bevel, subtle reflections of the pendant lights and neon sign, plus small non-intrusive
+     bar props (coasters, cocktail napkin, brass bell, two clinking coupe glasses near the edges
+     so x=245/475/705 robot footprints stay 100% clear).
+   - Lower 115 px (y=425..540): deep recessed walnut front paneling with soft dark vignette so
+     subtitles have crisp, effortless contrast throughout all 180 seconds.
+
+PERFORMANCE & RENDER ARCHITECTURE (scenery.py)
+----------------------------------------------
+- Pre-renders rich high-detail static/textured layers once at import/first call (brick/plaster wall
+  grain, woodgrain counter, backlit bottle tiers, brass fixtures, neon Gaussian bloom sprites,
+  dawn sky gradient).
+- Per-frame draw_scene(draw, t) composites only dynamic layers (shutter height + light spill,
+  clock hands, neon flicker, sequential pendant warm-up, drifting dust motes, sunrise god-rays,
+  and subtle ambient reflections) directly onto draw._image in ~3–8 ms/frame for ultra-fast
+  180-second rendering while preserving a rich, cinematic illustrated aesthetic.

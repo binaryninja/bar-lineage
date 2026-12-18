@@ -1,0 +1,18 @@
+{
+ "rain_window": {"text":"steady rain on a bar window at night heard from inside a quiet empty bar, soft patter, distant city traffic hiss, seamless ambience","duration_seconds":30,"loop":true},
+ "room_tone": {"text":"quiet empty bar room tone at night, low refrigerator hum, faint electrical buzz, very subtle, seamless","duration_seconds":30,"loop":true},
+ "neon_on": {"text":"vintage neon sign buzzing to life: two sharp electrical clicks, a flicker crackle, then a steady low neon hum","duration_seconds":4},
+ "neon_off": {"text":"neon sign switching off: a single relay click and the electric hum dying away","duration_seconds":2.5},
+ "boot_neon": {"text":"bright sparkly digital power-on chime, rising high pitched shimmer, short and cheerful","duration_seconds":1.5},
+ "boot_fable": {"text":"warm soft power-on chime like a lantern glowing on, mellow mid tone bell with a gentle hum","duration_seconds":1.5},
+ "boot_astra": {"text":"cool crisp low digital boot tone, precise clean sine ping with a faint starry shimmer","duration_seconds":1.5},
+ "glass_set": {"text":"a heavy whiskey glass set down firmly on a wooden bar counter, single solid knock","duration_seconds":1},
+ "chalk": {"text":"chalk writing quickly on a chalkboard, short tapping and scratching strokes","duration_seconds":3},
+ "blender_whirr": {"text":"a kitchen blender motor whirring up briefly then spinning down, short and comedic","duration_seconds":2.5},
+ "jukebox": {"text":"coin dropped into an old jukebox, coin rattle, mechanical record changer clunk and whirr","duration_seconds":3.5},
+ "keys_montage": {"text":"busy fast typing on several mechanical keyboards at once, energetic office hacking montage","duration_seconds":17},
+ "chat_ping": {"text":"short friendly chat message notification ping, soft two-note pop","duration_seconds":0.6},
+ "crash": {"text":"vinyl record scratch stopping the music abruptly followed immediately by a glass shattering on a bar floor","duration_seconds":2.5},
+ "screen_on": {"text":"old CRT television switching on, static pop and rising electrical whine settling into a soft hum","duration_seconds":2.5},
+ "clink": {"text":"two glasses clinking together in a toast, bright single clink with ring out","duration_seconds":2}
+}

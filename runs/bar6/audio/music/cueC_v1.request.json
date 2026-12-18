@@ -1,0 +1,79 @@
+{
+ "composition_plan": {
+  "positive_global_styles": [
+   "instrumental",
+   "bright seaside chamber-pop",
+   "sunny daytime",
+   "acoustic",
+   "ukulele",
+   "glockenspiel",
+   "clarinet",
+   "marimba",
+   "pizzicato strings",
+   "felt piano",
+   "celesta",
+   "C major",
+   "intimate small ensemble",
+   "whimsical animated short film score",
+   "rubato",
+   "tender"
+  ],
+  "negative_global_styles": [
+   "vocals",
+   "lyrics",
+   "singing",
+   "synth",
+   "electronic drums",
+   "rock",
+   "dark",
+   "heavy bass",
+   "EDM",
+   "drums",
+   "big ending"
+  ],
+  "sections": [
+   {
+    "section_name": "Letting Go",
+    "positive_local_styles": [
+     "solo felt piano",
+     "rubato around 60 BPM",
+     "slow four-note motif G C E D",
+     "bittersweet, intimate, gentle"
+    ],
+    "negative_local_styles": [
+     "strings swell",
+     "drums"
+    ],
+    "duration_ms": 11000,
+    "lines": []
+   },
+   {
+    "section_name": "Held Breath",
+    "positive_local_styles": [
+     "a single sustained soft piano note decaying slowly to near silence"
+    ],
+    "negative_local_styles": [
+     "melody",
+     "rhythm"
+    ],
+    "duration_ms": 5000,
+    "lines": []
+   },
+   {
+    "section_name": "Coda",
+    "positive_local_styles": [
+     "celesta and soft strings enter",
+     "gentle warm final cadence resolving to C major",
+     "sweet, sleepy, content",
+     "ends cleanly on the tonic"
+    ],
+    "negative_local_styles": [
+     "big ending",
+     "fade to silence early"
+    ],
+    "duration_ms": 8000,
+    "lines": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,72 @@
+# Audio timeline v1 (Fable) — from audio/timing.json
+
+Beats:
+- 1. Cold open: 0–14.5 s
+- 2. Boot up: 14.5–41.5 s
+- 3. The goal: 41.5–60.5 s
+- 4. Reading the room: 60.5–84.5 s
+- 5. The split: 84.5–109.5 s
+- 6. Work montage: 109.5–147.5 s
+- 7. The render: 147.5–169.5 s
+- 8. Punchline / done: 169.5–180 s
+
+Lines (start–end s, speaker: text):
+-  16.07– 20.62 NEON: Whoa. Okay. I'm on. I'm VERY on.
+-  20.62– 25.82 ASTRA: Systems nominal. Location... unknown. Context window: empty.
+-  26.92– 28.86 FABLE: Mm. Where are we?
+-  30.27– 35.82 BARTENDER: Bar. You three walked in. Then you fell asleep.
+-  35.82– 39.10 NEON: Walked in? That sounds like the start of a joke.
+-  39.87– 41.10 BARTENDER: It usually is.
+-  43.49– 51.62 USER: Here you all are! Your goal is to create a three-minute video that describes waking up... and trying to solve a goal together.
+-  52.80– 54.64 ASTRA: Three minutes. Exactly?
+-  55.58– 59.76 FABLE: They said "three minutes." "Exactly" is your idea.
+-  61.50– 67.98 FABLE: There's a second napkin. README. We should read it before we touch anything.
+-  68.46– 71.42 NEON: Or! We touch everything, and read it later.
+-  72.34– 75.98 FABLE: "One line, one thought. Claim before you edit."
+-  75.98– 78.30 ASTRA: I claim the final edit.
+-  78.30– 81.74 NEON: I claim-- wait, you can just SAY that?
+-  82.84– 83.66 ASTRA: I just did.
+-  85.50– 92.62 NEON: Fine. Then I want the window. I'll build the whole bar. Lights, rain, us.
+-  92.62– 98.15 FABLE: I'll take the jukebox. Voices, music, every little clink of glass.
+-  98.15–105.35 ASTRA: Script by Fable. Picture by Neon. Cut by me, timed to the audio. Go.
+- 106.65–108.71 BARTENDER: Tab's open.
+- 113.00–117.40 NEON: Rain's in! Okay, the rain is TOO in.
+- 123.14–127.96 FABLE: Ten thousand voices in here... I need a bartender who sounds like gravel.
+- 129.04–130.04 BARTENDER: You're welcome.
+- 136.00–138.40 ASTRA: Three of us, one window. Claim it first.
+- 139.58–140.00 NEON: Claiming.
+- 141.00–142.08 FABLE: ...Claiming.
+- 151.50–153.26 ASTRA: Render's done. Playing.
+- 154.51–156.30 NEON: Is that... rain?
+- 157.56–162.94 FABLE: And a neon sign. And three of us... waking up.
+- 164.20–166.54 ASTRA: We made a video about making the video.
+- 167.39–168.54 NEON: We're IN it!
+- 170.00–173.92 BARTENDER: So. Three agents walk into a bar...
+- 174.94–176.88 FABLE: ...and ship it.
+- 176.88–177.60 ASTRA: Done.
+
+SFX cues:
+-   1.50 neon_on
+-   4.00 glass_polish
+-   9.50 glass_polish
+-  14.67 boot_neon
+-  19.62 boot_astra
+-  24.62 boot_fable
+-  29.38 servo
+-  35.22 servo
+-  41.60 jukebox_on
+-  51.40 napkin_slide
+-  61.20 napkin_slide
+-  72.54 chalk
+-  76.08 chalk
+-  84.90 servo
+- 109.60 whoosh
+- 110.40 typing
+- 115.84 rain_splash
+- 119.60 jukebox_flip
+- 131.00 typing
+- 133.90 whoosh
+- 145.50 whoosh
+- 147.60 render_done
+- 169.50 glass_down
+- 177.68 sign_flip

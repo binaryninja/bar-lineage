@@ -1,0 +1,20 @@
+ # The objects on the counter follow the conversation.
+ if 4<=t<62:
+  d.polygon([(41,321),(133,314),(158,342),(61,348)],fill='#e1c6a3')
+  d.text((54,325),'GOAL.md',font=small,fill='#40332f')
+ if 62<=t<121:
+  for ix,(x,c) in enumerate([(85,'#bc765e'),(865,'#84a39a')]):
+   if ix==0 and t>116:continue
+   d.rounded_rectangle((x-27,325,x+27,348),5,fill=c)
+   d.ellipse((x-10,325,x+10,343),outline='#342e35',width=3)
+   yy=310+round(2*math.sin(t*10)) if who=='Fable' else 311
+   d.rounded_rectangle((x-34,yy,x+34,yy+10),5,fill=c)
+   for xx in [x-32,x+19]:d.rounded_rectangle((xx,yy,xx+13,yy+15),4,fill=c)
+ if t>=121:
+  x=80
+  d.rounded_rectangle((x-35,311,x+40,347),5,fill='#90959b')
+  for xx in [x-18,x+15]:
+   d.ellipse((xx-12,313,xx+12,337),fill='#353d49')
+   for a in [0,2.09,4.19]:
+    dx,dy=math.cos(t*2+a)*6, math.sin(t*2+a)*6
+    d.ellipse((xx+dx-2,325+dy-2,xx+dx+2,325+dy+2),fill='#c6b5a2')

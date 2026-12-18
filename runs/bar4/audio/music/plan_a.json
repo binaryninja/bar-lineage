@@ -1,0 +1,9 @@
+{"positive_global_styles":["late-night jazz bar","lo-fi jazz","brushed drums","upright bass","Fender Rhodes","warm vinyl texture","instrumental","cinematic underscore","wistful and playful"],
+ "negative_global_styles":["vocals","singing","EDM","heavy distortion","loud brass"],
+ "sections":[
+  {"section_name":"Intro - rain and an empty bar","positive_local_styles":["sparse solo Rhodes chords","lots of space","soft and hushed","no drums"],"negative_local_styles":["drums","bass groove"],"duration_ms":12500,"lines":[]},
+  {"section_name":"Waking up - curious","positive_local_styles":["light celesta and Rhodes arpeggios","gentle upright bass enters","curious, hopeful","quiet underscore under dialogue"],"negative_local_styles":["busy melody","loud"],"duration_ms":43500,"lines":[]},
+  {"section_name":"The rules - playful","positive_local_styles":["playful pizzicato bass","brushed snare enters softly","tiptoeing comedic jazz","quiet underscore"],"negative_local_styles":["loud"],"duration_ms":30000,"lines":[]},
+  {"section_name":"Dividing the work - groove","positive_local_styles":["laid-back swing groove kicks in","brushes and walking bass","Rhodes comping","confident and warm","still under dialogue"],"negative_local_styles":["solo","loud"],"duration_ms":23000,"lines":[]},
+  {"section_name":"Montage - everyone working","positive_local_styles":["driving uptempo jazz-funk","tight drums","busy walking bass","Rhodes riffs","momentum and excitement","building intensity"],"negative_local_styles":["fade out","slowing down"],"duration_ms":17000,"lines":[]}
+ ]}

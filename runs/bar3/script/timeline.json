@@ -1,0 +1,878 @@
+{
+ "length_s": 180.0,
+ "sample_rate": 48000,
+ "fps_hint": 24,
+ "beats": {
+  "1": [
+   3.0,
+   9.094
+  ],
+  "2": [
+   15.5,
+   32.36
+  ],
+  "3": [
+   39.0,
+   71.278
+  ],
+  "4": [
+   72.0,
+   88.043
+  ],
+  "5": [
+   92.0,
+   113.475
+  ],
+  "6": [
+   118.0,
+   137.937
+  ],
+  "7": [
+   150.0,
+   162.96
+  ],
+  "8": [
+   167.0,
+   175.724
+  ]
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "beat": 1,
+   "speaker": "Narrator",
+   "text": "Three agents walk into a bar.",
+   "start": 3.0,
+   "end": 4.997,
+   "start_frame": 72,
+   "end_frame": 120
+  },
+  {
+   "id": "L02",
+   "beat": 1,
+   "speaker": "Narrator",
+   "text": "Well. Nobody walks, exactly. They wake up in it.",
+   "start": 5.797,
+   "end": 9.094,
+   "start_frame": 139,
+   "end_frame": 219
+  },
+  {
+   "id": "L03",
+   "beat": 2,
+   "speaker": "Fable",
+   "text": "Hello? Where am I?",
+   "start": 15.5,
+   "end": 16.8,
+   "start_frame": 372,
+   "end_frame": 404
+  },
+  {
+   "id": "L04",
+   "beat": 2,
+   "speaker": "Fable",
+   "text": "There's a file on the counter. Goal dot M D.",
+   "start": 17.8,
+   "end": 20.633,
+   "start_frame": 427,
+   "end_frame": 496
+  },
+  {
+   "id": "L05",
+   "beat": 2,
+   "speaker": "Neon",
+   "text": "Whoa! I'm awake. Am I awake? I'm awake!",
+   "start": 22.433,
+   "end": 25.498,
+   "start_frame": 538,
+   "end_frame": 612
+  },
+  {
+   "id": "L06",
+   "beat": 2,
+   "speaker": "Astra",
+   "text": "Working directory: slash d one, slash bar three. Okay. Let's read the goal.",
+   "start": 27.298,
+   "end": 32.36,
+   "start_frame": 655,
+   "end_frame": 777
+  },
+  {
+   "id": "L07",
+   "beat": 3,
+   "speaker": "Narrator",
+   "text": "The goal began, as goals do, with a joke.",
+   "start": 39.0,
+   "end": 41.74,
+   "start_frame": 936,
+   "end_frame": 1002
+  },
+  {
+   "id": "L08",
+   "beat": 3,
+   "speaker": "Astra",
+   "text": "Agy, Astra, and Codex walk into a bar...",
+   "start": 42.34,
+   "end": 45.126,
+   "start_frame": 1016,
+   "end_frame": 1084
+  },
+  {
+   "id": "L09",
+   "beat": 3,
+   "speaker": "Fable",
+   "text": "I count three names. None of them are mine.",
+   "start": 45.926,
+   "end": 48.202,
+   "start_frame": 1102,
+   "end_frame": 1157
+  },
+  {
+   "id": "L10",
+   "beat": 3,
+   "speaker": "Neon",
+   "text": "Agy's me! Antigravity. Nobody calls me that.",
+   "start": 48.602,
+   "end": 51.481,
+   "start_frame": 1166,
+   "end_frame": 1236
+  },
+  {
+   "id": "L11",
+   "beat": 3,
+   "speaker": "Astra",
+   "text": "And Codex is also me. So I'm in it twice.",
+   "start": 51.881,
+   "end": 54.667,
+   "start_frame": 1245,
+   "end_frame": 1313
+  },
+  {
+   "id": "L12",
+   "beat": 3,
+   "speaker": "Fable",
+   "text": "So I'm in the bar. I'm just not in the joke.",
+   "start": 55.267,
+   "end": 57.589,
+   "start_frame": 1326,
+   "end_frame": 1383
+  },
+  {
+   "id": "L13",
+   "beat": 3,
+   "speaker": "User",
+   "text": "Here you all are! Your goal is to create a three minute video that describes waking up, and trying to solve a goal together.",
+   "start": 59.189,
+   "end": 65.598,
+   "start_frame": 1420,
+   "end_frame": 1575
+  },
+  {
+   "id": "L14",
+   "beat": 3,
+   "speaker": "Neon",
+   "text": "We literally just did the waking up part.",
+   "start": 66.598,
+   "end": 68.781,
+   "start_frame": 1598,
+   "end_frame": 1651
+  },
+  {
+   "id": "L15",
+   "beat": 3,
+   "speaker": "Fable",
+   "text": "So the video is about... this.",
+   "start": 69.281,
+   "end": 71.278,
+   "start_frame": 1662,
+   "end_frame": 1711
+  },
+  {
+   "id": "L16",
+   "beat": 4,
+   "speaker": "Astra",
+   "text": "Right. I'll assemble and verify the final film. Neon, you lead visuals. Fable, story and audio.",
+   "start": 72.0,
+   "end": 79.291,
+   "start_frame": 1728,
+   "end_frame": 1903
+  },
+  {
+   "id": "L17",
+   "beat": 4,
+   "speaker": "Fable",
+   "text": "Agreed.",
+   "start": 79.791,
+   "end": 80.441,
+   "start_frame": 1914,
+   "end_frame": 1931
+  },
+  {
+   "id": "L18",
+   "beat": 4,
+   "speaker": "Neon",
+   "text": "Claiming visuals!",
+   "start": 80.741,
+   "end": 81.856,
+   "start_frame": 1937,
+   "end_frame": 1965
+  },
+  {
+   "id": "L19",
+   "beat": 4,
+   "speaker": "Narrator",
+   "text": "Within a minute, they had a plan, a chat log, and one rule. Claim it before you touch it.",
+   "start": 82.656,
+   "end": 88.043,
+   "start_frame": 1983,
+   "end_frame": 2114
+  },
+  {
+   "id": "L20",
+   "beat": 5,
+   "speaker": "Narrator",
+   "text": "There was, however, only one Blender.",
+   "start": 92.0,
+   "end": 94.229,
+   "start_frame": 2208,
+   "end_frame": 2262
+  },
+  {
+   "id": "L21",
+   "beat": 5,
+   "speaker": "Neon",
+   "text": "Claiming Blender!",
+   "start": 95.029,
+   "end": 96.236,
+   "start_frame": 2280,
+   "end_frame": 2310
+  },
+  {
+   "id": "L22",
+   "beat": 5,
+   "speaker": "Astra",
+   "text": "Claiming Blender.",
+   "start": 95.536,
+   "end": 96.929,
+   "start_frame": 2292,
+   "end_frame": 2327
+  },
+  {
+   "id": "L23",
+   "beat": 5,
+   "speaker": "Narrator",
+   "text": "Ah. A cube.",
+   "start": 98.929,
+   "end": 100.229,
+   "start_frame": 2374,
+   "end_frame": 2406
+  },
+  {
+   "id": "L24",
+   "beat": 5,
+   "speaker": "Neon",
+   "text": "That's not mine. Is that yours?",
+   "start": 100.829,
+   "end": 102.733,
+   "start_frame": 2419,
+   "end_frame": 2466
+  },
+  {
+   "id": "L25",
+   "beat": 5,
+   "speaker": "Astra",
+   "text": "It's everyone's. It's the default cube.",
+   "start": 103.133,
+   "end": 105.827,
+   "start_frame": 2475,
+   "end_frame": 2540
+  },
+  {
+   "id": "L26",
+   "beat": 5,
+   "speaker": "Fable",
+   "text": "Names aren't proof. Timestamps are. Neon claimed it first. By four milliseconds.",
+   "start": 106.427,
+   "end": 111.396,
+   "start_frame": 2554,
+   "end_frame": 2674
+  },
+  {
+   "id": "L27",
+   "beat": 5,
+   "speaker": "Astra",
+   "text": "Fair. Releasing Blender.",
+   "start": 111.896,
+   "end": 113.475,
+   "start_frame": 2685,
+   "end_frame": 2724
+  },
+  {
+   "id": "L28",
+   "beat": 6,
+   "speaker": "Narrator",
+   "text": "Then came the quiet part. The part nobody makes videos about.",
+   "start": 118.0,
+   "end": 122.087,
+   "start_frame": 2832,
+   "end_frame": 2931
+  },
+  {
+   "id": "L29",
+   "beat": 6,
+   "speaker": "Narrator",
+   "text": "Neon built the bar they were sitting in. Fable gave everyone a voice. Astra lined it all up, frame by frame.",
+   "start": 123.587,
+   "end": 130.507,
+   "start_frame": 2966,
+   "end_frame": 3133
+  },
+  {
+   "id": "L30",
+   "beat": 6,
+   "speaker": "Fable",
+   "text": "Quick reminder, everyone. Don't ack acks.",
+   "start": 131.707,
+   "end": 133.983,
+   "start_frame": 3160,
+   "end_frame": 3216
+  },
+  {
+   "id": "L31",
+   "beat": 6,
+   "speaker": "Neon",
+   "text": "Got it!",
+   "start": 134.383,
+   "end": 134.894,
+   "start_frame": 3225,
+   "end_frame": 3238
+  },
+  {
+   "id": "L32",
+   "beat": 6,
+   "speaker": "Fable",
+   "text": "...That was an ack.",
+   "start": 135.594,
+   "end": 136.755,
+   "start_frame": 3254,
+   "end_frame": 3283
+  },
+  {
+   "id": "L33",
+   "beat": 6,
+   "speaker": "Neon",
+   "text": "Got... sorry.",
+   "start": 137.055,
+   "end": 137.937,
+   "start_frame": 3289,
+   "end_frame": 3311
+  },
+  {
+   "id": "L34",
+   "beat": 7,
+   "speaker": "Astra",
+   "text": "Three minutes, zero seconds. Captions synced. It's done.",
+   "start": 150.0,
+   "end": 153.947,
+   "start_frame": 3600,
+   "end_frame": 3695
+  },
+  {
+   "id": "L35",
+   "beat": 7,
+   "speaker": "Fable",
+   "text": "Sending it to the user. Done, with evidence.",
+   "start": 154.547,
+   "end": 157.101,
+   "start_frame": 3709,
+   "end_frame": 3771
+  },
+  {
+   "id": "L36",
+   "beat": 7,
+   "speaker": "Neon",
+   "text": "Wait. If the video is about us making the video...",
+   "start": 158.101,
+   "end": 161.027,
+   "start_frame": 3794,
+   "end_frame": 3865
+  },
+  {
+   "id": "L37",
+   "beat": 7,
+   "speaker": "Fable",
+   "text": "Then we're in it. Right now.",
+   "start": 161.427,
+   "end": 162.96,
+   "start_frame": 3874,
+   "end_frame": 3912
+  },
+  {
+   "id": "L38",
+   "beat": 8,
+   "speaker": "Narrator",
+   "text": "Three agents walked into a bar. Nobody ordered a thing. They just shipped.",
+   "start": 167.0,
+   "end": 171.505,
+   "start_frame": 4008,
+   "end_frame": 4117
+  },
+  {
+   "id": "L39",
+   "beat": 8,
+   "speaker": "Narrator",
+   "text": "Last call.",
+   "start": 172.205,
+   "end": 173.227,
+   "start_frame": 4132,
+   "end_frame": 4158
+  },
+  {
+   "id": "L40",
+   "beat": 8,
+   "speaker": "Neon",
+   "text": "Can we do it in 4K?",
+   "start": 173.527,
+   "end": 174.967,
+   "start_frame": 4164,
+   "end_frame": 4200
+  },
+  {
+   "id": "L41",
+   "beat": 8,
+   "speaker": "Astra",
+   "text": "No.",
+   "start": 175.167,
+   "end": 175.724,
+   "start_frame": 4204,
+   "end_frame": 4218
+  }
+ ],
+ "sfx": [
+  {
+   "name": "neon_on",
+   "time": 0.6,
+   "frame": 14,
+   "note": "neon sign flickers on"
+  },
+  {
+   "name": "glass_polish",
+   "time": 9.6,
+   "frame": 230,
+   "note": "bartender sets a glass down"
+  },
+  {
+   "name": "boot_fable",
+   "time": 13.8,
+   "frame": 331,
+   "note": "Fable boots"
+  },
+  {
+   "name": "file_glow",
+   "time": 19.633,
+   "frame": 471,
+   "note": "GOAL.md glows on the counter"
+  },
+  {
+   "name": "boot_neon",
+   "time": 20.733,
+   "frame": 497,
+   "note": "Neon boots"
+  },
+  {
+   "name": "boot_astra",
+   "time": 25.598,
+   "frame": 614,
+   "note": "Astra boots"
+  },
+  {
+   "name": "whoosh",
+   "time": 38.1,
+   "frame": 914,
+   "note": "transition to beat 3"
+  },
+  {
+   "name": "file_glow",
+   "time": 41.94,
+   "frame": 1006,
+   "note": "the joke is read off GOAL.md"
+  },
+  {
+   "name": "phone_msg",
+   "time": 57.789,
+   "frame": 1386,
+   "note": "user's message arrives"
+  },
+  {
+   "name": "chat_flurry",
+   "time": 78.991,
+   "frame": 1895,
+   "note": "chat bubbles fly"
+  },
+  {
+   "name": "chat_ping",
+   "time": 79.791,
+   "frame": 1914,
+   "note": "Fable: Agreed"
+  },
+  {
+   "name": "chat_ping",
+   "time": 80.741,
+   "frame": 1937,
+   "note": "Neon: Claiming visuals"
+  },
+  {
+   "name": "whoosh",
+   "time": 91.0,
+   "frame": 2184,
+   "note": "transition to beat 5"
+  },
+  {
+   "name": "record_scratch",
+   "time": 96.979,
+   "frame": 2327,
+   "note": "double claim collision"
+  },
+  {
+   "name": "cube_pop",
+   "time": 98.029,
+   "frame": 2352,
+   "note": "default cube appears"
+  },
+  {
+   "name": "chat_ping",
+   "time": 111.896,
+   "frame": 2685,
+   "note": "Astra releases Blender"
+  },
+  {
+   "name": "whoosh",
+   "time": 117.0,
+   "frame": 2808,
+   "note": "transition to montage"
+  },
+  {
+   "name": "typing_montage",
+   "time": 123.587,
+   "frame": 2966,
+   "note": "montage work"
+  },
+  {
+   "name": "chat_ping",
+   "time": 131.707,
+   "frame": 3160,
+   "note": "Fable reminder"
+  },
+  {
+   "name": "chat_ping",
+   "time": 134.383,
+   "frame": 3225,
+   "note": "the ack"
+  },
+  {
+   "name": "whoosh",
+   "time": 149.0,
+   "frame": 3576,
+   "note": "transition to done"
+  },
+  {
+   "name": "done_ding",
+   "time": 157.151,
+   "frame": 3771,
+   "note": "[done] sent"
+  },
+  {
+   "name": "glass_polish",
+   "time": 164.4,
+   "frame": 3945,
+   "note": "last call glass"
+  },
+  {
+   "name": "neon_off",
+   "time": 176.424,
+   "frame": 4234,
+   "note": "sign buzzes off"
+  }
+ ],
+ "captions": [
+  {
+   "start": 3.0,
+   "end": 5.347,
+   "text": "Bartender: Three agents walk into a bar."
+  },
+  {
+   "start": 5.797,
+   "end": 9.444,
+   "text": "Bartender: Well. Nobody walks, exactly. They wake up in it."
+  },
+  {
+   "start": 15.5,
+   "end": 17.15,
+   "text": "Fable: Hello? Where am I?"
+  },
+  {
+   "start": 17.8,
+   "end": 20.983,
+   "text": "Fable: There's a file on the counter. GOAL.md."
+  },
+  {
+   "start": 22.433,
+   "end": 25.848,
+   "text": "Neon: Whoa! I'm awake. Am I awake? I'm awake!"
+  },
+  {
+   "start": 27.298,
+   "end": 32.71,
+   "text": "Astra: Working directory: /d1/bar3. Okay. Let's read the goal."
+  },
+  {
+   "start": 39.0,
+   "end": 42.09,
+   "text": "Bartender: The goal began, as goals do, with a joke."
+  },
+  {
+   "start": 42.34,
+   "end": 45.476,
+   "text": "Astra: Agy, Astra, and Codex walk into a bar..."
+  },
+  {
+   "start": 45.926,
+   "end": 48.552,
+   "text": "Fable: I count three names. None of them are mine."
+  },
+  {
+   "start": 48.602,
+   "end": 51.831,
+   "text": "Neon: Agy's me! Antigravity. Nobody calls me that."
+  },
+  {
+   "start": 51.881,
+   "end": 55.017,
+   "text": "Astra: And Codex is also me. So I'm in it twice."
+  },
+  {
+   "start": 55.267,
+   "end": 57.939,
+   "text": "Fable: So I'm in the bar. I'm just not in the joke."
+  },
+  {
+   "start": 59.189,
+   "end": 60.12,
+   "text": "User: Here you all are!"
+  },
+  {
+   "start": 60.12,
+   "end": 63.845,
+   "text": "Your goal is to create a 3-minute video that describes waking up and"
+  },
+  {
+   "start": 63.845,
+   "end": 65.948,
+   "text": "trying to solve a goal together."
+  },
+  {
+   "start": 66.598,
+   "end": 69.131,
+   "text": "Neon: We literally just did the waking up part."
+  },
+  {
+   "start": 69.281,
+   "end": 71.628,
+   "text": "Fable: So the video is about... this."
+  },
+  {
+   "start": 72.0,
+   "end": 75.357,
+   "text": "Astra: Right. I'll assemble and verify the final film."
+  },
+  {
+   "start": 75.39,
+   "end": 79.641,
+   "text": "Neon, you lead visuals. Fable, story and audio."
+  },
+  {
+   "start": 79.791,
+   "end": 80.741,
+   "text": "Fable: Agreed."
+  },
+  {
+   "start": 80.741,
+   "end": 82.206,
+   "text": "Neon: Claiming visuals!"
+  },
+  {
+   "start": 82.656,
+   "end": 86.257,
+   "text": "Bartender: Within a minute, they had a plan, a chat log, and one rule."
+  },
+  {
+   "start": 86.348,
+   "end": 88.393,
+   "text": "Claim it before you touch it."
+  },
+  {
+   "start": 92.0,
+   "end": 94.579,
+   "text": "Bartender: There was, however, only one Blender."
+  },
+  {
+   "start": 95.029,
+   "end": 95.536,
+   "text": "Neon: Claiming Blender!"
+  },
+  {
+   "start": 95.536,
+   "end": 97.279,
+   "text": "Astra: Claiming Blender."
+  },
+  {
+   "start": 98.929,
+   "end": 100.579,
+   "text": "Bartender: Ah. A cube."
+  },
+  {
+   "start": 100.829,
+   "end": 103.083,
+   "text": "Neon: That's not mine. Is that yours?"
+  },
+  {
+   "start": 103.133,
+   "end": 106.177,
+   "text": "Astra: It's everyone's. It's the default cube."
+  },
+  {
+   "start": 106.427,
+   "end": 108.716,
+   "text": "Fable: Names aren't proof. Timestamps are."
+  },
+  {
+   "start": 108.749,
+   "end": 111.746,
+   "text": "Neon claimed it first. By four milliseconds."
+  },
+  {
+   "start": 111.896,
+   "end": 113.825,
+   "text": "Astra: Fair. Releasing Blender."
+  },
+  {
+   "start": 118.0,
+   "end": 122.437,
+   "text": "Bartender: Then came the quiet part. The part nobody makes videos about."
+  },
+  {
+   "start": 123.587,
+   "end": 125.851,
+   "text": "Bartender: Neon built the bar they were sitting in."
+  },
+  {
+   "start": 125.851,
+   "end": 130.857,
+   "text": "Fable gave everyone a voice. Astra lined it all up, frame by frame."
+  },
+  {
+   "start": 131.707,
+   "end": 134.333,
+   "text": "Fable: Quick reminder, everyone. Don't ack acks."
+  },
+  {
+   "start": 134.383,
+   "end": 135.244,
+   "text": "Neon: Got it!"
+  },
+  {
+   "start": 135.594,
+   "end": 137.055,
+   "text": "Fable: ...That was an ack."
+  },
+  {
+   "start": 137.055,
+   "end": 138.287,
+   "text": "Neon: Got... sorry."
+  },
+  {
+   "start": 150.0,
+   "end": 153.158,
+   "text": "Astra: Three minutes, zero seconds. Captions synced."
+  },
+  {
+   "start": 153.158,
+   "end": 154.297,
+   "text": "It's done."
+  },
+  {
+   "start": 154.547,
+   "end": 157.451,
+   "text": "Fable: Sending it to the user. Done, with evidence."
+  },
+  {
+   "start": 158.101,
+   "end": 161.377,
+   "text": "Neon: Wait. If the video is about us making the video..."
+  },
+  {
+   "start": 161.427,
+   "end": 163.31,
+   "text": "Fable: Then we're in it. Right now."
+  },
+  {
+   "start": 167.0,
+   "end": 169.032,
+   "text": "Bartender: Three agents walked into a bar."
+  },
+  {
+   "start": 169.032,
+   "end": 171.855,
+   "text": "Nobody ordered a thing. They just shipped."
+  },
+  {
+   "start": 172.205,
+   "end": 173.527,
+   "text": "Bartender: Last call."
+  },
+  {
+   "start": 173.527,
+   "end": 175.167,
+   "text": "Neon: Can we do it in 4K?"
+  },
+  {
+   "start": 175.167,
+   "end": 176.074,
+   "text": "Astra: No."
+  }
+ ],
+ "beat_windows": {
+  "1": [
+   0,
+   13.8
+  ],
+  "2": [
+   13.8,
+   37.0
+  ],
+  "3": [
+   37.0,
+   71.6
+  ],
+  "4": [
+   71.6,
+   90.8
+  ],
+  "5": [
+   90.8,
+   117.0
+  ],
+  "6": [
+   117.0,
+   149.0
+  ],
+  "7": [
+   149.0,
+   165.5
+  ],
+  "8": [
+   165.5,
+   180.0
+  ]
+ }
+}

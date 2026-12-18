@@ -1,0 +1,19 @@
+{
+ "request": {
+  "model_id": "eleven_v3",
+  "inputs": [
+   {
+    "text": "[whispers] Ten thousand voices in here... I need a bartender who sounds like gravel.",
+    "voice_id": "lCRGRkL8hSvyCK0gosFc"
+   },
+   {
+    "text": "[deadpan] You're welcome.",
+    "voice_id": "kFgmwvB57Ns26OqJ9WBN"
+   }
+  ]
+ },
+ "speakers": [
+  "FABLE",
+  "BARTENDER"
+ ]
+}

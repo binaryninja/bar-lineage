@@ -1,0 +1,268 @@
+[
+  {
+    "at": 0,
+    "source": "edit/inserts/arrival.mp4",
+    "duration": 6.25,
+    "filter": "fade=t=in:d=0.8"
+  },
+  {
+    "at": 6.25,
+    "source": "edit/cards/opening.jpg",
+    "duration": 5.75,
+    "zoom": 0.045
+  },
+  {
+    "source": "renders/stills/cam_03_neon_cu.png",
+    "at": 12,
+    "duration": 6.25,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_04_fable_cu.png",
+    "at": 18.25,
+    "duration": 7.5,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_05_astra_cu.png",
+    "at": 25.75,
+    "duration": 6.0,
+    "zoom": -0.05
+  },
+  {
+    "source": "renders/stills/cam_03_neon_cu.png",
+    "at": 31.75,
+    "duration": 3.0,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_04_fable_cu.png",
+    "at": 34.75,
+    "duration": 3.0,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_06_bartender.png",
+    "at": 37.75,
+    "duration": 8.0,
+    "zoom": -0.05
+  },
+  {
+    "source": "renders/stills/cam_02_wide_trio.png",
+    "at": 45.75,
+    "duration": 3.25,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_03_neon_cu.png",
+    "at": 49,
+    "duration": 1.5,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_04_fable_cu.png",
+    "at": 50.5,
+    "duration": 1.8999999999999986,
+    "zoom": -0.05
+  },
+  {
+    "source": "renders/stills/cam_05_astra_cu.png",
+    "at": 52.4,
+    "duration": 3.1000000000000014,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_07_chalkboard.png",
+    "at": 55.5,
+    "duration": 8.25,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_08_blender.png",
+    "at": 63.75,
+    "duration": 6.0,
+    "zoom": -0.05
+  },
+  {
+    "source": "renders/stills/cam_02_wide_trio.png",
+    "at": 69.75,
+    "duration": 1.4500000000000028,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_05_astra_cu.png",
+    "at": 71.2,
+    "duration": 4.299999999999997,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_09_jukebox.png",
+    "at": 75.5,
+    "duration": 5.299999999999997,
+    "zoom": -0.05
+  },
+  {
+    "source": "renders/stills/cam_03_neon_cu.png",
+    "at": 80.8,
+    "duration": 2.700000000000003,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_02_wide_trio.png",
+    "at": 83.5,
+    "duration": 3.0,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_10_ticker.png",
+    "at": 86.5,
+    "duration": 3.5,
+    "zoom": -0.05
+  },
+  {
+    "source": "renders/stills/cam_05_astra_cu.png",
+    "at": 90,
+    "duration": 1.75,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_03_neon_cu.png",
+    "at": 91.75,
+    "duration": 5.049999999999997,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_02_wide_trio.png",
+    "at": 96.8,
+    "duration": 2.200000000000003,
+    "zoom": -0.05
+  },
+  {
+    "source": "renders/stills/cam_04_fable_cu.png",
+    "at": 99,
+    "duration": 7,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_05_astra_cu.png",
+    "at": 106,
+    "duration": 3.5,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_08_blender.png",
+    "at": 109.5,
+    "duration": 3.25,
+    "zoom": -0.05
+  },
+  {
+    "source": "renders/stills/cam_10_ticker.png",
+    "at": 112.75,
+    "duration": 1.25,
+    "zoom": 0.05
+  },
+  {
+    "at": 114,
+    "source": "edit/inserts/tape.mp4",
+    "duration": 5
+  },
+  {
+    "at": 119,
+    "source": "edit/inserts/trim.mp4",
+    "duration": 4.25
+  },
+  {
+    "source": "renders/stills/cam_03_neon_cu.png",
+    "at": 123.25,
+    "duration": 2.5,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_11_crash_tilted.png",
+    "at": 125.75,
+    "duration": 4.5,
+    "zoom": -0.05
+  },
+  {
+    "source": "renders/stills/cam_03_neon_cu.png",
+    "at": 130.25,
+    "duration": 1.75,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_04_fable_cu.png",
+    "at": 132,
+    "duration": 3,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_11_crash_tilted.png",
+    "at": 135,
+    "duration": 2.9000000000000057,
+    "zoom": -0.05
+  },
+  {
+    "source": "renders/stills/cam_02_wide_trio.png",
+    "at": 137.91666666666666,
+    "duration": 3.8333333333333335,
+    "zoom": 0.05
+  },
+  {
+    "at": 141.75,
+    "source": "edit/inserts/locked.mp4",
+    "duration": 3
+  },
+  {
+    "source": "renders/stills/cam_12_playback.png",
+    "at": 144.75,
+    "duration": 0.25,
+    "zoom": 0.05
+  },
+  {
+    "at": 145,
+    "source": "edit/inserts/playback.mp4",
+    "duration": 3.0
+  },
+  {
+    "source": "renders/stills/cam_03_neon_cu.png",
+    "at": 148,
+    "duration": 2.75,
+    "zoom": -0.05
+  },
+  {
+    "source": "renders/stills/cam_04_fable_cu.png",
+    "at": 150.75,
+    "duration": 3.0,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_05_astra_cu.png",
+    "at": 153.75,
+    "duration": 6.0,
+    "zoom": 0.05
+  },
+  {
+    "source": "renders/stills/cam_06_bartender.png",
+    "at": 159.75,
+    "duration": 4.0,
+    "zoom": -0.05
+  },
+  {
+    "source": "renders/stills/cam_12_playback.png",
+    "at": 163.75,
+    "duration": 2.75,
+    "zoom": 0.05
+  },
+  {
+    "at": 166.5,
+    "source": "edit/inserts/departure.mp4",
+    "duration": 6.5
+  },
+  {
+    "at": 173,
+    "source": "edit/cards/closing.jpg",
+    "duration": 7,
+    "zoom": -0.035,
+    "filter": "fade=t=out:st=5.3:d=1.15"
+  }
+]

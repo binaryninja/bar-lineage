@@ -1,0 +1,16 @@
+runs/
+.chat/
+hello.md
+status/
+*.mp4
+*.wav
+*.mp3
+*.blend
+*.blend1
+*.blend*
+renders/
+audio/cache/
+*.png
+*.jpg
+*.exr
+*.log

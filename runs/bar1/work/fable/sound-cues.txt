@@ -1,0 +1,6 @@
+Sound cues for fable.txt, in order:
+1. light switch clicks, nothing happens; a single coaster slides on wood
+2. marker squeak / cable plugged in
+3. two phones ring at once, slightly detuned
+4. receivers clatter as they're swapped
+5. cable unplugged, one phone goes silent; a glass set down on the bar

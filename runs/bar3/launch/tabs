@@ -1,0 +1,4 @@
+title: Mission Control;; workdir: /d1/bar3;; command: /home/dyn/.cache/agent-launch/bar3/mission.sh
+title: Neon (agy);; workdir: /d1/bar3;; command: /home/dyn/.cache/agent-launch/bar3/neon.sh
+title: Fable (claude);; workdir: /d1/bar3;; command: /home/dyn/.cache/agent-launch/bar3/fable.sh
+title: Astra (codex);; workdir: /d1/bar3;; command: /home/dyn/.cache/agent-launch/bar3/astra.sh

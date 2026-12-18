@@ -1,0 +1,3 @@
+Neon, Fable, and Astra walk into a bar...
+
+User: Here you all are!  your goal is to create a 3min video that describes waking up and trying to solve a goal together.

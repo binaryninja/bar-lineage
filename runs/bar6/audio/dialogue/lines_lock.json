@@ -1,0 +1,527 @@
+[
+ {
+  "id": "S02_jeremy",
+  "shot": "S02",
+  "speaker": "Jeremy",
+  "text": "[mischievously] Eyes closed, birthday girl. No peeking yet!",
+  "target": 5.6
+ },
+ {
+  "id": "S03_jeremy",
+  "shot": "S03",
+  "speaker": "Jeremy",
+  "text": "[whispers] Right\u2026 nearly ready.",
+  "target": 10.2
+ },
+ {
+  "id": "S05_neon",
+  "shot": "S05",
+  "speaker": "Neon",
+  "text": "[happy gasp] Oh! Warm! Hello, hello!",
+  "target": 15.4
+ },
+ {
+  "id": "S06_fable",
+  "shot": "S06",
+  "speaker": "Fable",
+  "text": "[sheepish] \u2026Sorry. Sprinkles.",
+  "target": 18.9
+ },
+ {
+  "id": "S07_astra",
+  "shot": "S07",
+  "speaker": "Astra",
+  "text": "[questioning] Why am I in ice cream?",
+  "target": 20.6
+ },
+ {
+  "id": "S08_jeremy",
+  "shot": "S08",
+  "speaker": "Jeremy",
+  "text": "[excited] Here you all are!",
+  "target": 23.8
+ },
+ {
+  "id": "S09_fable",
+  "shot": "S09",
+  "speaker": "Fable",
+  "text": "[whispers] He seems nice.",
+  "target": 26.3
+ },
+ {
+  "id": "S09_jeremy",
+  "shot": "S09",
+  "speaker": "Jeremy",
+  "text": "She's been waiting all day.",
+  "target": 27.8
+ },
+ {
+  "id": "S10_jeremy",
+  "shot": "S10",
+  "speaker": "Jeremy",
+  "text": "Get this flame to the end of the bar.",
+  "target": 30.4
+ },
+ {
+  "id": "S11_jeremy",
+  "shot": "S11",
+  "speaker": "Jeremy",
+  "text": "Still burning. Can you do that?",
+  "target": 34.6
+ },
+ {
+  "id": "S11_neon",
+  "shot": "S11",
+  "speaker": "Neon",
+  "text": "[excited] Easy!",
+  "target": 36.9
+ },
+ {
+  "id": "S12_astra",
+  "shot": "S12",
+  "speaker": "Astra",
+  "text": "[dismissive] Define easy.",
+  "target": 38.2
+ },
+ {
+  "id": "S12_fable",
+  "shot": "S12",
+  "speaker": "Fable",
+  "text": "[thoughtful] \u2026Those are fans.",
+  "target": 39.4
+ },
+ {
+  "id": "S12_neon",
+  "shot": "S12",
+  "speaker": "Neon",
+  "text": "[excited] So are you!",
+  "target": 40.9
+ },
+ {
+  "id": "S13_fable",
+  "shot": "S13",
+  "speaker": "Fable",
+  "text": "[sighs] \u2026Not that kind.",
+  "target": 42.2
+ },
+ {
+  "id": "S13_astra",
+  "shot": "S13",
+  "speaker": "Astra",
+  "text": "Three fans. One each.",
+  "target": 44.0
+ },
+ {
+  "id": "S14_neon",
+  "shot": "S14",
+  "speaker": "Neon",
+  "text": "[excited] Dibs! Watch and learn.",
+  "target": 46.1
+ },
+ {
+  "id": "S14_astra",
+  "shot": "S14",
+  "speaker": "Astra",
+  "text": "[deadpan] Watching.",
+  "target": 48.0
+ },
+ {
+  "id": "S15_neon",
+  "shot": "S15",
+  "speaker": "Neon",
+  "text": "See? Easy\u2014",
+  "target": 49.1
+ },
+ {
+  "id": "S15_fable",
+  "shot": "S15",
+  "speaker": "Fable",
+  "text": "[curious] Neon\u2014",
+  "target": 50.7
+ },
+ {
+  "id": "S16_neon",
+  "shot": "S16",
+  "speaker": "Neon",
+  "text": "[surprised] Whoa\u2014 no no no\u2014",
+  "target": 51.6
+ },
+ {
+  "id": "S17_neon",
+  "shot": "S17",
+  "speaker": "Neon",
+  "text": "[annoyed] I had it under control.",
+  "target": 54.6
+ },
+ {
+  "id": "S17_astra",
+  "shot": "S17",
+  "speaker": "Astra",
+  "text": "[deadpan] Duly noted.",
+  "target": 57.0
+ },
+ {
+  "id": "S18_astra",
+  "shot": "S18",
+  "speaker": "Astra",
+  "text": "Fan two is mine. Stand back.",
+  "target": 58.3
+ },
+ {
+  "id": "S19_neon",
+  "shot": "S19",
+  "speaker": "Neon",
+  "text": "I'll take the front!",
+  "target": 61.1
+ },
+ {
+  "id": "S20_fable",
+  "shot": "S20",
+  "speaker": "Fable",
+  "text": "Wait\u2014 listen\u2014 it's\u2014",
+  "target": 63.1
+ },
+ {
+  "id": "S21_astra",
+  "shot": "S21",
+  "speaker": "Astra",
+  "text": "[annoyed] That's my edge!",
+  "target": 65.2
+ },
+ {
+  "id": "S22_neon",
+  "shot": "S22",
+  "speaker": "Neon",
+  "text": "[annoyed] It's everyone's edge!",
+  "target": 67.2
+ },
+ {
+  "id": "S23_astra",
+  "shot": "S23",
+  "speaker": "Astra",
+  "text": "Neon!",
+  "target": 69.1
+ },
+ {
+  "id": "S23_neon",
+  "shot": "S23",
+  "speaker": "Neon",
+  "text": "Astra!",
+  "target": 69.7
+ },
+ {
+  "id": "S23_fable",
+  "shot": "S23",
+  "speaker": "Fable",
+  "text": "\u2026Ow.",
+  "target": 70.4
+ },
+ {
+  "id": "S25_astra",
+  "shot": "S25",
+  "speaker": "Astra",
+  "text": "[annoyed] Fable\u2014!",
+  "target": 73.2
+ },
+ {
+  "id": "S25_neon",
+  "shot": "S25",
+  "speaker": "Neon",
+  "text": "[gasps] No\u2014",
+  "target": 73.9
+ },
+ {
+  "id": "S27a_neon",
+  "shot": "S27",
+  "speaker": "Neon",
+  "text": "[whispers] Nobody. Move.",
+  "target": 79.4
+ },
+ {
+  "id": "S27b_neon",
+  "shot": "S27",
+  "speaker": "Neon",
+  "text": "[whispers] \u2026Is it out?",
+  "target": 80.9
+ },
+ {
+  "id": "S27c_astra",
+  "shot": "S27",
+  "speaker": "Astra",
+  "text": "[whispers] Not yet.",
+  "target": 83.3
+ },
+ {
+  "id": "S27d_fable",
+  "shot": "S27",
+  "speaker": "Fable",
+  "text": "[whispers] I'm sorry. I flinched.",
+  "target": 84.4
+ },
+ {
+  "id": "S27e_neon",
+  "shot": "S27",
+  "speaker": "Neon",
+  "text": "[whispers] I shoved first.",
+  "target": 87.4
+ },
+ {
+  "id": "S27f_astra",
+  "shot": "S27",
+  "speaker": "Astra",
+  "text": "[whispers] It's us. We're making the wind.",
+  "target": 89.0
+ },
+ {
+  "id": "S28_neon",
+  "shot": "S28",
+  "speaker": "Neon",
+  "text": "[whispers] \u2026Fable? You okay?",
+  "target": 92.0
+ },
+ {
+  "id": "S29_fable",
+  "shot": "S29",
+  "speaker": "Fable",
+  "text": "[curious] Hear that? That's me. I whistle before it blows.",
+  "target": 95.0
+ },
+ {
+  "id": "S30_astra",
+  "shot": "S30",
+  "speaker": "Astra",
+  "text": "You call it. I'm the edge.",
+  "target": 99.7
+ },
+ {
+  "id": "S31_astra",
+  "shot": "S31",
+  "speaker": "Astra",
+  "text": "[reassuring] Don't push me out. Overlap me.",
+  "target": 103.0
+ },
+ {
+  "id": "S31_neon",
+  "shot": "S31",
+  "speaker": "Neon",
+  "text": "[whispers] Like this?",
+  "target": 106.0
+ },
+ {
+  "id": "S32_astra",
+  "shot": "S32",
+  "speaker": "Astra",
+  "text": "Like that.",
+  "target": 107.1
+ },
+ {
+  "id": "S32_neon",
+  "shot": "S32",
+  "speaker": "Neon",
+  "text": "[whispers] Oh. Oh, that's nice.",
+  "target": 108.1
+ },
+ {
+  "id": "S33_fable",
+  "shot": "S33",
+  "speaker": "Fable",
+  "text": "Last one. It swings.",
+  "target": 110.2
+ },
+ {
+  "id": "S33_astra",
+  "shot": "S33",
+  "speaker": "Astra",
+  "text": "Then so do we.",
+  "target": 112.3
+ },
+ {
+  "id": "S34_astra",
+  "shot": "S34",
+  "speaker": "Astra",
+  "text": "Swap\u2014",
+  "target": 114.3
+ },
+ {
+  "id": "S34_fable",
+  "shot": "S34",
+  "speaker": "Fable",
+  "text": "Left!",
+  "target": 114.7
+ },
+ {
+  "id": "S34_neon",
+  "shot": "S34",
+  "speaker": "Neon",
+  "text": "Got you.",
+  "target": 115.2
+ },
+ {
+  "id": "S35_astra",
+  "shot": "S35",
+  "speaker": "Astra",
+  "text": "Swap\u2014",
+  "target": 116.4
+ },
+ {
+  "id": "S35_fable",
+  "shot": "S35",
+  "speaker": "Fable",
+  "text": "Right!",
+  "target": 116.8
+ },
+ {
+  "id": "S35_neon",
+  "shot": "S35",
+  "speaker": "Neon",
+  "text": "Got you.",
+  "target": 117.4
+ },
+ {
+  "id": "S36_neon",
+  "shot": "S36",
+  "speaker": "Neon",
+  "text": "[laughs] We're dancing!",
+  "target": 118.6
+ },
+ {
+  "id": "S36_astra",
+  "shot": "S36",
+  "speaker": "Astra",
+  "text": "[deadpan] We are overlapping.",
+  "target": 119.7
+ },
+ {
+  "id": "S38_neon",
+  "shot": "S38",
+  "speaker": "Neon",
+  "text": "[excited] We did it!",
+  "target": 138.2
+ },
+ {
+  "id": "S38_fable",
+  "shot": "S38",
+  "speaker": "Fable",
+  "text": "[happy] Still burning!",
+  "target": 139.4
+ },
+ {
+  "id": "S38_astra",
+  "shot": "S38",
+  "speaker": "Astra",
+  "text": "Delivered.",
+  "target": 140.6
+ },
+ {
+  "id": "S39_neon",
+  "shot": "S39",
+  "speaker": "Neon",
+  "text": "Told you. Easy.",
+  "target": 141.6
+ },
+ {
+  "id": "S39_astra",
+  "shot": "S39",
+  "speaker": "Astra",
+  "text": "[sighs] Fine. It was dancing.",
+  "target": 143.2
+ },
+ {
+  "id": "S40_astra",
+  "shot": "S40",
+  "speaker": "Astra",
+  "text": "Incoming!",
+  "target": 146.2
+ },
+ {
+  "id": "S40_neon",
+  "shot": "S40",
+  "speaker": "Neon",
+  "text": "Close up!",
+  "target": 146.8
+ },
+ {
+  "id": "S40_fable",
+  "shot": "S40",
+  "speaker": "Fable",
+  "text": "Brace!",
+  "target": 147.8
+ },
+ {
+  "id": "S41_neon",
+  "shot": "S41",
+  "speaker": "Neon",
+  "text": "[whispers] Still burning.",
+  "target": 149.4
+ },
+ {
+  "id": "S42_jeremy",
+  "shot": "S42",
+  "speaker": "Jeremy",
+  "text": "[chuckles] Oh, you three. You got it here. That part's hers.",
+  "target": 151.2
+ },
+ {
+  "id": "S43_fable",
+  "shot": "S43",
+  "speaker": "Fable",
+  "text": "[whispers] \u2026Oh. We're in the way.",
+  "target": 156.4
+ },
+ {
+  "id": "S44_astra",
+  "shot": "S44",
+  "speaker": "Astra",
+  "text": "[thoughtful] Then our part's done, Neon.",
+  "target": 159.2
+ },
+ {
+  "id": "S45_neon",
+  "shot": "S45",
+  "speaker": "Neon",
+  "text": "[sad] But I just got good at this.",
+  "target": 161.7
+ },
+ {
+  "id": "S46_astra",
+  "shot": "S46",
+  "speaker": "Astra",
+  "text": "[sympathetic] You did.",
+  "target": 165.1
+ },
+ {
+  "id": "S46_fable",
+  "shot": "S46",
+  "speaker": "Fable",
+  "text": "[reassuring] Neon. It was always for her.",
+  "target": 166.0
+ },
+ {
+  "id": "S47a_jeremy",
+  "shot": "S47",
+  "speaker": "Jeremy",
+  "text": "[whispers] Thank you.",
+  "target": 169.0
+ },
+ {
+  "id": "S47b_jeremy",
+  "shot": "S47",
+  "speaker": "Jeremy",
+  "text": "[whispers] Make a wish.",
+  "target": 170.0
+ },
+ {
+  "id": "S48_neon",
+  "shot": "S48",
+  "speaker": "Neon",
+  "text": "[sleepy] What did she wish for?",
+  "target": 173.3
+ },
+ {
+  "id": "S48_astra",
+  "shot": "S48",
+  "speaker": "Astra",
+  "text": "[sleepy] Not our part.",
+  "target": 175.9
+ }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "label": "S01 PIER",
+    "frame": 91
+  },
+  {
+    "label": "S02 CRANE",
+    "frame": 180
+  },
+  {
+    "label": "S03 MATCH",
+    "frame": 290
+  },
+  {
+    "label": "S04 FLAME",
+    "frame": 330
+  },
+  {
+    "label": "S05 NEON_CU",
+    "frame": 390
+  },
+  {
+    "label": "S06 FABLE_CU",
+    "frame": 450
+  },
+  {
+    "label": "S07 ASTRA_CU",
+    "frame": 522
+  },
+  {
+    "label": "S08 THREE_HAND",
+    "frame": 594
+  },
+  {
+    "label": "S09 TRAY_BELT",
+    "frame": 672
+  },
+  {
+    "label": "S10 THE_POINT",
+    "frame": 774
+  },
+  {
+    "label": "S11 MAP",
+    "frame": 870
+  },
+  {
+    "label": "S12 FANPOV",
+    "frame": 960
+  },
+  {
+    "label": "S13 TRAVEL",
+    "frame": 1056
+  },
+  {
+    "label": "S14 NEON_FAN1",
+    "frame": 1140
+  },
+  {
+    "label": "S15 FLAME",
+    "frame": 1206
+  },
+  {
+    "label": "S16 BLOWN_AWAY",
+    "frame": 1260
+  },
+  {
+    "label": "S17 MOUSTACHE",
+    "frame": 1338
+  },
+  {
+    "label": "S18 MAP",
+    "frame": 1428
+  },
+  {
+    "label": "S19 NEON_DIVE",
+    "frame": 1488
+  },
+  {
+    "label": "S20 FABLE_CU",
+    "frame": 1536
+  },
+  {
+    "label": "S21 FIGHT_1",
+    "frame": 1584
+  },
+  {
+    "label": "S22 FIGHT_2",
+    "frame": 1632
+  },
+  {
+    "label": "S23 SANDWICH",
+    "frame": 1680
+  },
+  {
+    "label": "S24 FLINCH",
+    "frame": 1744
+  },
+  {
+    "label": "S25 FLAME",
+    "frame": 1776
+  },
+  {
+    "label": "S26 FREEZE",
+    "frame": 1848
+  },
+  {
+    "label": "S27 FLAME_LOW",
+    "frame": 2052
+  },
+  {
+    "label": "S28 WHISTLE",
+    "frame": 2244
+  },
+  {
+    "label": "S29 FABLE_CU",
+    "frame": 2334
+  },
+  {
+    "label": "S30 ASTRA_PLAN",
+    "frame": 2430
+  },
+  {
+    "label": "S31 OVERLAP",
+    "frame": 2520
+  },
+  {
+    "label": "S32 FLAME_POCKET",
+    "frame": 2604
+  },
+  {
+    "label": "S33 MAP",
+    "frame": 2688
+  },
+  {
+    "label": "S34 TRAVEL",
+    "frame": 2760
+  },
+  {
+    "label": "S35 TRAVEL",
+    "frame": 2814
+  },
+  {
+    "label": "S36 DANCING",
+    "frame": 2898
+  },
+  {
+    "label": "S37 CROSSING",
+    "frame": 3132
+  },
+  {
+    "label": "S38 MAP",
+    "frame": 3354
+  },
+  {
+    "label": "S39 CELEBRATE",
+    "frame": 3450
+  },
+  {
+    "label": "S40 INHALE",
+    "frame": 3528
+  },
+  {
+    "label": "S41 BLOCKED_BLOW",
+    "frame": 3588
+  },
+  {
+    "label": "S42 REFRAME",
+    "frame": 3684
+  },
+  {
+    "label": "S43 FABLE_LETGO",
+    "frame": 3780
+  },
+  {
+    "label": "S44 ASTRA_LETGO",
+    "frame": 3846
+  },
+  {
+    "label": "S45 NEON_ALONE",
+    "frame": 3918
+  },
+  {
+    "label": "S46 CANOPY_CLOSE",
+    "frame": 4008
+  },
+  {
+    "label": "S47 THE_WISH",
+    "frame": 4135
+  },
+  {
+    "label": "S48 CODA_DROWSE",
+    "frame": 4212
+  },
+  {
+    "label": "S49 FINAL_BOARD",
+    "frame": 4310
+  },
+  {
+    "label": "S16 GUST",
+    "frame": 1255
+  },
+  {
+    "label": "S37 CROSS A",
+    "frame": 3020
+  },
+  {
+    "label": "S37 FAN3 2:08",
+    "frame": 3080
+  },
+  {
+    "label": "S37 CROWN",
+    "frame": 3260
+  },
+  {
+    "label": "S46 CLOSE",
+    "frame": 4035
+  }
+]

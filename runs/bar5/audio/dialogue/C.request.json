@@ -1,0 +1,39 @@
+{
+ "request": {
+  "model_id": "eleven_v3",
+  "inputs": [
+   {
+    "text": "There's a second napkin. README. [pause] We should read it before we touch anything.",
+    "voice_id": "lCRGRkL8hSvyCK0gosFc"
+   },
+   {
+    "text": "[excited] Or! We touch everything, and read it later.",
+    "voice_id": "IxmWj8KacluVygnBAbPh"
+   },
+   {
+    "text": "[reading] \"One line, one thought. Claim before you edit.\"",
+    "voice_id": "lCRGRkL8hSvyCK0gosFc"
+   },
+   {
+    "text": "I claim the final edit.",
+    "voice_id": "vJz7FP0ctNmfalcl89rt"
+   },
+   {
+    "text": "I claim-- wait, you can just SAY that?",
+    "voice_id": "IxmWj8KacluVygnBAbPh"
+   },
+   {
+    "text": "[flatly] I just did.",
+    "voice_id": "vJz7FP0ctNmfalcl89rt"
+   }
+  ]
+ },
+ "speakers": [
+  "FABLE",
+  "NEON",
+  "FABLE",
+  "ASTRA",
+  "NEON",
+  "ASTRA"
+ ]
+}

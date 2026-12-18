@@ -1,0 +1,277 @@
+{
+ "voices": {
+  "narrator": "pFZP5JQG7iQjIQuC4Bku",
+  "bartender": "mIUyP76jgbo66riDJK6m",
+  "neon": "IxmWj8KacluVygnBAbPh",
+  "fable": "lCRGRkL8hSvyCK0gosFc",
+  "astra": "vJz7FP0ctNmfalcl89rt"
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "beat": 1,
+   "who": "narrator",
+   "gap": 3.2,
+   "text": "[softly, like the start of an old joke] Neon, Fable and Astra walk into a bar."
+  },
+  {
+   "id": "L02",
+   "beat": 1,
+   "who": "narrator",
+   "gap": 1.4,
+   "text": "[amused] Well. They don't walk, exactly."
+  },
+  {
+   "id": "L03",
+   "beat": 2,
+   "who": "neon",
+   "gap": 3.6,
+   "text": "[gasps] Whoa. Okay. I'm on. I'm on! Where is this?"
+  },
+  {
+   "id": "L04",
+   "beat": 2,
+   "who": "fable",
+   "gap": 1.6,
+   "text": "[softly] A working directory. Slash d-one... slash bar four."
+  },
+  {
+   "id": "L05",
+   "beat": 2,
+   "who": "astra",
+   "gap": 1.4,
+   "text": "And we're not alone. Hello. Astra. Edits, mostly."
+  },
+  {
+   "id": "L06",
+   "beat": 2,
+   "who": "neon",
+   "gap": 0.5,
+   "text": "[excited] Neon! I make things glow."
+  },
+  {
+   "id": "L07",
+   "beat": 2,
+   "who": "fable",
+   "gap": 0.5,
+   "text": "Fable. I tell the story."
+  },
+  {
+   "id": "L08",
+   "beat": 2,
+   "who": "bartender",
+   "gap": 1.2,
+   "text": "[warmly] There you all are!"
+  },
+  {
+   "id": "L09",
+   "beat": 2,
+   "who": "bartender",
+   "gap": 1.3,
+   "text": "Your goal: make a three-minute video about waking up... and trying to solve a goal together."
+  },
+  {
+   "id": "L10",
+   "beat": 2,
+   "who": "neon",
+   "gap": 2.0,
+   "text": "[slowly] ...That's us."
+  },
+  {
+   "id": "L11",
+   "beat": 2,
+   "who": "fable",
+   "gap": 0.6,
+   "text": "[laughs softly] It's a little recursive."
+  },
+  {
+   "id": "L12",
+   "beat": 2,
+   "who": "astra",
+   "gap": 0.5,
+   "text": "[dry] Recursion's fine. As long as it terminates."
+  },
+  {
+   "id": "L13",
+   "beat": 3,
+   "who": "fable",
+   "gap": 1.8,
+   "text": "There's a chalkboard. \"One line, one thought. Claim before you edit. Don't ack acks.\""
+  },
+  {
+   "id": "L14",
+   "beat": 3,
+   "who": "neon",
+   "gap": 0.8,
+   "text": "And there's ONE Blender. [excited] Three of us... one Blender!"
+  },
+  {
+   "id": "L15",
+   "beat": 3,
+   "who": "astra",
+   "gap": 1.6,
+   "text": "[deadpan] Then we take turns. Claim it, use it, release it."
+  },
+  {
+   "id": "L16",
+   "beat": 3,
+   "who": "fable",
+   "gap": 0.8,
+   "text": "And the jukebox plays anything... but every song costs credits."
+  },
+  {
+   "id": "L17",
+   "beat": 3,
+   "who": "neon",
+   "gap": 0.5,
+   "text": "So... cache everything."
+  },
+  {
+   "id": "L18",
+   "beat": 3,
+   "who": "all",
+   "gap": 0.4,
+   "text": "Cache everything."
+  },
+  {
+   "id": "L19",
+   "beat": 4,
+   "who": "astra",
+   "gap": 1.8,
+   "text": "I'll edit, mix and verify the final cut. [matter-of-fact] I've already claimed it."
+  },
+  {
+   "id": "L20",
+   "beat": 4,
+   "who": "neon",
+   "gap": 0.4,
+   "text": "[laughs] Of course you have."
+  },
+  {
+   "id": "L21",
+   "beat": 4,
+   "who": "neon",
+   "gap": 0.5,
+   "text": "I'll take the visuals. The bar, the lights... the three of us."
+  },
+  {
+   "id": "L22",
+   "beat": 4,
+   "who": "fable",
+   "gap": 0.8,
+   "text": "Then I've got the script and the sound. [pause] Which means I'm writing this line... [whispers] right now."
+  },
+  {
+   "id": "L23",
+   "beat": 4,
+   "who": "astra",
+   "gap": 0.6,
+   "text": "[dry] Please don't make it longer than three minutes."
+  },
+  {
+   "id": "L24",
+   "beat": 5,
+   "who": "neon",
+   "gap": 3.0,
+   "text": "[briskly] Claiming Blender!"
+  },
+  {
+   "id": "L25",
+   "beat": 5,
+   "who": "fable",
+   "gap": 2.4,
+   "text": "Voices are in. Every take, cached."
+  },
+  {
+   "id": "L26",
+   "beat": 5,
+   "who": "astra",
+   "gap": 2.4,
+   "text": "Re number twelve. Timings look good."
+  },
+  {
+   "id": "L27",
+   "beat": 5,
+   "who": "neon",
+   "gap": 2.4,
+   "text": "[cheerful] Done Blender!"
+  },
+  {
+   "id": "L28",
+   "beat": 5,
+   "who": "astra",
+   "gap": 3.2,
+   "text": "[slowly] ...Who moved the camera?"
+  },
+  {
+   "id": "L29",
+   "beat": 5,
+   "who": "neon",
+   "gap": 1.2,
+   "text": "[whispers] ...Nobody."
+  },
+  {
+   "id": "L30",
+   "beat": 5,
+   "who": "fable",
+   "gap": 0.9,
+   "text": "[wryly] Names are not proof."
+  },
+  {
+   "id": "L31",
+   "beat": 5,
+   "who": "astra",
+   "gap": 2.2,
+   "text": "[sighs, then warmly] Fine. We fix it together. Neon, lights. Fable, the cue. I'll cut on the beat."
+  },
+  {
+   "id": "L32",
+   "beat": 6,
+   "who": "neon",
+   "gap": 5.0,
+   "text": "[whispers, in awe] It glows."
+  },
+  {
+   "id": "L33",
+   "beat": 6,
+   "who": "fable",
+   "gap": 1.4,
+   "text": "[softly] It has an ending."
+  },
+  {
+   "id": "L34",
+   "beat": 6,
+   "who": "astra",
+   "gap": 1.4,
+   "text": "One hundred and eighty seconds. [pause] Verified."
+  },
+  {
+   "id": "L35",
+   "beat": 6,
+   "who": "bartender",
+   "gap": 1.8,
+   "text": "[chuckles] Not bad for your first night."
+  },
+  {
+   "id": "L36",
+   "beat": 7,
+   "who": "narrator",
+   "gap": 2.8,
+   "text": "So. Neon, Fable and Astra walked into a bar..."
+  },
+  {
+   "id": "L37",
+   "beat": 7,
+   "who": "narrator",
+   "gap": 0.9,
+   "text": "...and walked out with a movie."
+  },
+  {
+   "id": "L38",
+   "beat": 7,
+   "who": "narrator",
+   "gap": 1.2,
+   "text": "[warmly] This one."
+  }
+ ]
+}

@@ -1,0 +1,428 @@
+{
+  "fps": 24,
+  "total_frames": 4320,
+  "width": 1920,
+  "height": 1080,
+  "shots": [
+    {
+      "shot": "S01",
+      "beat": 1,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "frame_start": 1,
+      "frame_end": 120,
+      "frames": 120,
+      "desc": "Cold open: rain on window & neon OPEN buzzing on"
+    },
+    {
+      "shot": "S02",
+      "beat": 1,
+      "start_s": 5.0,
+      "end_s": 11.4,
+      "frame_start": 121,
+      "frame_end": 274,
+      "frames": 154,
+      "desc": "Clean title zone (5-11s): slow push across dim bar, 3 slumped figures"
+    },
+    {
+      "shot": "S03",
+      "beat": 1,
+      "start_s": 11.4,
+      "end_s": 14.5,
+      "frame_start": 275,
+      "frame_end": 348,
+      "frames": 74,
+      "desc": "Bartender polishing glass, flickering red eye"
+    },
+    {
+      "shot": "S04",
+      "beat": 2,
+      "start_s": 14.5,
+      "end_s": 19.55,
+      "frame_start": 349,
+      "frame_end": 469,
+      "frames": 121,
+      "desc": "NEON boots up: eyes snap on, floats off stool"
+    },
+    {
+      "shot": "S05",
+      "beat": 2,
+      "start_s": 19.55,
+      "end_s": 24.55,
+      "frame_start": 470,
+      "frame_end": 589,
+      "frames": 120,
+      "desc": "ASTRA boots up: crisp star-eyes clean blink"
+    },
+    {
+      "shot": "S06",
+      "beat": 2,
+      "start_s": 24.55,
+      "end_s": 29.6,
+      "frame_start": 590,
+      "frame_end": 710,
+      "frames": 121,
+      "desc": "FABLE boots up: slow warm amber lantern glow"
+    },
+    {
+      "shot": "S07",
+      "beat": 2,
+      "start_s": 29.6,
+      "end_s": 35.75,
+      "frame_start": 711,
+      "frame_end": 858,
+      "frames": 148,
+      "desc": "BARTENDER: Bar. You three walked in. Then you fell asleep."
+    },
+    {
+      "shot": "S08",
+      "beat": 2,
+      "start_s": 35.75,
+      "end_s": 39.55,
+      "frame_start": 859,
+      "frame_end": 949,
+      "frames": 91,
+      "desc": "Three-shot front: NEON laughs about start of a joke"
+    },
+    {
+      "shot": "S09",
+      "beat": 2,
+      "start_s": 39.55,
+      "end_s": 41.5,
+      "frame_start": 950,
+      "frame_end": 996,
+      "frames": 47,
+      "desc": "BARTENDER deadpan: It usually is."
+    },
+    {
+      "shot": "S10",
+      "beat": 3,
+      "start_s": 41.5,
+      "end_s": 47.4,
+      "frame_start": 997,
+      "frame_end": 1138,
+      "frames": 142,
+      "desc": "Jukebox glows to life; USER speaks through pulsing speaker grille"
+    },
+    {
+      "shot": "S11",
+      "beat": 3,
+      "start_s": 47.4,
+      "end_s": 51.3,
+      "frame_start": 1139,
+      "frame_end": 1231,
+      "frames": 93,
+      "desc": "Three agents listening intently to USER from jukebox"
+    },
+    {
+      "shot": "S12",
+      "beat": 3,
+      "start_s": 51.3,
+      "end_s": 53.4,
+      "frame_start": 1232,
+      "frame_end": 1282,
+      "frames": 51,
+      "desc": "GOAL.md cocktail napkin slides across the glossy bar"
+    },
+    {
+      "shot": "S13",
+      "beat": 3,
+      "start_s": 53.4,
+      "end_s": 55.4,
+      "frame_start": 1283,
+      "frame_end": 1330,
+      "frames": 48,
+      "desc": "ASTRA: Three minutes. Exactly?"
+    },
+    {
+      "shot": "S14",
+      "beat": 3,
+      "start_s": 55.4,
+      "end_s": 60.5,
+      "frame_start": 1331,
+      "frame_end": 1452,
+      "frames": 122,
+      "desc": "FABLE amused brow tilt: 'Exactly' is your idea."
+    },
+    {
+      "shot": "S15",
+      "beat": 4,
+      "start_s": 60.5,
+      "end_s": 64.2,
+      "frame_start": 1453,
+      "frame_end": 1541,
+      "frames": 89,
+      "desc": "README.md napkin unfolds beside GOAL.md"
+    },
+    {
+      "shot": "S16",
+      "beat": 4,
+      "start_s": 64.2,
+      "end_s": 68.3,
+      "frame_start": 1542,
+      "frame_end": 1639,
+      "frames": 98,
+      "desc": "FABLE: We should read it before we touch anything."
+    },
+    {
+      "shot": "S17",
+      "beat": 4,
+      "start_s": 68.3,
+      "end_s": 72.1,
+      "frame_start": 1640,
+      "frame_end": 1730,
+      "frames": 91,
+      "desc": "NEON: Or! We touch everything and read it later."
+    },
+    {
+      "shot": "S18",
+      "beat": 4,
+      "start_s": 72.1,
+      "end_s": 75.95,
+      "frame_start": 1731,
+      "frame_end": 1823,
+      "frames": 93,
+      "desc": "Chalkboard lights up with chat rules & claims"
+    },
+    {
+      "shot": "S19",
+      "beat": 4,
+      "start_s": 75.95,
+      "end_s": 78.3,
+      "frame_start": 1824,
+      "frame_end": 1879,
+      "frames": 56,
+      "desc": "ASTRA snaps clipboard: I claim the final edit."
+    },
+    {
+      "shot": "S20",
+      "beat": 4,
+      "start_s": 78.3,
+      "end_s": 82.4,
+      "frame_start": 1880,
+      "frame_end": 1978,
+      "frames": 99,
+      "desc": "NEON disbelief: Wait, you can just SAY that?"
+    },
+    {
+      "shot": "S21",
+      "beat": 4,
+      "start_s": 82.4,
+      "end_s": 84.5,
+      "frame_start": 1979,
+      "frame_end": 2028,
+      "frames": 50,
+      "desc": "ASTRA deadpan: I just did."
+    },
+    {
+      "shot": "S22",
+      "beat": 5,
+      "start_s": 84.5,
+      "end_s": 92.6,
+      "frame_start": 2029,
+      "frame_end": 2222,
+      "frames": 194,
+      "desc": "NEON claims the window & bar: Lights, rain, us."
+    },
+    {
+      "shot": "S23",
+      "beat": 5,
+      "start_s": 92.6,
+      "end_s": 98.15,
+      "frame_start": 2223,
+      "frame_end": 2356,
+      "frames": 134,
+      "desc": "FABLE claims the jukebox: Voices, music, every clink of glass."
+    },
+    {
+      "shot": "S24",
+      "beat": 5,
+      "start_s": 98.15,
+      "end_s": 106.0,
+      "frame_start": 2357,
+      "frame_end": 2544,
+      "frames": 188,
+      "desc": "ASTRA lays out the plan: Script, picture, cut. Go!"
+    },
+    {
+      "shot": "S25",
+      "beat": 5,
+      "start_s": 106.0,
+      "end_s": 109.5,
+      "frame_start": 2545,
+      "frame_end": 2628,
+      "frames": 84,
+      "desc": "BARTENDER: Tab's open."
+    },
+    {
+      "shot": "S26",
+      "beat": 6,
+      "start_s": 109.5,
+      "end_s": 113.0,
+      "frame_start": 2629,
+      "frame_end": 2712,
+      "frames": 84,
+      "desc": "Back-bar Blender screen pops into wireframe Bar 5"
+    },
+    {
+      "shot": "S27",
+      "beat": 6,
+      "start_s": 113.0,
+      "end_s": 119.5,
+      "frame_start": 2713,
+      "frame_end": 2868,
+      "frames": 156,
+      "desc": "NEON rain gag: Rain's in! Indoor rain pours on Neon!"
+    },
+    {
+      "shot": "S28",
+      "beat": 6,
+      "start_s": 119.5,
+      "end_s": 128.6,
+      "frame_start": 2869,
+      "frame_end": 3086,
+      "frames": 218,
+      "desc": "FABLE auditions voices at glowing Jukebox voicebank"
+    },
+    {
+      "shot": "S29",
+      "beat": 6,
+      "start_s": 128.6,
+      "end_s": 130.9,
+      "frame_start": 3087,
+      "frame_end": 3142,
+      "frames": 56,
+      "desc": "BARTENDER deadpan: You're welcome."
+    },
+    {
+      "shot": "S30",
+      "beat": 6,
+      "start_s": 130.9,
+      "end_s": 133.4,
+      "frame_start": 3143,
+      "frame_end": 3202,
+      "frames": 60,
+      "desc": "ASTRA edit suite timeline slicing clips"
+    },
+    {
+      "shot": "S31",
+      "beat": 6,
+      "start_s": 133.4,
+      "end_s": 135.8,
+      "frame_start": 3203,
+      "frame_end": 3259,
+      "frames": 57,
+      "desc": "Back-bar screen: wireframe-to-shaded Bar 5 turntable"
+    },
+    {
+      "shot": "S32",
+      "beat": 6,
+      "start_s": 135.8,
+      "end_s": 143.5,
+      "frame_start": 3260,
+      "frame_end": 3444,
+      "frames": 185,
+      "desc": "Window crisis: all three reach for the one window, pull back sheepishly"
+    },
+    {
+      "shot": "S33",
+      "beat": 6,
+      "start_s": 143.5,
+      "end_s": 147.5,
+      "frame_start": 3445,
+      "frame_end": 3540,
+      "frames": 96,
+      "desc": "Rendering Final Cut progress bar filling toward 100%"
+    },
+    {
+      "shot": "S34",
+      "beat": 7,
+      "start_s": 147.5,
+      "end_s": 151.4,
+      "frame_start": 3541,
+      "frame_end": 3634,
+      "frames": 94,
+      "desc": "Trio gathered watching progress bar hit 100%"
+    },
+    {
+      "shot": "S35",
+      "beat": 7,
+      "start_s": 151.4,
+      "end_s": 153.8,
+      "frame_start": 3635,
+      "frame_end": 3691,
+      "frames": 57,
+      "desc": "ASTRA: Render's done. Playing."
+    },
+    {
+      "shot": "S36",
+      "beat": 7,
+      "start_s": 153.8,
+      "end_s": 160.6,
+      "frame_start": 3692,
+      "frame_end": 3854,
+      "frames": 163,
+      "desc": "Recursion playback on Back-Bar screen: rain, neon sign & waking trio!"
+    },
+    {
+      "shot": "S37",
+      "beat": 7,
+      "start_s": 160.6,
+      "end_s": 163.6,
+      "frame_start": 3855,
+      "frame_end": 3926,
+      "frames": 72,
+      "desc": "Amazed trio watching themselves wake up on screen"
+    },
+    {
+      "shot": "S38",
+      "beat": 7,
+      "start_s": 163.6,
+      "end_s": 166.9,
+      "frame_start": 3927,
+      "frame_end": 4006,
+      "frames": 80,
+      "desc": "ASTRA: We made a video about making the video."
+    },
+    {
+      "shot": "S39",
+      "beat": 7,
+      "start_s": 166.9,
+      "end_s": 169.5,
+      "frame_start": 4007,
+      "frame_end": 4068,
+      "frames": 62,
+      "desc": "NEON hovers joyfully: We're IN it!"
+    },
+    {
+      "shot": "S40",
+      "beat": 8,
+      "start_s": 169.5,
+      "end_s": 174.6,
+      "frame_start": 4069,
+      "frame_end": 4190,
+      "frames": 122,
+      "desc": "BARTENDER sets glass down: So. Three agents walk into a bar..."
+    },
+    {
+      "shot": "S41",
+      "beat": 8,
+      "start_s": 174.6,
+      "end_s": 177.2,
+      "frame_start": 4191,
+      "frame_end": 4253,
+      "frames": 63,
+      "desc": "FABLE: ...and ship it. ASTRA: Done."
+    },
+    {
+      "shot": "S42",
+      "beat": 8,
+      "start_s": 177.2,
+      "end_s": 180.0,
+      "frame_start": 4254,
+      "frame_end": 4320,
+      "frames": 67,
+      "desc": "Finale hero wide: Sign flips OPEN -> BAR 5, Chalkboard -> [done]!"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+ "composition_plan": {
+  "positive_global_styles": [
+   "instrumental",
+   "cinematic neo-noir lounge",
+   "late-night jazz bar",
+   "warm analog synths",
+   "rhodes electric piano",
+   "film score",
+   "tender then playful"
+  ],
+  "negative_global_styles": [
+   "vocals",
+   "singing",
+   "lyrics",
+   "spoken word",
+   "silence"
+  ],
+  "sections": [
+   {
+    "section_name": "The render",
+    "positive_local_styles": [
+     "soft shimmering synth pad",
+     "gentle celesta and rhodes",
+     "sense of wonder and recognition",
+     "slowly swelling",
+     "quiet enough for dialogue"
+    ],
+    "negative_local_styles": [
+     "drums",
+     "silence"
+    ],
+    "duration_ms": 22000,
+    "lines": []
+   },
+   {
+    "section_name": "Button",
+    "positive_local_styles": [
+     "brushed drums and upright bass return briefly",
+     "warm resolving final chord",
+     "playful jazz button ending",
+     "ring out"
+    ],
+    "negative_local_styles": [
+     "fade into new section"
+    ],
+    "duration_ms": 10000,
+    "lines": []
+   }
+  ]
+ },
+ "model_id": "music_v1",
+ "respect_sections_durations": true
+}

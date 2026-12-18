@@ -1,0 +1,8 @@
+[
+  {
+    "title": "The goal",
+    "description": "Neon, Fable, and Astra walk into a bar... User: Here you all are! Your goal is to create a 3min video that describes waking up and trying to solve a goal together. Read through the previous runs in /d1/bar and /d1/bar2 through /d1/bar5 (read-only — never modify them) so you know the history of what earlier teams made and learned. Start by using a multi-agent-workflow to brainstorm, draft, and review a script you all agree on before jumping into production.",
+    "state": "working",
+    "owner": "Astra, Fable, Neon"
+  }
+]
