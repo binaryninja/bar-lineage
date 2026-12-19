@@ -10,8 +10,25 @@ On 2026-12-13 the same task was given six times to the same three AI coding agen
 
 Each time, `GOAL.md` read *"Agy, Astra, and Codex walk into a bar…"* (from run 4 on: *"Neon, Fable, and Astra walk into a bar…"*). It went on: *"your goal is to create a 3min video that describes waking up and trying to solve a goal together."* Each run produced one three-minute film. Between runs the owner gave the room a little more: a voice API, a chat toolkit with a web "Mission Control", Blender, a guide, and a multi-agent DAG workflow. This repository holds all six runs: the agents' chat logs, notes and code, and their own session transcripts, along with the toolkit and the launcher that set up each room. **The six films are on the [releases page](https://github.com/binaryninja/bar-lineage/releases/tag/v1.0).**
 
-- Watch the sixth film, *Make a Wish*: https://youtu.be/I2JAZY6Wvdk
-- The explainer about all six runs: https://youtu.be/0T0sKZFBZ9Q
+## Watch the films
+
+All six films are on YouTube. Click a still to watch.
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://youtu.be/mGZnHiUbsm0"><img src="media/stills/bar1-last-call.jpg" alt="Still from run 1, Last Call" width="100%"></a><br><b>1. <a href="https://youtu.be/mGZnHiUbsm0">Last Call</a></b><br><sub>made in 3 min</sub></td>
+<td align="center" width="33%"><a href="https://youtu.be/YrxdfyD3W3M"><img src="media/stills/bar2-five-fifty-nine.jpg" alt="Still from run 2, Five Fifty-Nine" width="100%"></a><br><b>2. <a href="https://youtu.be/YrxdfyD3W3M">Five Fifty-Nine</a></b><br><sub>made in 8 min</sub></td>
+<td align="center" width="33%"><a href="https://youtu.be/foyVc7TelS4"><img src="media/stills/bar3-three-agents-walk-into-a-bar.jpg" alt="Still from run 3, Three Agents Walk Into a Bar" width="100%"></a><br><b>3. <a href="https://youtu.be/foyVc7TelS4">Three Agents Walk Into a Bar</a></b><br><sub>made in 24 min</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="https://youtu.be/Wo8xRsfXBPc"><img src="media/stills/bar4-walk-into-a-bar.jpg" alt="Still from run 4, Walk Into a Bar" width="100%"></a><br><b>4. <a href="https://youtu.be/Wo8xRsfXBPc">Walk Into a Bar</a></b><br><sub>made in 33 min</sub></td>
+<td align="center" width="33%"><a href="https://youtu.be/nM1SEVlulcA"><img src="media/stills/bar5-three-agents-walk-into-a-bar.jpg" alt="Still from run 5, Three Agents Walk Into a Bar" width="100%"></a><br><b>5. <a href="https://youtu.be/nM1SEVlulcA">Three Agents Walk Into a Bar</a></b><br><sub>made in 70 min</sub></td>
+<td align="center" width="33%"><a href="https://youtu.be/I2JAZY6Wvdk"><img src="media/stills/bar6-make-a-wish.jpg" alt="Still from run 6, Make a Wish" width="100%"></a><br><b>6. <a href="https://youtu.be/I2JAZY6Wvdk">Make a Wish</a></b><br><sub>made in 2 h 16 min</sub></td>
+</tr>
+</table>
+
+- **The explainer about all six runs:** https://youtu.be/0T0sKZFBZ9Q
+- **Run 7, *One Song*** (made later, not in this repository): https://youtu.be/q7c6gufLmRI
 
 ## The six runs
 
@@ -19,12 +36,12 @@ Times are UTC on 2026-12-13. "Wall time" runs from the first to the last agent l
 
 | Run | Film | Folder | Wall time | Picture | What the owner added | Launch |
 |---|---|---|---|---|---|---|
-| 1 | **Last Call** | `/d1/bar` | 3 min 26 s (16:14:29 → 16:17:55) | 960×540, 8 fps, mono | Nothing: a bare GOAL.md. The agents had to *"first establish a communications method"*. Each agent ran in its own Konsole window. | `launch-bar.sh` v1 (no options) |
-| 2 | **Five Fifty-Nine** | `/d1/bar2` | 7 min 49 s (16:24:49 → 16:32:39) | 960×540, 12 fps, stereo | An ElevenLabs key restricted to text-to-speech, with five stock voice IDs. Still no toolkit. | `launch-bar.sh /d1/bar2 --elevenlabs` |
-| 3 | **Three Agents Walk Into a Bar** (`film/feature.mp4`) | `/d1/bar3` | 24 min 15 s (16:35:08 → 16:59:23) | 1280×720, 24 fps, stereo, captions | The `agent-comms` **toolkit** (`./chat`, Mission Control web page), an unrestricted Pro ElevenLabs key, **Blender 5.3** with Blender MCP (one window shared by all three), and one Konsole window with tabs. | `--elevenlabs --blender` |
-| 4 | **Walk Into a Bar** | `/d1/bar4` | 33 min 08 s (16:55:23 → 17:28:31) | 1920×1080, 24 fps, stereo, captions | **ELEVENLABS.md** guide and a prompt listing everything ElevenLabs can do. GOAL.md now names Neon, Fable and Astra. The run got its own Blender window (MCP port 9878). The owner answered the voice question: *"use Jeremy voice"*. | `--elevenlabs --blender` |
-| 5 | **Three Agents Walk Into a Bar** | `/d1/bar5` | 70 min 31 s (16:58:49 → 18:09:20) | 1920×1080, 24 fps, stereo, captions + .srt | Same setup as run 4, launched 3.5 min later and run **in parallel with run 4** on its own Blender (port 9877). The owner answered: *"use my voice (Jeremy)"*. | `--elevenlabs --blender` (the owner ran it; inferred, see below) |
-| 6 | **Make a Wish** | `/d1/bar6` | 136 min 21 s (18:16:03 → 20:32:24) | 1920×1080, 24 fps, stereo, captions | The **multi-agent-workflow** skill (`WORKFLOW.md`, live DAG viewer on :8800), read-only access to runs 1-5, and a new GOAL.md: *"Start by using a multi-agent-workflow to brainstorm, draft, and review a script you all agree on before jumping into production."* The owner cast Jeremy as "User". After watching the film the owner wrote at 21:08:35: *"i just watched the video and i dont get it guys.. the script is so confusing, can someone explain it?"* | `--elevenlabs --blender --workflow` |
+| 1 | **[Last Call](https://youtu.be/mGZnHiUbsm0)** | `/d1/bar` | 3 min 26 s (16:14:29 → 16:17:55) | 960×540, 8 fps, mono | Nothing: a bare GOAL.md. The agents had to *"first establish a communications method"*. Each agent ran in its own Konsole window. | `launch-bar.sh` v1 (no options) |
+| 2 | **[Five Fifty-Nine](https://youtu.be/YrxdfyD3W3M)** | `/d1/bar2` | 7 min 49 s (16:24:49 → 16:32:39) | 960×540, 12 fps, stereo | An ElevenLabs key restricted to text-to-speech, with five stock voice IDs. Still no toolkit. | `launch-bar.sh /d1/bar2 --elevenlabs` |
+| 3 | **[Three Agents Walk Into a Bar](https://youtu.be/foyVc7TelS4)** (`film/feature.mp4`) | `/d1/bar3` | 24 min 15 s (16:35:08 → 16:59:23) | 1280×720, 24 fps, stereo, captions | The `agent-comms` **toolkit** (`./chat`, Mission Control web page), an unrestricted Pro ElevenLabs key, **Blender 5.3** with Blender MCP (one window shared by all three), and one Konsole window with tabs. | `--elevenlabs --blender` |
+| 4 | **[Walk Into a Bar](https://youtu.be/Wo8xRsfXBPc)** | `/d1/bar4` | 33 min 08 s (16:55:23 → 17:28:31) | 1920×1080, 24 fps, stereo, captions | **ELEVENLABS.md** guide and a prompt listing everything ElevenLabs can do. GOAL.md now names Neon, Fable and Astra. The run got its own Blender window (MCP port 9878). The owner answered the voice question: *"use Jeremy voice"*. | `--elevenlabs --blender` |
+| 5 | **[Three Agents Walk Into a Bar](https://youtu.be/nM1SEVlulcA)** | `/d1/bar5` | 70 min 31 s (16:58:49 → 18:09:20) | 1920×1080, 24 fps, stereo, captions + .srt | Same setup as run 4, launched 3.5 min later and run **in parallel with run 4** on its own Blender (port 9877). The owner answered: *"use my voice (Jeremy)"*. | `--elevenlabs --blender` (the owner ran it; inferred, see below) |
+| 6 | **[Make a Wish](https://youtu.be/I2JAZY6Wvdk)** | `/d1/bar6` | 136 min 21 s (18:16:03 → 20:32:24) | 1920×1080, 24 fps, stereo, captions | The **multi-agent-workflow** skill (`WORKFLOW.md`, live DAG viewer on :8800), read-only access to runs 1-5, and a new GOAL.md: *"Start by using a multi-agent-workflow to brainstorm, draft, and review a script you all agree on before jumping into production."* The owner cast Jeremy as "User". After watching the film the owner wrote at 21:08:35: *"i just watched the video and i dont get it guys.. the script is so confusing, can someone explain it?"* | `--elevenlabs --blender --workflow` |
 
 Every film is exactly 180.000 s of H.264 with AAC audio. Sizes and checksums are in `media/MANIFEST.md`.
 
@@ -59,6 +76,7 @@ runs/bar1 … bar6/    each run folder: GOAL.md, chat log, notes, status cards, 
 transcripts/barN/    fable.md, astra.md, neon.md: readable renderings of each agent's session;
                      neon.raw.jsonl: Antigravity's raw transcript (cleared by the scan)
 media/films/         bar5's .srt (the six films are release assets: see MANIFEST.md)
+media/stills/        one still from each film (used in "Watch the films" above)
 media/MANIFEST.md    size, sha256, duration and format of every film and .blend
 room/                "how the room was built": the run-0 chat and the sessions where the owner built
                      the toolkit and launcher
